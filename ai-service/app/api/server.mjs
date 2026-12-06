@@ -1,13 +1,16 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../config/settings.mjs';
+import { validateRuntimeConfig } from '../config/validateEnv.mjs';
 import { LocalTechnicalEmbedder } from '../embeddings/provider.mjs';
 import { PersistentIndexStore } from '../indexing/store.mjs';
 import { OpenAICompatibleProvider, OfflineGroundedFallbackProvider } from '../llm/provider.mjs';
 import { askAIMechanic, ConversationMemory } from '../llm/pipeline.mjs';
 import { createToolRegistry } from '../tools/registry.mjs';
 import { runAgentTurn } from '../agent/orchestrator.mjs';
+import { ServiceTelemetry } from '../monitoring/telemetry.mjs';
 
 export function createConfiguredLLMProvider() {
   const mode = process.env.ENGINIUM_LLM_PROVIDER || DEFAULT_CONFIG.llm.provider;
@@ -28,9 +31,12 @@ export function createAiMechanicServer({
   llmProvider,
   sourceRegistryMap,
   rateLimitPerMinute = DEFAULT_CONFIG.llm.rateLimitPerMinute,
+  corsOrigins = ['http://localhost:5173'],
+  enableRequestLogs = false,
 } = {}) {
   const sessions = new Map();
   const rateBuckets = new Map();
+  const telemetry = new ServiceTelemetry();
   const tools = createToolRegistry({
     knowledgeRoot: KNOWLEDGE_ROOT,
     embedder,
@@ -48,11 +54,27 @@ export function createAiMechanicServer({
   }
 
   return http.createServer(async (req, res) => {
-    const origin = process.env.ENGINIUM_CORS_ORIGIN || 'http://localhost:5173';
-    res.setHeader('Access-Control-Allow-Origin', origin);
+    const requestId = crypto.randomUUID();
+    const startMs = performance.now();
+    const reqOrigin = req.headers.origin;
+    const allowedOrigin = corsOrigins.includes(reqOrigin) ? reqOrigin : corsOrigins[0];
+
+    res.setHeader('Access-Control-Allow-Origin', allowedOrigin);
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
     res.setHeader('Content-Type', 'application/json');
+    res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('X-Frame-Options', 'DENY');
+    res.setHeader('Cache-Control', 'no-store');
+    res.setHeader('Referrer-Policy', 'no-referrer');
+    res.setHeader('X-Request-Id', requestId);
+
+    res.setTimeout(20_000, () => {
+      if (!res.headersSent) {
+        res.writeHead(504);
+        res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Request timed out.' }));
+      }
+    });
 
     if (req.method === 'OPTIONS') {
       res.writeHead(204);
@@ -62,7 +84,18 @@ export function createAiMechanicServer({
 
     if (req.method === 'GET' && req.url === '/health') {
       res.writeHead(200);
-      res.end(JSON.stringify({ ok: true, service: 'enginium-ai-service', model: llmProvider.getModelInfo() }));
+      res.end(JSON.stringify({
+        ok: true,
+        service: 'enginium-ai-service',
+        request_id: requestId,
+        model: llmProvider.getModelInfo(),
+      }));
+      return;
+    }
+
+    if (req.method === 'GET' && req.url === '/v1/ai-mechanic/metrics') {
+      res.writeHead(200);
+      res.end(JSON.stringify({ ok: true, request_id: requestId, metrics: telemetry.snapshot() }));
       return;
     }
 
@@ -70,29 +103,46 @@ export function createAiMechanicServer({
       const isAgentRoute = req.url === '/v1/ai-mechanic/agent';
       const clientIp = req.socket.remoteAddress || 'local';
       if (!checkRateLimit(clientIp)) {
+        telemetry.recordOutcome({ requestId, route: req.url, statusCode: 429, latencyMs: Number((performance.now() - startMs).toFixed(2)), logEvents: enableRequestLogs });
         res.writeHead(429);
-        res.end(JSON.stringify({ status: 'error', message: 'Rate limit exceeded. Please wait a minute.' }));
+        res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Rate limit exceeded. Please wait a minute.' }));
         return;
       }
 
       let rawBody = '';
+      let tooLarge = false;
       req.on('data', (chunk) => {
         rawBody += chunk;
-        if (rawBody.length > 16_384) req.destroy();
+        if (rawBody.length > 16_384 && !tooLarge) {
+          tooLarge = true;
+          telemetry.recordOutcome({ requestId, route: req.url, statusCode: 413, latencyMs: Number((performance.now() - startMs).toFixed(2)), logEvents: enableRequestLogs });
+          res.writeHead(413);
+          res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Payload too large (max 16 KB).' }));
+          req.destroy();
+        }
       });
 
       req.on('end', async () => {
+        if (tooLarge) return;
         try {
           const body = JSON.parse(rawBody || '{}');
-          if (typeof body.question !== 'string' || body.question.length > 600) {
+          if (typeof body.question !== 'string' || !body.question.trim() || body.question.length > 600) {
+            telemetry.recordOutcome({ requestId, route: req.url, statusCode: 400, latencyMs: Number((performance.now() - startMs).toFixed(2)), logEvents: enableRequestLogs });
             res.writeHead(400);
-            res.end(JSON.stringify({ status: 'error', message: 'Invalid question payload.' }));
+            res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Invalid question payload (1-600 chars).' }));
+            return;
+          }
+          if (body.vehicleContext !== undefined && (typeof body.vehicleContext !== 'object' || body.vehicleContext === null || Array.isArray(body.vehicleContext))) {
+            res.writeHead(400);
+            res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Invalid vehicleContext object.' }));
             return;
           }
 
-          const sessionId = typeof body.sessionId === 'string' ? body.sessionId : 'default';
-          if (!sessions.has(sessionId)) {
-            sessions.set(sessionId, new ConversationMemory({
+          const rawSession = typeof body.sessionId === 'string' && /^[a-zA-Z0-9_-]{1,64}$/.test(body.sessionId)
+            ? body.sessionId
+            : 'default';
+          if (!sessions.has(rawSession)) {
+            sessions.set(rawSession, new ConversationMemory({
               maxTurns: DEFAULT_CONFIG.llm.maxHistoryTurns,
               maxHistoryChars: DEFAULT_CONFIG.llm.maxHistoryChars,
             }));
@@ -114,34 +164,55 @@ export function createAiMechanicServer({
                 indexData,
                 llmProvider,
                 sourceRegistryMap,
-                memory: sessions.get(sessionId),
+                memory: sessions.get(rawSession),
               });
 
+          const latencyMs = Number((performance.now() - startMs).toFixed(2));
+          telemetry.recordOutcome({ requestId, route: req.url, statusCode: 200, result, latencyMs, logEvents: enableRequestLogs });
           res.writeHead(200);
-          res.end(JSON.stringify(result));
+          res.end(JSON.stringify({ ...result, request_id: requestId }));
         } catch {
+          const latencyMs = Number((performance.now() - startMs).toFixed(2));
+          telemetry.recordOutcome({ requestId, route: req.url, statusCode: 400, latencyMs, logEvents: enableRequestLogs });
           res.writeHead(400);
-          res.end(JSON.stringify({ status: 'error', message: 'Malformed request.' }));
+          res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Malformed request.' }));
         }
       });
       return;
     }
 
     res.writeHead(404);
-    res.end(JSON.stringify({ status: 'error', message: 'Not found' }));
+    res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Not found' }));
   });
 }
 
 if (import.meta.url === `file://${process.argv[1]?.replace(/\\/g, '/')}`) {
+  const envCheck = validateRuntimeConfig(process.env);
+  if (!envCheck.valid) {
+    console.error('Startup configuration validation failed:', envCheck.errors);
+    process.exit(1);
+  }
   const embedder = new LocalTechnicalEmbedder(DEFAULT_CONFIG.embedding);
   const indexData = new PersistentIndexStore(STORAGE_ROOT).load(embedder);
   const sourceReg = JSON.parse(fs.readFileSync(path.join(KNOWLEDGE_ROOT, 'source_metadata', 'source_registry.json'), 'utf8'));
   const sourceRegistryMap = new Map(sourceReg.sources.map((s) => [s.source_id, s]));
   const llmProvider = createConfiguredLLMProvider();
-  const port = Number(process.env.PORT || 8787);
 
-  const server = createAiMechanicServer({ embedder, indexData, llmProvider, sourceRegistryMap });
-  server.listen(port, '127.0.0.1', () => {
-    console.log(JSON.stringify({ ok: true, listening: `http://127.0.0.1:${port}`, model: llmProvider.getModelInfo() }));
+  const server = createAiMechanicServer({
+    embedder,
+    indexData,
+    llmProvider,
+    sourceRegistryMap,
+    rateLimitPerMinute: envCheck.config.rateLimitPerMinute,
+    corsOrigins: envCheck.config.corsOrigins,
+    enableRequestLogs: true,
+  });
+  server.listen(envCheck.config.port, '127.0.0.1', () => {
+    console.log(JSON.stringify({
+      ok: true,
+      env: envCheck.config.nodeEnv,
+      listening: `http://127.0.0.1:${envCheck.config.port}`,
+      model: llmProvider.getModelInfo(),
+    }));
   });
 }
