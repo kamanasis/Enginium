@@ -1,0 +1,224 @@
+{
+  "component_id": "wheel-bearings",
+  "component_name": "Wheel Bearings & Axle Spacers",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Rolling Stock & Hub Bearings",
+  "category": "Wheels & Tyres",
+  "subcategory": "Hub Bearings",
+  "general_mechanical_explanation": "Sealed deep-groove radial ball bearings (typically 6301/6202 RS) fitted inside wheel hubs to enable friction-free wheel rotation.",
+  "operating_principle": "Sealed deep-groove radial ball bearings (typically 6301/6202 RS) fitted inside wheel hubs to enable friction-free wheel rotation.",
+  "physical_location": "Pressed inside front and rear wheel hub bores",
+  "related_components": [
+    "front-tyre",
+    "rear-tyre",
+    "steering-bearings",
+    "front-wheel",
+    "rear-wheel"
+  ],
+  "common_symptoms": [
+    "Rumbling grinding sound at speed, wheel feels loose when shaken with hands off ground, bike drifts laterally on road.",
+    "Grinding rumble from front hub, side-to-side wobble when rocking wheel.",
+    "Rumbling wheel noise that increases with road speed, wheel wobbling side-to-side on axle.",
+    "Hum or grinding from hubs while coasting, perceptible side-to-side wheel play.",
+    "Speed-sensitive hub hum, lateral wheel wobble.",
+    "Wheel hub play, gritty noise while coasting."
+  ],
+  "inspection_guidance": [
+    "Raise wheel off the ground.",
+    "Grasp top and bottom of tire and rock firmly perpendicular to the bike; feel for any clicking free play at the hub center."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect every wheel removal or every 10,000 km.",
+    "required_tools": [
+      "Brass Drift / Punch",
+      "Bearing Driver Set / Sockets",
+      "Ball Peen Hammer",
+      "Waterproof Grease"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "A seized wheel bearing at highway speeds will lock the wheel instantly and cause a crash. Never ignore wheel bearing play.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Pressed inside front and rear wheel hub bores",
+      "common_symptoms": "Rumbling grinding sound at speed, wheel feels loose when shaken with hands off ground, bike drifts laterally on road.",
+      "inspection_guidance": [
+        "Raise wheel off the ground.",
+        "Grasp top and bottom of tire and rock firmly perpendicular to the bike; feel for any clicking free play at the hub center."
+      ],
+      "maintenance_interval_catalogue": "Inspect every wheel removal or every 10,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Pressed inside front and rear wheel hub bores",
+      "common_symptoms": "Grinding rumble from front hub, side-to-side wobble when rocking wheel.",
+      "inspection_guidance": [
+        "With scooter on center stand, rock the elevated front wheel sideways to feel for bearing play.",
+        "Spin wheel smoothly and listen for gritty dry bearing noise."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Pressed inside front and rear wheel hub bores",
+      "common_symptoms": "Rumbling wheel noise that increases with road speed, wheel wobbling side-to-side on axle.",
+      "inspection_guidance": [
+        "Remove wheel from motorcycle and pull out external dust seals.",
+        "Insert long brass drift from opposite side, catching edge of inner bearing race."
+      ],
+      "maintenance_interval_catalogue": "Inspect during every tyre change or 10,000 km; replace immediately if gritty.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Pressed inside front and rear wheel hub bores",
+      "common_symptoms": "Hum or grinding from hubs while coasting, perceptible side-to-side wheel play.",
+      "inspection_guidance": [
+        "Support each wheel clear of the ground and rock at 12 and 6 o'clock to check for hub play.",
+        "Spin wheel freely in neutral and listen for gritty bearing noise."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Pressed inside front and rear wheel hub bores",
+      "common_symptoms": "Speed-sensitive hub hum, lateral wheel wobble.",
+      "inspection_guidance": [
+        "Rock elevated front and rear tyres sideways to check for bearing play and spin smoothly to listen for grit."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Pressed inside front and rear wheel hub bores",
+      "common_symptoms": "Wheel hub play, gritty noise while coasting.",
+      "inspection_guidance": [
+        "Check elevated wheels for lateral rock and spin smoothly to detect noise."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

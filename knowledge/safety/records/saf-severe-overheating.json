@@ -1,0 +1,28 @@
+{
+  "hazard_id": "saf-severe-overheating",
+  "hazard_description": "Severe engine overheating, thermal seizure risk, or steam/smoke from engine.",
+  "observable_warning_signs": [
+    "Power fading with metallic pinging",
+    "Oil/heat warning indicator",
+    "Smoke or burning smell from crankcase"
+  ],
+  "immediate_safe_actions": [
+    "Pull off the road safely, switch engine OFF, and let engine cool for at least 30 minutes.",
+    "Check oil level only after cooling."
+  ],
+  "actions_to_avoid": [
+    "Do NOT pour cold water onto a hot engine block (risk of cracking).",
+    "Do NOT touch exhaust or cylinder head."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Technician inspection for lubrication starvation or fueling/cooling failure.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,27 @@
+{
+  "hazard_id": "saf-chemical-exposure",
+  "hazard_description": "Skin, eye, and inhalation hazards from petrol, used engine oil, brake fluid, and aerosol cleaners.",
+  "observable_warning_signs": [
+    "Chemical fumes in enclosed garage",
+    "Skin/eye contact with brake fluid or fuel"
+  ],
+  "immediate_safe_actions": [
+    "Work outdoors or in a well-ventilated area.",
+    "Wear nitrile gloves and safety glasses; wash skin immediately with soap and water on contact (flush eyes 15 min with water)."
+  ],
+  "actions_to_avoid": [
+    "Do NOT siphon petrol by mouth.",
+    "Do NOT run an engine in an unventilated space."
+  ],
+  "riding_unsafe": false,
+  "professional_assistance_requirements": "Medical attention if brake fluid/fuel enters eyes or is ingested.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,190 @@
+{
+  "component_id": "catalytic-converter",
+  "component_name": "Catalytic Converter & Oxygen Sensor",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Exhaust & Emissions Control",
+  "category": "Exhaust System",
+  "subcategory": "Emissions & Lambda Control",
+  "general_mechanical_explanation": "Precious metal ceramic honeycomb catalyst (BS6/Euro 5) that converts carbon monoxide, unburnt hydrocarbons, and NOx into harmless gases, monitored by an exhaust O2 sensor.",
+  "operating_principle": "Precious metal ceramic honeycomb catalyst (BS6/Euro 5) that converts carbon monoxide, unburnt hydrocarbons, and NOx into harmless gases, monitored by an exhaust O2 sensor.",
+  "physical_location": "Mid-pipe header chamber ahead of silencer",
+  "related_components": [
+    "exhaust-muffler",
+    "oxygen-sensor"
+  ],
+  "common_symptoms": [
+    "Choked top speed, engine bogging under high load, glowing cherry-red exhaust pipe, check engine light on.",
+    "Rattling noise inside exhaust expansion box, rotten egg sulphur odour, power drop at high speed.",
+    "Metallic buzz inside lower mid-pipe, muffled top-end power.",
+    "Rattling inside header/silencer joints, restricted upper-RPM pull.",
+    "Exhaust rattle at idle, choked high-RPM acceleration."
+  ],
+  "inspection_guidance": [
+    "Scan ECU for emission or O2 sensor error codes using OBD-II scanner tool.",
+    "Locate oxygen sensor on the exhaust header pipe."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect exhaust emissions during PUC check every 6 months.",
+    "required_tools": [
+      "OBD-II Bike Scanner",
+      "Oxygen Sensor Socket (22mm)",
+      "Electronic Contact Cleaner",
+      "High-Temp Anti-Seize"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Never clean the catalytic converter with harsh acids or wire brushes as it strips the platinum-palladium catalyst washcoat.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Mid-pipe header chamber ahead of silencer",
+      "common_symptoms": "Choked top speed, engine bogging under high load, glowing cherry-red exhaust pipe, check engine light on.",
+      "inspection_guidance": [
+        "Scan ECU for emission or O2 sensor error codes using OBD-II scanner tool.",
+        "Locate oxygen sensor on the exhaust header pipe."
+      ],
+      "maintenance_interval_catalogue": "Inspect exhaust emissions during PUC check every 6 months.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Mid-pipe header chamber ahead of silencer",
+      "common_symptoms": "Rattling noise inside exhaust expansion box, rotten egg sulphur odour, power drop at high speed.",
+      "inspection_guidance": [
+        "Inspect under-belly catalytic converter chamber for physical dent damage or blue heat discolouration.",
+        "Check 4-wire oxygen sensor harness connection."
+      ],
+      "maintenance_interval_catalogue": "Inspect exhaust emissions during PUC testing every 6 months.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Mid-pipe header chamber ahead of silencer",
+      "common_symptoms": "Metallic buzz inside lower mid-pipe, muffled top-end power.",
+      "inspection_guidance": [
+        "Tap the cold exhaust mid-pipe gently by hand to listen for loose internal baffle/substrate rattle.",
+        "Check exhaust mounting hanger brackets for cracks."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Mid-pipe header chamber ahead of silencer",
+      "common_symptoms": "Rattling inside header/silencer joints, restricted upper-RPM pull.",
+      "inspection_guidance": [
+        "Check twin exhaust mounts, header studs, and slip-on joints for soot leaks."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Mid-pipe header chamber ahead of silencer",
+      "common_symptoms": "Exhaust rattle at idle, choked high-RPM acceleration.",
+      "inspection_guidance": [
+        "Check exhaust flange nuts and muffler hanger bolts periodically when cold."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

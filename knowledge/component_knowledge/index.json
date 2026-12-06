@@ -1,0 +1,833 @@
+{
+  "collection": "component_knowledge",
+  "record_count": 73,
+  "records": [
+    {
+      "component_id": "spark-plug",
+      "component_name": "Spark Plug",
+      "category": "Engine & Internals",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/spark-plug.json"
+    },
+    {
+      "component_id": "clutch-cable",
+      "component_name": "Clutch Cable",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/clutch-cable.json"
+    },
+    {
+      "component_id": "chain",
+      "component_name": "Drive Chain & Sprockets",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/chain.json"
+    },
+    {
+      "component_id": "air-filter",
+      "component_name": "Air Filter",
+      "category": "Fuel & Intake",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/air-filter.json"
+    },
+    {
+      "component_id": "battery",
+      "component_name": "Battery",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/battery.json"
+    },
+    {
+      "component_id": "engine-oil",
+      "component_name": "Engine Oil & Sump Strainer",
+      "category": "Cooling & Lubrication",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/engine-oil.json"
+    },
+    {
+      "component_id": "piston-rings",
+      "component_name": "Piston & Piston Rings Assembly",
+      "category": "Engine & Internals",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/piston-rings.json"
+    },
+    {
+      "component_id": "cylinder-block",
+      "component_name": "Cylinder Block & Bore",
+      "category": "Engine & Internals",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/cylinder-block.json"
+    },
+    {
+      "component_id": "valves-tappets",
+      "component_name": "Intake & Exhaust Valves (Tappets)",
+      "category": "Engine & Internals",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/valves-tappets.json"
+    },
+    {
+      "component_id": "camshaft-timing",
+      "component_name": "Camshaft & Timing Chain Assembly",
+      "category": "Engine & Internals",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/camshaft-timing.json"
+    },
+    {
+      "component_id": "crankshaft",
+      "component_name": "Crankshaft & Connecting Rod",
+      "category": "Engine & Internals",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/crankshaft.json"
+    },
+    {
+      "component_id": "carburetor",
+      "component_name": "Carburetor & Float Bowl (BS4 / PRO)",
+      "category": "Fuel & Intake",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/carburetor.json"
+    },
+    {
+      "component_id": "fuel-cock",
+      "component_name": "Fuel Cock (Petcock) & Strainer (Carburetor Models)",
+      "category": "Fuel & Intake",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/fuel-cock.json"
+    },
+    {
+      "component_id": "fuel-tank",
+      "component_name": "Fuel Tank & Breather Cap",
+      "category": "Fuel & Intake",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/fuel-tank.json"
+    },
+    {
+      "component_id": "exhaust-muffler",
+      "component_name": "Exhaust Header Pipe & Muffler",
+      "category": "Exhaust System",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/exhaust-muffler.json"
+    },
+    {
+      "component_id": "catalytic-converter",
+      "component_name": "Catalytic Converter & Oxygen Sensor",
+      "category": "Exhaust System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/catalytic-converter.json"
+    },
+    {
+      "component_id": "clutch-assembly",
+      "component_name": "Clutch Basket & Friction Plates Pack",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/clutch-assembly.json"
+    },
+    {
+      "component_id": "gearbox",
+      "component_name": "Gearbox Cluster & Shift Mechanism",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/gearbox.json"
+    },
+    {
+      "component_id": "cush-drive",
+      "component_name": "Rear Wheel Cush Drive Rubbers",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/cush-drive.json"
+    },
+    {
+      "component_id": "front-brake-disc",
+      "component_name": "Front Brake Assembly (Optional Disc / 130mm Drum Std)",
+      "category": "Braking System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/front-brake-disc.json"
+    },
+    {
+      "component_id": "brake-pads",
+      "component_name": "Brake Pads & Fluid Reservoir",
+      "category": "Braking System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/brake-pads.json"
+    },
+    {
+      "component_id": "rear-brake-drum",
+      "component_name": "Rear Drum Brake & Brake Shoes",
+      "category": "Braking System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-brake-drum.json"
+    },
+    {
+      "component_id": "brake-cable-rod",
+      "component_name": "Brake Rod, Linkage & Return Spring",
+      "category": "Braking System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/brake-cable-rod.json"
+    },
+    {
+      "component_id": "telescopic-forks",
+      "component_name": "Front Telescopic Forks & Oil Seals",
+      "category": "Suspension & Steering",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/telescopic-forks.json"
+    },
+    {
+      "component_id": "rear-shock-absorbers",
+      "component_name": "Rear Shock Absorbers (Twin Dampers)",
+      "category": "Suspension & Steering",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-shock-absorbers.json"
+    },
+    {
+      "component_id": "steering-bearings",
+      "component_name": "Steering Head Cone Set Bearings",
+      "category": "Suspension & Steering",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/steering-bearings.json"
+    },
+    {
+      "component_id": "swingarm",
+      "component_name": "Swingarm & Pivot Bushings",
+      "category": "Suspension & Steering",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/swingarm.json"
+    },
+    {
+      "component_id": "main-chassis",
+      "component_name": "Chassis Frame & Subframe",
+      "category": "Frame & Body",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/main-chassis.json"
+    },
+    {
+      "component_id": "stands-footpegs",
+      "component_name": "Center Stand, Side Stand & Footpegs",
+      "category": "Frame & Body",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/stands-footpegs.json"
+    },
+    {
+      "component_id": "front-tyre",
+      "component_name": "Front Wheel & Tyre Assembly",
+      "category": "Wheels & Tyres",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/front-tyre.json"
+    },
+    {
+      "component_id": "rear-tyre",
+      "component_name": "Rear Wheel & Tyre Assembly",
+      "category": "Wheels & Tyres",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-tyre.json"
+    },
+    {
+      "component_id": "wheel-bearings",
+      "component_name": "Wheel Bearings & Axle Spacers",
+      "category": "Wheels & Tyres",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/wheel-bearings.json"
+    },
+    {
+      "component_id": "stator-magneto",
+      "component_name": "Alternator / Stator Magneto Coil",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/stator-magneto.json"
+    },
+    {
+      "component_id": "regulator-rectifier",
+      "component_name": "Voltage Regulator / Rectifier (RR Unit)",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/regulator-rectifier.json"
+    },
+    {
+      "component_id": "starter-motor",
+      "component_name": "Electric Starter Motor & Solenoid Relay",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/starter-motor.json"
+    },
+    {
+      "component_id": "ignition-coil",
+      "component_name": "Ignition Coil & High-Tension (HT) Lead",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/ignition-coil.json"
+    },
+    {
+      "component_id": "cdi-unit",
+      "component_name": "CDI / Engine Control Unit (ECU)",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/cdi-unit.json"
+    },
+    {
+      "component_id": "headlight-assembly",
+      "component_name": "Headlight, Tail Lamp & Indicators",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/headlight-assembly.json"
+    },
+    {
+      "component_id": "switchgear-throttle",
+      "component_name": "Handlebar Switchgear & Throttle Cable",
+      "category": "Controls & Accessories",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/switchgear-throttle.json"
+    },
+    {
+      "component_id": "instrument-cluster",
+      "component_name": "Instrument Cluster & Speedometer Cable",
+      "category": "Controls & Accessories",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/instrument-cluster.json"
+    },
+    {
+      "component_id": "wiring-harness",
+      "component_name": "Main Wiring Harness & Fuse Box",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/wiring-harness.json"
+    },
+    {
+      "component_id": "variator-rollers",
+      "component_name": "CVT Variator & Weight Rollers (6x)",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/variator-rollers.json"
+    },
+    {
+      "component_id": "v-belt",
+      "component_name": "Kevlar Reinforced Drive V-Belt",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/v-belt.json"
+    },
+    {
+      "component_id": "centrifugal-clutch",
+      "component_name": "Driven Pulley & Centrifugal Clutch Assembly",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/centrifugal-clutch.json"
+    },
+    {
+      "component_id": "clutch-bell",
+      "component_name": "Clutch Outer Bell Housing",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/clutch-bell.json"
+    },
+    {
+      "component_id": "final-gearbox",
+      "component_name": "Final Drive Reduction Gearbox & Oil",
+      "category": "Clutch & Transmission",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/final-gearbox.json"
+    },
+    {
+      "component_id": "cooling-fan",
+      "component_name": "Forced Air Cooling Fan & Shroud",
+      "category": "Cooling & Lubrication",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/cooling-fan.json"
+    },
+    {
+      "component_id": "throttle-body",
+      "component_name": "PGM-FI Electronic Throttle Body & Injector",
+      "category": "Fuel & Intake",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/throttle-body.json"
+    },
+    {
+      "component_id": "fuel-pump",
+      "component_name": "In-Tank Electric Fuel Pump (BS6 PGM-FI)",
+      "category": "Fuel & Intake",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/fuel-pump.json"
+    },
+    {
+      "component_id": "oxygen-sensor",
+      "component_name": "Heated Exhaust Oxygen (O2) Sensor",
+      "category": "Exhaust System",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/oxygen-sensor.json"
+    },
+    {
+      "component_id": "front-drum-brake",
+      "component_name": "130mm Front Drum Brake & CBS Equalizer",
+      "category": "Braking System",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/front-drum-brake.json"
+    },
+    {
+      "component_id": "rear-drum-brake",
+      "component_name": "130mm Rear Drum Brake & Brake Shoes",
+      "category": "Braking System",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-drum-brake.json"
+    },
+    {
+      "component_id": "cbs-equalizer",
+      "component_name": "Combi-Brake System (CBS) Equalizer Linkage",
+      "category": "Braking System",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/cbs-equalizer.json"
+    },
+    {
+      "component_id": "front-telescopic-forks",
+      "component_name": "Front Telescopic Hydraulic Suspension Forks",
+      "category": "Suspension & Steering",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/front-telescopic-forks.json"
+    },
+    {
+      "component_id": "rear-shock-absorber",
+      "component_name": "Rear 3-Step Adjustable Hydraulic Shock Absorber",
+      "category": "Suspension & Steering",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-shock-absorber.json"
+    },
+    {
+      "component_id": "front-wheel",
+      "component_name": "12-Inch Front Wheel Rim & 90/90-12 Tubeless Tyre",
+      "category": "Wheels & Tyres",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/front-wheel.json"
+    },
+    {
+      "component_id": "rear-wheel",
+      "component_name": "10-Inch Rear Wheel Rim & 90/100-10 Tubeless Tyre",
+      "category": "Wheels & Tyres",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-wheel.json"
+    },
+    {
+      "component_id": "acg-starter",
+      "component_name": "ACG Electronic Silent Starter & Generator",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/acg-starter.json"
+    },
+    {
+      "component_id": "ecu-module",
+      "component_name": "PGM-FI Electronic Control Unit (ECU / ECM)",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/ecu-module.json"
+    },
+    {
+      "component_id": "led-headlight",
+      "component_name": "Signature Full-LED Headlamp Assembly",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/led-headlight.json"
+    },
+    {
+      "component_id": "multi-switchgear",
+      "component_name": "Integrated 5-in-1 Multi-Function Key Switch",
+      "category": "Controls & Accessories",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/multi-switchgear.json"
+    },
+    {
+      "component_id": "chassis-frame",
+      "component_name": "Underbone Tubular Steel Chassis Frame",
+      "category": "Frame & Body",
+      "vehicle_types": [
+        "scooter",
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/chassis-frame.json"
+    },
+    {
+      "component_id": "center-side-stand",
+      "component_name": "Dual-Spring Center Stand & Side Stand with Cut-Off",
+      "category": "Frame & Body",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/center-side-stand.json"
+    },
+    {
+      "component_id": "rear-brake-cable",
+      "component_name": "Rear & Front CBS Brake Control Cables",
+      "category": "Braking System",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-brake-cable.json"
+    },
+    {
+      "component_id": "body-panels",
+      "component_name": "Front Apron, Floorboard & Under-Seat Tub",
+      "category": "Frame & Body",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/body-panels.json"
+    },
+    {
+      "component_id": "oil-filter",
+      "component_name": "Paper Cartridge Engine Oil Filter",
+      "category": "Cooling & Lubrication",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/oil-filter.json"
+    },
+    {
+      "component_id": "carburetor-fi",
+      "component_name": "Mikuni CV Carburetor (BS4) / Throttle Body (BS6)",
+      "category": "Fuel & Intake",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/carburetor-fi.json"
+    },
+    {
+      "component_id": "brake-rod-linkage",
+      "component_name": "Rear Brake Foot Pedal, Actuator Rod & Spring",
+      "category": "Braking System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/brake-rod-linkage.json"
+    },
+    {
+      "component_id": "rear-nitrox-shocks",
+      "component_name": "Twin Nitrox Gas-Charged Rear Shock Absorbers",
+      "category": "Suspension & Steering",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-nitrox-shocks.json"
+    },
+    {
+      "component_id": "cdi-bcu",
+      "component_name": "Digital Microprocessor CDI / Body Control Unit (BCU)",
+      "category": "Electrical & Ignition",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/cdi-bcu.json"
+    },
+    {
+      "component_id": "abs-wheel-sensor",
+      "component_name": "Single-Channel Front ABS Sensor & Tone Ring (BS6)",
+      "category": "Braking System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/abs-wheel-sensor.json"
+    },
+    {
+      "component_id": "rear-brake-disc",
+      "component_name": "Rear Brake Assembly (Dual-Channel Disc / Single-Channel Drum)",
+      "category": "Braking System",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/rear-brake-disc.json"
+    },
+    {
+      "component_id": "oil-cooler",
+      "component_name": "Front-Mounted External Oil Cooler & Lines",
+      "category": "Cooling & Lubrication",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/oil-cooler.json"
+    }
+  ]
+}

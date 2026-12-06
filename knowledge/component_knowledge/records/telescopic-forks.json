@@ -1,0 +1,166 @@
+{
+  "component_id": "telescopic-forks",
+  "component_name": "Front Telescopic Forks & Oil Seals",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Damping & Steering Geometry",
+  "category": "Suspension & Steering",
+  "subcategory": "Front Suspension",
+  "general_mechanical_explanation": "Twin hydraulic suspension stanchions and aluminum sliders containing coil springs and fork damping oil that absorb front wheel road impacts.",
+  "operating_principle": "Twin hydraulic suspension stanchions and aluminum sliders containing coil springs and fork damping oil that absorb front wheel road impacts.",
+  "physical_location": "Front steering triple clamps to front axle",
+  "related_components": [
+    "steering-bearings",
+    "front-tyre",
+    "front-brake-disc",
+    "wheel-bearings"
+  ],
+  "common_symptoms": [
+    "Oily wet film on chrome fork pipes, front end dives excessively during braking, bottoming out clunk over bumps.",
+    "Oil rings running down fork legs, excessive front dive under braking.",
+    "Oil film along chrome fork tubes, excessive front dive under hard braking.",
+    "Oily residue on lower fork slider, clunk over potholes."
+  ],
+  "inspection_guidance": [
+    "Loosen fork top bridge clamp bolts and top fork cap bolts while forks are still clamped in triple tree.",
+    "Remove front wheel, brake caliper, and front fender."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Change fork oil every 15,000 - 20,000 km; replace seals when leaking.",
+    "required_tools": [
+      "6mm/8mm Allen Socket",
+      "Fork Seal Driver Tool (or 35mm PVC pipe)",
+      "Snap Ring Pliers",
+      "Graduated Measuring Beaker"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Inspect chrome fork tubes for sharp stone nicks. If chrome is nicked, it will slice through new seals within 500 km.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Front steering triple clamps to front axle",
+      "common_symptoms": "Oily wet film on chrome fork pipes, front end dives excessively during braking, bottoming out clunk over bumps.",
+      "inspection_guidance": [
+        "Loosen fork top bridge clamp bolts and top fork cap bolts while forks are still clamped in triple tree.",
+        "Remove front wheel, brake caliper, and front fender."
+      ],
+      "maintenance_interval_catalogue": "Change fork oil every 15,000 - 20,000 km; replace seals when leaking.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Front steering triple clamps to front axle",
+      "common_symptoms": "Oil rings running down fork legs, excessive front dive under braking.",
+      "inspection_guidance": [
+        "Check lower fork legs and rubber gaiter ends for oil film or grime streaks.",
+        "Inspect rubber boots for dry rot cracks."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Front steering triple clamps to front axle",
+      "common_symptoms": "Oil film along chrome fork tubes, excessive front dive under hard braking.",
+      "inspection_guidance": [
+        "Wipe chrome fork stanchions clean and check after compression bounces for fresh oil rings.",
+        "Inspect rubber dust seals for cracks."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Front steering triple clamps to front axle",
+      "common_symptoms": "Oily residue on lower fork slider, clunk over potholes.",
+      "inspection_guidance": [
+        "Check around the lower rubber gaiter cuffs for oil streaks.",
+        "Inspect fork dust seals for cracks."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

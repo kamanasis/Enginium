@@ -1,0 +1,135 @@
+{
+  "component_id": "cush-drive",
+  "component_name": "Rear Wheel Cush Drive Rubbers",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "Final Chain Drive",
+  "general_mechanical_explanation": "Pie-shaped vulcanized rubber damper blocks sitting inside the rear wheel hub that absorb drivetrain shock between the rear sprocket and wheel.",
+  "operating_principle": "Pie-shaped vulcanized rubber damper blocks sitting inside the rear wheel hub that absorb drivetrain shock between the rear sprocket and wheel.",
+  "physical_location": "Rear wheel hub beneath sprocket carrier",
+  "related_components": [
+    "chain",
+    "rear-tyre",
+    "gearbox",
+    "rear-wheel"
+  ],
+  "common_symptoms": [
+    "Noticeable 'thunk' jerk whenever opening or closing throttle, slack feeling when letting out clutch from standstill.",
+    "Hard clunking thud in drivetrain when releasing clutch in 1st gear, jerky low-speed throttle transitions.",
+    "Distinct clunk when rolling on/off throttle in low city gears."
+  ],
+  "inspection_guidance": [
+    "Place motorcycle on center stand.",
+    "Remove rear axle nut (19mm) and withdraw the rear wheel axle."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect every 10,000 km; replace every 20,000 km.",
+    "required_tools": [
+      "19mm Socket Wrench",
+      "17mm Open Wrench",
+      "Clean Rag",
+      "Rubber Mallet"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never grease cush drive rubbers with petroleum grease as it dissolves and decomposes the rubber compound.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Rear wheel hub beneath sprocket carrier",
+      "common_symptoms": "Noticeable 'thunk' jerk whenever opening or closing throttle, slack feeling when letting out clutch from standstill.",
+      "inspection_guidance": [
+        "Place motorcycle on center stand.",
+        "Remove rear axle nut (19mm) and withdraw the rear wheel axle."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 10,000 km; replace every 20,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Rear wheel hub beneath sprocket carrier",
+      "common_symptoms": "Hard clunking thud in drivetrain when releasing clutch in 1st gear, jerky low-speed throttle transitions.",
+      "inspection_guidance": [
+        "Remove rear wheel assembly from swingarm.",
+        "Pull the rear sprocket carrier drum straight out of the wheel hub."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 10,000 km; replace rubber set when rotational play exceeds 3mm.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Rear wheel hub beneath sprocket carrier",
+      "common_symptoms": "Distinct clunk when rolling on/off throttle in low city gears.",
+      "inspection_guidance": [
+        "With chain removed during tyre service, check sprocket carrier for rotational slop inside the rear hub."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

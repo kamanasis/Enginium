@@ -1,0 +1,194 @@
+{
+  "component_id": "headlight-assembly",
+  "component_name": "Headlight, Tail Lamp & Indicators",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Lighting",
+  "general_mechanical_explanation": "Illumination and safety signaling system including halogen/LED headlight bulb, red rear tail/brake light, and amber flashing turn signals.",
+  "operating_principle": "Illumination and safety signaling system including halogen/LED headlight bulb, red rear tail/brake light, and amber flashing turn signals.",
+  "physical_location": "Front fork stays / nacelle or front cowl",
+  "related_components": [
+    "battery",
+    "regulator-rectifier",
+    "wiring-harness",
+    "switchgear-throttle"
+  ],
+  "common_symptoms": [
+    "Indicators stay lit steady without blinking, headlight beam flickering when handlebar turns, dead brake light.",
+    "No low beam, flickering headlight, broken bikini fairing rattling over bumps.",
+    "High/low beam failure, flickering beam over rough roads.",
+    "Flickering or dead main beam, poor night visibility.",
+    "Dim low beam, intermittent switch toggle."
+  ],
+  "inspection_guidance": [
+    "To replace headlight bulb, remove front headlight cowl screws (usually 4 screws).",
+    "Pull off the 3-pin H4 socket connector."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect all lights before every night ride; adjust headlight beam alignment every 6,000 km.",
+    "required_tools": [
+      "Philips Screwdriver",
+      "Clean Cloth / Gloves",
+      "Replacement H4/HS1 Bulb"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never touch halogen headlight glass bulbs with bare fingers; finger oils create hotspot hotspots that cause the glass envelope to shatter.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Front fork stays / nacelle or front cowl",
+      "common_symptoms": "Indicators stay lit steady without blinking, headlight beam flickering when handlebar turns, dead brake light.",
+      "inspection_guidance": [
+        "To replace headlight bulb, remove front headlight cowl screws (usually 4 screws).",
+        "Pull off the 3-pin H4 socket connector."
+      ],
+      "maintenance_interval_catalogue": "Inspect all lights before every night ride; adjust headlight beam alignment every 6,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Front fork stays / nacelle or front cowl",
+      "common_symptoms": "No low beam, flickering headlight, broken bikini fairing rattling over bumps.",
+      "inspection_guidance": [
+        "Remove 4x screws holding the front bikini fairing to the headlamp bracket.",
+        "Gently tilt fairing forward, unplug main 3-prong H4/HS1 bulb connector."
+      ],
+      "maintenance_interval_catalogue": "Inspect bulb operation before every night ride; adjust beam height screw annually.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Front fork stays / nacelle or front cowl",
+      "common_symptoms": "High/low beam failure, flickering beam over rough roads.",
+      "inspection_guidance": [
+        "Confirm low beam, high beam, and pilot lamps switch cleanly.",
+        "Check headlamp bezel and nacelle fasteners for vibration looseness."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Front fork stays / nacelle or front cowl",
+      "common_symptoms": "Flickering or dead main beam, poor night visibility.",
+      "inspection_guidance": [
+        "Check low beam, high beam, and pass switch operation before night rides.",
+        "Check headlamp stay bolts for vibration tightness."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Front fork stays / nacelle or front cowl",
+      "common_symptoms": "Dim low beam, intermittent switch toggle.",
+      "inspection_guidance": [
+        "Inspect headlamp mount ring bolts and check beam alignment against a wall.",
+        "Confirm high/low beam and turn switches actuate cleanly."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

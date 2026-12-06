@@ -1,0 +1,78 @@
+{
+  "component_id": "centrifugal-clutch",
+  "component_name": "Driven Pulley & Centrifugal Clutch Assembly",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "CVT Transmission",
+  "general_mechanical_explanation": "Triple friction shoes expand centrifugally against the clutch bell when engine RPM crosses ~2,200 RPM.",
+  "operating_principle": "Triple friction shoes expand centrifugally against the clutch bell when engine RPM crosses ~2,200 RPM.",
+  "physical_location": "Rear driven pulley inside left CVT transmission case",
+  "related_components": [
+    "clutch-bell",
+    "v-belt",
+    "variator-rollers",
+    "final-gearbox"
+  ],
+  "common_symptoms": [
+    "Violent scooter shuddering/vibrating at 10-25 km/h, delayed take-off, clutch slipping."
+  ],
+  "inspection_guidance": [
+    "With CVT cover removed, hold clutch bell with universal holder and remove 14mm nut.",
+    "Slide off outer clutch bell and pull off the entire driven pulley assembly."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect and deglaze every 8,000 km, replace clutch shoes every 24,000 km.",
+    "required_tools": [
+      "14mm Socket Wrench",
+      "Universal Clutch Holder",
+      "120-Grit Sandpaper",
+      "Vernier Caliper"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "The heavy central torque spring is under strong compression. Use a clutch compressor tool when disassembling.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Rear driven pulley inside left CVT transmission case",
+      "common_symptoms": "Violent scooter shuddering/vibrating at 10-25 km/h, delayed take-off, clutch slipping.",
+      "inspection_guidance": [
+        "With CVT cover removed, hold clutch bell with universal holder and remove 14mm nut.",
+        "Slide off outer clutch bell and pull off the entire driven pulley assembly."
+      ],
+      "maintenance_interval_catalogue": "Inspect and deglaze every 8,000 km, replace clutch shoes every 24,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

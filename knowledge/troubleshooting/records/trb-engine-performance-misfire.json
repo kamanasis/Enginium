@@ -1,0 +1,71 @@
+{
+  "record_id": "trb-engine-performance-misfire",
+  "problem_title": "Poor pickup, hesitation, or engine misfire",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Powertrain & Valvetrain",
+    "Fuel Delivery & Air Induction",
+    "Charging, Starting & Ignition"
+  ],
+  "related_components": [
+    "spark-plug",
+    "air-filter",
+    "carburetor",
+    "carburetor-fi",
+    "throttle-body",
+    "ignition-coil"
+  ],
+  "observable_symptoms": [
+    "Jerky throttle response",
+    "Engine hesitates uphill or under load",
+    "Drop in fuel economy",
+    "Intermittent stalling"
+  ],
+  "possible_causes": [
+    "Worn or fouled spark plug",
+    "Dirty air filter restricting airflow",
+    "Dirty carburetor jets or carbon-gummed EFI throttle body",
+    "Weak ignition coil or loose spark plug cap"
+  ],
+  "cause_explanations": {
+    "spark-plug": "Missed sparks under load feel like flat spots or jerking.",
+    "air-filter": "A clogged element enriches the mixture and chokes acceleration.",
+    "ignition-coil": "High-voltage leakage causes intermittent misfire, especially in damp weather."
+  },
+  "follow_up_questions": [
+    "Does it worsen when opening throttle hard or riding uphill?",
+    "Was the air filter cleaned/replaced recently?",
+    "Was the spark plug inspected within its service interval?"
+  ],
+  "safe_initial_checks": [
+    "Check that the spark plug rubber boot is seated firmly (engine cool).",
+    "Inspect airbox intake for obvious blockages."
+  ],
+  "recommended_actions": [
+    "Inspect/replace clogged air filter or fouled spark plug.",
+    "Have a technician clean EFI injectors/throttle body or test ignition coil output."
+  ],
+  "required_tools": [
+    "Torch",
+    "Screwdriver",
+    "Spark plug spanner"
+  ],
+  "professional_service_conditions": "EFI sensor faults, persistent misfire at highway speed, or unexpected engine cut-outs in traffic.",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

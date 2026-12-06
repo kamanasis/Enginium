@@ -1,0 +1,133 @@
+{
+  "component_id": "rear-brake-disc",
+  "component_name": "Rear Brake Assembly (Dual-Channel Disc / Single-Channel Drum)",
+  "applicable_models": [
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "ABS & Rear Braking",
+  "general_mechanical_explanation": "Slows the rear wheel proportionally via hydraulic rear disc caliper (Dual-Channel ABS) or mechanical drum assembly (Single-Channel trim).",
+  "operating_principle": "Slows the rear wheel proportionally via hydraulic rear disc caliper (Dual-Channel ABS) or mechanical drum assembly (Single-Channel trim).",
+  "physical_location": "Rear wheel hub & swingarm caliper carrier",
+  "related_components": [
+    "brake-pads",
+    "rear-tyre",
+    "swingarm"
+  ],
+  "common_symptoms": [
+    "Reduced rear stopping power, squealing brake pedal, illuminated ABS indicator.",
+    "Spongy rear brake pedal, pulsing pedal feedback, ABS warning lamp.",
+    "Spongy rear pedal, squealing under braking, ABS warning lamp."
+  ],
+  "inspection_guidance": [
+    "Inspect rear brake fluid reservoir window (on disc models) or backing-plate wear arrow (on drum models).",
+    "Keep chain lube spray completely away from rear disc/caliper surfaces."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Unavailable — verify against Royal Enfield owner's manual",
+    "required_tools": [
+      "Brake Cleaner (Disc trims)",
+      "Flashlight"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Rear braking systems are safety-critical; inspect fluid/linkage cleanly and consult a qualified mechanic before caliper/drum overhaul.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Rear wheel hub & swingarm caliper carrier",
+      "common_symptoms": "Reduced rear stopping power, squealing brake pedal, illuminated ABS indicator.",
+      "inspection_guidance": [
+        "Inspect rear brake fluid reservoir window (on disc models) or backing-plate wear arrow (on drum models).",
+        "Keep chain lube spray completely away from rear disc/caliper surfaces."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Rear wheel hub & swingarm caliper carrier",
+      "common_symptoms": "Spongy rear brake pedal, pulsing pedal feedback, ABS warning lamp.",
+      "inspection_guidance": [
+        "Inspect rear brake reservoir fluid window behind right side rail.",
+        "Wipe rear ABS tone ring slots cleanly and clean disc rotor with brake cleaner if sprayed."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Rear wheel hub & swingarm caliper carrier",
+      "common_symptoms": "Spongy rear pedal, squealing under braking, ABS warning lamp.",
+      "inspection_guidance": [
+        "Check rear fluid reservoir window (Metro) or brake pedal play & wear arrow (Retro).",
+        "Wipe rear ABS tone ring slots clean where fitted."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

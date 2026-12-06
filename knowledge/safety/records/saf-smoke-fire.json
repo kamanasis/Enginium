@@ -1,0 +1,28 @@
+{
+  "hazard_id": "saf-smoke-fire",
+  "hazard_description": "Visible flames, thick smoke, or burning insulation/oil smoke from the vehicle.",
+  "observable_warning_signs": [
+    "Flames",
+    "Thick white, blue, or acrid electrical smoke",
+    "Melting plastic or wiring smell"
+  ],
+  "immediate_safe_actions": [
+    "Stop safely, switch engine/ignition OFF, and move well away from the vehicle.",
+    "Call emergency services (112 / 108) if flames are present."
+  ],
+  "actions_to_avoid": [
+    "Do NOT attempt to fight flames near the fuel tank.",
+    "Do NOT restart the vehicle."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Emergency services for active fire; qualified technician inspection before any future use.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-diagnosis-rules"
+  ],
+  "verification_status": "verified"
+}

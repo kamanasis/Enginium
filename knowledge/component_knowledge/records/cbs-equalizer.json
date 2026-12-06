@@ -1,0 +1,76 @@
+{
+  "component_id": "cbs-equalizer",
+  "component_name": "Combi-Brake System (CBS) Equalizer Linkage",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "Combi-Brake System (CBS)",
+  "general_mechanical_explanation": "Mechanical proportioning lever behind front handlebar cowl distributes left-lever pull to both front and rear brakes.",
+  "operating_principle": "Mechanical proportioning lever behind front handlebar cowl distributes left-lever pull to both front and rear brakes.",
+  "physical_location": "Steering neck / front apron brake equalizer bracket",
+  "related_components": [
+    "front-drum-brake",
+    "rear-drum-brake",
+    "rear-brake-cable"
+  ],
+  "common_symptoms": [
+    "Left lever feels excessively hard, front wheel grabbing violently during light rear braking, uneven wear."
+  ],
+  "inspection_guidance": [
+    "Remove front handlebar cowl (front and rear halves, 6 screws).",
+    "Inspect the central CBS pivot rocker arm connected to the left brake lever."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect and lubricate CBS equalizer pivot every 8,000 km.",
+    "required_tools": [
+      "Philips Screwdriver",
+      "10mm Open Spanner",
+      "White Lithium Grease Spray"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Ensure front brake free play is calibrated AFTER rear brake free play is set, in exact factory CBS sequence.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Steering neck / front apron brake equalizer bracket",
+      "common_symptoms": "Left lever feels excessively hard, front wheel grabbing violently during light rear braking, uneven wear.",
+      "inspection_guidance": [
+        "Remove front handlebar cowl (front and rear halves, 6 screws).",
+        "Inspect the central CBS pivot rocker arm connected to the left brake lever."
+      ],
+      "maintenance_interval_catalogue": "Inspect and lubricate CBS equalizer pivot every 8,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

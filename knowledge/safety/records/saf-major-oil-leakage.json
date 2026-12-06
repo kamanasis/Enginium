@@ -1,0 +1,26 @@
+{
+  "hazard_id": "saf-major-oil-leakage",
+  "hazard_description": "Rapid engine oil loss or oil spraying onto rear tyre, brakes, or hot exhaust.",
+  "observable_warning_signs": [
+    "Continuous oil drip or stream",
+    "Oily rear tyre tread/sidewall",
+    "Blue smoke from oil on exhaust"
+  ],
+  "immediate_safe_actions": [
+    "Stop riding immediately — oil on a tyre causes sudden loss of grip and low oil seizes the engine."
+  ],
+  "actions_to_avoid": [
+    "Do NOT keep riding to \"make it home\"."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Transport to workshop for seal/gasket/drain-plug repair and tyre/brake degreasing.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

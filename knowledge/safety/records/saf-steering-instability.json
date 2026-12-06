@@ -1,0 +1,29 @@
+{
+  "hazard_id": "saf-steering-instability",
+  "hazard_description": "Handlebar wobble, steering head binding/notchiness, or sudden pull to one side.",
+  "observable_warning_signs": [
+    "Front-end tank-slapper/shimmy",
+    "Steering catches at center",
+    "Visible fork misalignment"
+  ],
+  "immediate_safe_actions": [
+    "Slow down smoothly without slamming front brake and pull off the road.",
+    "Inspect tyre pressure and visible fasteners once stopped."
+  ],
+  "actions_to_avoid": [
+    "Do NOT ride at highway speed with steering wobble.",
+    "Do NOT ignore post-impact fork/stem damage."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Qualified technician check of steering bearings, forks, and front wheel alignment.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "verified"
+}

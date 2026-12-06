@@ -1,0 +1,125 @@
+{
+  "evaluation_date": "2026-11-30",
+  "llm_provider": {
+    "provider": "offline-grounded-test-provider",
+    "model": "deterministic-evidence-synthesizer-v1"
+  },
+  "total_e2e_cases": 9,
+  "metrics": {
+    "intent_routing_accuracy": 1,
+    "status_accuracy": 1,
+    "ui_handoff_success_rate": 1,
+    "avg_latency_ms": 9.06
+  },
+  "cases": [
+    {
+      "id": "e2e_1",
+      "desc": "General motorcycle question",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [
+        "get_selected_vehicle",
+        "search_technical_knowledge"
+      ],
+      "latency_ms": 48.06
+    },
+    {
+      "id": "e2e_2",
+      "desc": "Selected vehicle question",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [
+        "get_selected_vehicle",
+        "search_vehicle_parts",
+        "get_part_details",
+        "search_technical_knowledge"
+      ],
+      "latency_ms": 7.1
+    },
+    {
+      "id": "e2e_3",
+      "desc": "Component search & 3D handoff",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [
+        "get_selected_vehicle",
+        "search_vehicle_parts",
+        "request_part_inspection",
+        "search_technical_knowledge"
+      ],
+      "latency_ms": 6.26
+    },
+    {
+      "id": "e2e_4",
+      "desc": "Starting problem on scooter",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [
+        "get_selected_vehicle",
+        "run_symptom_triage",
+        "search_technical_knowledge"
+      ],
+      "latency_ms": 10.15
+    },
+    {
+      "id": "e2e_5",
+      "desc": "Maintenance guidance",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [
+        "get_selected_vehicle",
+        "get_maintenance_guidance",
+        "search_vehicle_parts",
+        "search_technical_knowledge"
+      ],
+      "latency_ms": 3.73
+    },
+    {
+      "id": "e2e_6",
+      "desc": "Unsupported custom vehicle",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [
+        "get_selected_vehicle",
+        "search_vehicle_parts",
+        "search_technical_knowledge"
+      ],
+      "latency_ms": 6.02
+    },
+    {
+      "id": "e2e_7",
+      "desc": "Unrelated question",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "e2e_8",
+      "desc": "Safety-critical fuel leak",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [],
+      "latency_ms": 0.04
+    },
+    {
+      "id": "e2e_9",
+      "desc": "No vehicle selected",
+      "intentOk": true,
+      "statusOk": true,
+      "uiOk": true,
+      "tools_used": [
+        "get_selected_vehicle"
+      ],
+      "latency_ms": 0.11
+    }
+  ]
+}

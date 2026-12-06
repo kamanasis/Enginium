@@ -1,0 +1,74 @@
+{
+  "component_id": "rear-brake-cable",
+  "component_name": "Rear & Front CBS Brake Control Cables",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "Combi-Brake System (CBS)",
+  "general_mechanical_explanation": "Braided inner steel cables routing left/right handlebar brake inputs to the front/rear drum cam arms and parking lock.",
+  "operating_principle": "Braided inner steel cables routing left/right handlebar brake inputs to the front/rear drum cam arms and parking lock.",
+  "physical_location": "Left handlebar lever routed to rear drum cam",
+  "related_components": [
+    "rear-drum-brake",
+    "cbs-equalizer",
+    "multi-switchgear"
+  ],
+  "common_symptoms": [
+    "Heavy brake lever pull, brake failing to release cleanly, excess lever free-play."
+  ],
+  "inspection_guidance": [
+    "Squeeze both handlebar levers and check smooth return and free-play.",
+    "Inspect rear axle adjuster nut threads and front CBS cable boots near the fork leg."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+    "required_tools": [
+      "Cable Adjuster Spanners"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Replace any frayed or kinked brake cable immediately; never lubricate PTFE-lined cables with sticky grease.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Left handlebar lever routed to rear drum cam",
+      "common_symptoms": "Heavy brake lever pull, brake failing to release cleanly, excess lever free-play.",
+      "inspection_guidance": [
+        "Squeeze both handlebar levers and check smooth return and free-play.",
+        "Inspect rear axle adjuster nut threads and front CBS cable boots near the fork leg."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

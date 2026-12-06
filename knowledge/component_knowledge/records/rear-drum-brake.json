@@ -1,0 +1,78 @@
+{
+  "component_id": "rear-drum-brake",
+  "component_name": "130mm Rear Drum Brake & Brake Shoes",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "Combi-Brake System (CBS)",
+  "general_mechanical_explanation": "Provides primary rear-wheel stopping force via handlebar left lever; linked through CBS equalizer.",
+  "operating_principle": "Provides primary rear-wheel stopping force via handlebar left lever; linked through CBS equalizer.",
+  "physical_location": "Rear wheel hub backing plate",
+  "related_components": [
+    "cbs-equalizer",
+    "front-drum-brake",
+    "rear-wheel",
+    "rear-brake-cable"
+  ],
+  "common_symptoms": [
+    "Left brake lever pulling all the way to the grip, poor braking distance, shuddering on deceleration."
+  ],
+  "inspection_guidance": [
+    "Loosen rear brake cable adjuster nut completely.",
+    "Remove exhaust muffler to gain clearance to rear wheel."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect every 4,000 km; replace shoes every 12,000 - 16,000 km.",
+    "required_tools": [
+      "24mm Socket & Breaker Bar",
+      "14mm Socket (Exhaust)",
+      "Brake Cleaner",
+      "New Rear Brake Shoes"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Rear axle nut is torqued to a very tight 118 Nm. Use a solid 24mm socket and hold rear brake lever tightly.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Rear wheel hub backing plate",
+      "common_symptoms": "Left brake lever pulling all the way to the grip, poor braking distance, shuddering on deceleration.",
+      "inspection_guidance": [
+        "Loosen rear brake cable adjuster nut completely.",
+        "Remove exhaust muffler to gain clearance to rear wheel."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 4,000 km; replace shoes every 12,000 - 16,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

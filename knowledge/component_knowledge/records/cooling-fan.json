@@ -1,0 +1,74 @@
+{
+  "component_id": "cooling-fan",
+  "component_name": "Forced Air Cooling Fan & Shroud",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Thermal Management & Lubrication",
+  "category": "Cooling & Lubrication",
+  "subcategory": "Thermal Cooling",
+  "general_mechanical_explanation": "Polypropylene radial fan bolted to magneto flywheel forces ambient air through shrouds over cylinder fins.",
+  "operating_principle": "Polypropylene radial fan bolted to magneto flywheel forces ambient air through shrouds over cylinder fins.",
+  "physical_location": "Right side engine shroud cover",
+  "related_components": [
+    "cylinder-block",
+    "engine-oil"
+  ],
+  "common_symptoms": [
+    "Engine running excessively hot, thermal cut-off, rattling buzz at high RPM from right engine side."
+  ],
+  "inspection_guidance": [
+    "Remove right lower side body panel.",
+    "Remove 4x 8mm bolts securing the plastic fan cover/shroud."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect fan blades every 8,000 km for debris or cracks.",
+    "required_tools": [
+      "8mm & 10mm Sockets",
+      "#2 Philips Screwdriver"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never run the engine with the plastic fan shroud removed, as airflow will bypass the cylinder block and seize it.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Right side engine shroud cover",
+      "common_symptoms": "Engine running excessively hot, thermal cut-off, rattling buzz at high RPM from right engine side.",
+      "inspection_guidance": [
+        "Remove right lower side body panel.",
+        "Remove 4x 8mm bolts securing the plastic fan cover/shroud."
+      ],
+      "maintenance_interval_catalogue": "Inspect fan blades every 8,000 km for debris or cracks.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

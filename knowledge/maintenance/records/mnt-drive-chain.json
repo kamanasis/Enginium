@@ -1,0 +1,50 @@
+{
+  "procedure_id": "mnt-drive-chain",
+  "title": "Drive Chain Inspection, Cleaning & Lubrication",
+  "applicable_vehicle_types": [
+    "motorcycle"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350"
+  ],
+  "purpose": "Prevent premature sprocket wear, chain snap, and jerky power delivery.",
+  "required_tools": [
+    "Center stand or paddock stand",
+    "Grunge brush",
+    "Ruler/scale for slack",
+    "Wrenches (if adjusting slack)"
+  ],
+  "required_materials": [
+    "O-ring safe chain cleaner",
+    "Motorcycle chain lube"
+  ],
+  "difficulty_level": "Basic maintenance",
+  "safety_precautions": [
+    "NEVER clean or lubricate the chain with the engine running or transmission in gear — severe finger/hand amputation hazard.",
+    "Wear eye protection when brushing."
+  ],
+  "preparation": [
+    "Park motorcycle on center stand or rear paddock stand with transmission in NEUTRAL and key OFF."
+  ],
+  "step_by_step_procedure": [
+    "Measure vertical chain slack at midpoint between sprockets; compare with owner manual spec (Unavailable — verify per model).",
+    "Rotate rear wheel by hand only to inspect for tight spots, kinked links, or hooked sprocket teeth.",
+    "Apply chain cleaner, scrub gently with soft brush, wipe dry with rag.",
+    "Apply chain lube to inner rollers while spinning wheel by hand; wipe excess."
+  ],
+  "common_mistakes": [
+    "Using engine idle in 1st gear to spin the wheel while cleaning.",
+    "Over-tightening chain slack (damages gearbox output bearing)."
+  ],
+  "professional_service_conditions": "Uneven tight spots, missing O-rings, hooked sprockets, or rear-axle alignment uncertainty.",
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

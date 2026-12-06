@@ -1,0 +1,77 @@
+{
+  "component_id": "final-gearbox",
+  "component_name": "Final Drive Reduction Gearbox & Oil",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "Scooter Final Reduction",
+  "general_mechanical_explanation": "Two-stage helical gear reduction unit transfers CVT output shaft rotation to rear wheel axle.",
+  "operating_principle": "Two-stage helical gear reduction unit transfers CVT output shaft rotation to rear wheel axle.",
+  "physical_location": "Rear axle left reduction gear housing",
+  "related_components": [
+    "v-belt",
+    "centrifugal-clutch",
+    "rear-wheel"
+  ],
+  "common_symptoms": [
+    "High-pitched whining or humming noise from rear wheel at speeds above 35 km/h, oil dripping near rear tyre."
+  ],
+  "inspection_guidance": [
+    "Locate the final drive drain and check bolts near the left rear wheel hub.",
+    "Place oil drain tray under drain bolt (12mm) and remove bolt."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Replace final drive gear oil (120 ml SAE 10W-30 / 80W-90) every 10,000 km.",
+    "required_tools": [
+      "12mm Ring Spanner",
+      "100ml Plastic Syringe",
+      "Drain Tray",
+      "120ml Gear Oil"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Inspect rear axle oil seal regularly. Leaking gear oil will contaminate the rear drum brake shoes.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Rear axle left reduction gear housing",
+      "common_symptoms": "High-pitched whining or humming noise from rear wheel at speeds above 35 km/h, oil dripping near rear tyre.",
+      "inspection_guidance": [
+        "Locate the final drive drain and check bolts near the left rear wheel hub.",
+        "Place oil drain tray under drain bolt (12mm) and remove bolt."
+      ],
+      "maintenance_interval_catalogue": "Replace final drive gear oil (120 ml SAE 10W-30 / 80W-90) every 10,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

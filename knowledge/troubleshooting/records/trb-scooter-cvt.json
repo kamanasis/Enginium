@@ -1,0 +1,57 @@
+{
+  "record_id": "trb-scooter-cvt",
+  "problem_title": "Scooter CVT shudder, belt slip, or variator rattle",
+  "applicable_vehicle_types": [
+    "scooter"
+  ],
+  "applicable_models": [
+    "activa"
+  ],
+  "related_systems": [
+    "Clutch & Final Drivetrain"
+  ],
+  "related_components": [
+    "v-belt",
+    "variator-rollers",
+    "centrifugal-clutch",
+    "clutch-bell",
+    "final-gearbox"
+  ],
+  "observable_symptoms": [
+    "Shuddering on take-off",
+    "High engine RPM with sluggish acceleration",
+    "Rattling from left rear transmission case",
+    "Whine from rear hub"
+  ],
+  "possible_causes": [
+    "Glazed or cracked CVT V-belt",
+    "Flat-spotted variator roller weights",
+    "Glazed centrifugal clutch shoes or warped clutch bell",
+    "Worn final-reduction gearbox bearings/oil"
+  ],
+  "cause_explanations": {
+    "v-belt": "A worn or oil-contaminated V-belt slips on pulley faces under load.",
+    "variator-rollers": "Flat spots prevent smooth pulley ratio expansion."
+  },
+  "follow_up_questions": [
+    "Does the scooter shudder specifically during initial take-off?",
+    "Is the noise coming from the left CVT cover?"
+  ],
+  "safe_initial_checks": [
+    "Listen for external rattles with scooter on center stand (do not open CVT cover with engine running).",
+    "Check for oil leaks beneath the rear final-gearbox drain/hub."
+  ],
+  "recommended_actions": [
+    "Schedule CVT belt, roller, and clutch shoe inspection at a scooter workshop."
+  ],
+  "required_tools": [
+    "None for owner visual check; CVT disassembly requires specialized pulley holders"
+  ],
+  "professional_service_conditions": "All internal CVT belt, variator, centrifugal clutch, and final-gearbox servicing.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

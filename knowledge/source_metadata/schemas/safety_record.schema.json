@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enginium Safety Hazard Record",
+  "type": "object",
+  "required": [
+    "hazard_id", "hazard_description", "observable_warning_signs", "immediate_safe_actions",
+    "actions_to_avoid", "riding_unsafe", "professional_assistance_requirements",
+    "applicable_vehicle_types", "safety_classification", "source_references", "verification_status"
+  ],
+  "properties": {
+    "hazard_id": { "type": "string", "minLength": 1 },
+    "riding_unsafe": { "type": "boolean" },
+    "applicable_vehicle_types": { "type": "array", "items": { "type": "string", "enum": ["motorcycle", "scooter"] }, "minItems": 1 },
+    "safety_classification": { "type": "string", "enum": ["beginner", "intermediate", "professional", "critical_stop"] },
+    "verification_status": { "type": "string", "enum": ["verified", "enginium_catalogue", "pending_verification"] },
+    "source_references": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+  }
+}

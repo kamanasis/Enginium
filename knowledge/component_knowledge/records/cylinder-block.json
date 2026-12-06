@@ -1,0 +1,227 @@
+{
+  "component_id": "cylinder-block",
+  "component_name": "Cylinder Block & Bore",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Powertrain & Valvetrain",
+  "category": "Engine & Internals",
+  "subcategory": "Core Cylinder & Crankcase",
+  "general_mechanical_explanation": "Precision-machined cast iron / aluminum cylinder barrel guiding piston movement and dissipating combustion heat through cooling fins.",
+  "operating_principle": "Precision-machined cast iron / aluminum cylinder barrel guiding piston movement and dissipating combustion heat through cooling fins.",
+  "physical_location": "Center engine block above crankcase",
+  "related_components": [
+    "piston-rings",
+    "valves-tappets",
+    "spark-plug",
+    "engine-oil"
+  ],
+  "common_symptoms": [
+    "Low compression below 120 psi, audible piston slap knock on cold idle.",
+    "Piston slap rattling noise under cold idle, rapid loss of engine oil, compression below 9.0 bar.",
+    "Low engine compression, blow-by gases puffing from crankcase breather tube, chronic oil loss.",
+    "Oil misting around cylinder base, compression loss, blue exhaust smoke.",
+    "Elevated sump temperature in traffic, oil mist around front oil cooler lines.",
+    "Heat soak in traffic, oil sheen around base joint."
+  ],
+  "inspection_guidance": [
+    "Drain engine oil and remove exhaust pipe, carburetor, and cylinder head bolts.",
+    "Carefully tap the cylinder block with a soft mallet to break the base gasket seal."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Check compression during major services every 12,000 km.",
+    "required_tools": [
+      "Torque Wrench",
+      "Bore Gauge",
+      "Plastic Mallet",
+      "Gasket Scraper"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never reuse a crushed cylinder base gasket or head gasket as oil leaks and air suction will occur.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Center engine block above crankcase",
+      "common_symptoms": "Low compression below 120 psi, audible piston slap knock on cold idle.",
+      "inspection_guidance": [
+        "Drain engine oil and remove exhaust pipe, carburetor, and cylinder head bolts.",
+        "Carefully tap the cylinder block with a soft mallet to break the base gasket seal."
+      ],
+      "maintenance_interval_catalogue": "Check compression during major services every 12,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Center engine block above crankcase",
+      "common_symptoms": "Piston slap rattling noise under cold idle, rapid loss of engine oil, compression below 9.0 bar.",
+      "inspection_guidance": [
+        "Strip body panels and drop engine cooling shroud.",
+        "Unbolt cylinder head bolts in diagonal sequence."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 40,000 km or upon top-end rebuild.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Center engine block above crankcase",
+      "common_symptoms": "Low engine compression, blow-by gases puffing from crankcase breather tube, chronic oil loss.",
+      "inspection_guidance": [
+        "Strip top-end engine assemblies.",
+        "Slide cylinder block off studs, inspect bore cross-hatch hone marks with flashlight."
+      ],
+      "maintenance_interval_catalogue": "Inspect during top-end servicing; bore tolerance limit: 57.08 mm.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Center engine block above crankcase",
+      "common_symptoms": "Oil misting around cylinder base, compression loss, blue exhaust smoke.",
+      "inspection_guidance": [
+        "Inspect cooling fins and cylinder base gasket while engine is clean and dead cold.",
+        "Brush mud out from between cooling fins using a soft nylon brush."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Center engine block above crankcase",
+      "common_symptoms": "Elevated sump temperature in traffic, oil mist around front oil cooler lines.",
+      "inspection_guidance": [
+        "Inspect cylinder cooling fins and front oil-cooler lines for seepage when cold.",
+        "Clean road debris gently from the oil cooler mesh with mild detergent water."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Center engine block above crankcase",
+      "common_symptoms": "Heat soak in traffic, oil sheen around base joint.",
+      "inspection_guidance": [
+        "Brush road dust out between cylinder cooling fins once cold.",
+        "Inspect cylinder base and rocker cover perimeter for oil weeping."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": {
+        "engine_displacement_cc": 97.2
+      },
+      "oem_verification_note": "Dimensional/sprocket/drum values cross-referenced with Hero Splendor+ FI Owner Manual (Dec 2021, pp. 5-6)."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

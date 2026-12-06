@@ -1,0 +1,28 @@
+{
+  "hazard_id": "saf-wheel-instability",
+  "hazard_description": "Lateral wheel play, loose axle nut, broken spokes, or failed wheel hub bearings.",
+  "observable_warning_signs": [
+    "Clunking or grinding from wheel hub",
+    "Rear-end weave in corners",
+    "Visible wheel wobble when spun"
+  ],
+  "immediate_safe_actions": [
+    "Stop riding immediately and park safely.",
+    "Do not load or ride the vehicle."
+  ],
+  "actions_to_avoid": [
+    "Do NOT ride with a loose axle or failing wheel bearing (risk of wheel lockup)."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Workshop bearing/axle replacement and torque verification.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-diagnosis-rules"
+  ],
+  "verification_status": "enginium_catalogue"
+}

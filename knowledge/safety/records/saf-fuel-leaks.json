@@ -1,0 +1,30 @@
+{
+  "hazard_id": "saf-fuel-leaks",
+  "hazard_description": "Active petrol/fuel leak or strong raw fuel smell near hot engine or electrical components.",
+  "observable_warning_signs": [
+    "Smell of raw petrol",
+    "Dripping fuel from tank, petcock, carburetor, or EFI hose",
+    "Wet stain under parked vehicle"
+  ],
+  "immediate_safe_actions": [
+    "Stop riding immediately and switch ignition OFF.",
+    "Move the vehicle to open air away from buildings, sparks, open flames, and hot exhausts.",
+    "Keep bystanders clear."
+  ],
+  "actions_to_avoid": [
+    "Do NOT crank or start the engine.",
+    "Do NOT use lighters, switches, or non-insulated tools near the leak.",
+    "Do NOT ride to a workshop."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Mandatory qualified technician inspection and transport before restarting.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-diagnosis-rules"
+  ],
+  "verification_status": "verified"
+}

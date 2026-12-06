@@ -1,0 +1,63 @@
+{
+  "record_id": "trb-tyres-wheels",
+  "problem_title": "Tyre vibration, uneven wear, or wheel wobble",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Rolling Stock & Hub Bearings"
+  ],
+  "related_components": [
+    "front-tyre",
+    "rear-tyre",
+    "front-wheel",
+    "rear-wheel",
+    "wheel-bearings"
+  ],
+  "observable_symptoms": [
+    "Handlebar shimmy or rear-end weave",
+    "Cupped/uneven tyre tread",
+    "Humming or grinding from wheel hub"
+  ],
+  "possible_causes": [
+    "Incorrect tyre inflation pressure",
+    "Embedded nail/puncture or sidewall bulge",
+    "Worn wheel hub bearings",
+    "Bent rim or unbalanced wheel"
+  ],
+  "cause_explanations": {
+    "wheel-bearings": "Worn hub bearings allow lateral wheel play and cause dangerous wobble."
+  },
+  "follow_up_questions": [
+    "When were tyre pressures last checked cold?",
+    "Are there any bulges, cracks, or embedded objects in the tread?"
+  ],
+  "safe_initial_checks": [
+    "Inspect tyre tread and sidewalls visually with a torch.",
+    "Check cold tyre pressure with a gauge."
+  ],
+  "recommended_actions": [
+    "Do not ride on a tyre with sidewall bulges, exposed cords, or noticeable wheel wobble.",
+    "Have wheel bearings/alignment checked by a technician."
+  ],
+  "required_tools": [
+    "Tyre pressure gauge",
+    "Torch"
+  ],
+  "professional_service_conditions": "Wheel bearing replacement, bent rim repair, or structural tyre damage.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

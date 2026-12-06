@@ -1,0 +1,66 @@
+{
+  "record_id": "trb-oil-coolant-leakage",
+  "problem_title": "Engine oil or fluid seepage/leakage",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Thermal Management & Lubrication",
+    "Damping & Steering Geometry"
+  ],
+  "related_components": [
+    "engine-oil",
+    "oil-filter",
+    "cylinder-block",
+    "telescopic-forks",
+    "front-telescopic-forks",
+    "final-gearbox"
+  ],
+  "observable_symptoms": [
+    "Oil spots under parked vehicle",
+    "Wet oily film on crankcase or fork stanchions",
+    "Smoke from oil dripping onto hot exhaust"
+  ],
+  "possible_causes": [
+    "Loose drain plug or crushed washer",
+    "Worn crankcase/valve-cover gasket",
+    "Leaking front fork oil seal (contaminating front brake)",
+    "Worn final-drive seal"
+  ],
+  "cause_explanations": {
+    "engine-oil": "Loss of oil risks rapid internal engine seizure.",
+    "telescopic-forks": "Fork oil leaking onto the front brake disc/drum severely reduces braking."
+  },
+  "follow_up_questions": [
+    "Is oil dripping onto the tyre, brake disc, or hot exhaust?",
+    "How fast is the oil level dropping?"
+  ],
+  "safe_initial_checks": [
+    "Place cardboard under parked vehicle (engine off) to locate drip position.",
+    "Check engine oil level before riding."
+  ],
+  "recommended_actions": [
+    "Do not ride if oil is dripping onto tyres/brakes or oil level is below minimum.",
+    "Have gaskets/seals replaced by a technician."
+  ],
+  "required_tools": [
+    "Torch",
+    "Clean rag"
+  ],
+  "professional_service_conditions": "Active dripping leaks, fork seal leaks, or low oil pressure/level.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,28 @@
+{
+  "hazard_id": "saf-electrical-short-circuits",
+  "hazard_description": "Electrical short circuit, melted wiring insulation, or repeated main-fuse failure.",
+  "observable_warning_signs": [
+    "Acrid burning plastic smell",
+    "Sparks or hot wiring harness",
+    "Main fuse blows immediately on key-on"
+  ],
+  "immediate_safe_actions": [
+    "Switch ignition OFF immediately and disconnect the battery negative (-) terminal when safe."
+  ],
+  "actions_to_avoid": [
+    "NEVER bridge a fuse with wire or foil.",
+    "Do NOT bypass safety switches (side-stand/clutch/neutral)."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Qualified technician harness inspection to prevent electrical fire.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "verified"
+}

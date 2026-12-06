@@ -1,0 +1,75 @@
+{
+  "component_id": "rear-nitrox-shocks",
+  "component_name": "Twin Nitrox Gas-Charged Rear Shock Absorbers",
+  "applicable_models": [
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Damping & Steering Geometry",
+  "category": "Suspension & Steering",
+  "subcategory": "Rear Suspension & Swingarm",
+  "general_mechanical_explanation": "Twin hydraulic dampers with external gold nitrogen gas reservoirs prevent oil foaming during aggressive riding.",
+  "operating_principle": "Twin hydraulic dampers with external gold nitrogen gas reservoirs prevent oil foaming during aggressive riding.",
+  "physical_location": "Twin gas-charged dampers at swingarm & sub-frame",
+  "related_components": [
+    "swingarm",
+    "rear-wheel",
+    "cush-drive"
+  ],
+  "common_symptoms": [
+    "Pulsing rear pogo-stick bounce after bumps, cornering wallow, bottoming out with pillion."
+  ],
+  "inspection_guidance": [
+    "Place bike on center stand so rear suspension is completely unloaded.",
+    "Inspect gold nitrogen piggyback canisters for physical stone damage."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect for oil misting every 5,000 km; adjust 5-step preload for rider weight.",
+    "required_tools": [
+      "C-Hook Preload Pin Spanner",
+      "14mm & 12mm Sockets & Ratchet"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Always set the preload step equally on both left and right shocks. Unequal preload twists the swingarm.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Twin gas-charged dampers at swingarm & sub-frame",
+      "common_symptoms": "Pulsing rear pogo-stick bounce after bumps, cornering wallow, bottoming out with pillion.",
+      "inspection_guidance": [
+        "Place bike on center stand so rear suspension is completely unloaded.",
+        "Inspect gold nitrogen piggyback canisters for physical stone damage."
+      ],
+      "maintenance_interval_catalogue": "Inspect for oil misting every 5,000 km; adjust 5-step preload for rider weight.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,166 @@
+{
+  "component_id": "fuel-pump",
+  "component_name": "In-Tank Electric Fuel Pump (BS6 PGM-FI)",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "scooter",
+    "motorcycle"
+  ],
+  "system": "Fuel Delivery & Air Induction",
+  "category": "Fuel & Intake",
+  "subcategory": "Fuel Storage & Supply",
+  "general_mechanical_explanation": "Submerged 12V DC electric micro-pump pressurises fuel to 294 kPa (3.0 bar) to feed the injector.",
+  "operating_principle": "Submerged 12V DC electric micro-pump pressurises fuel to 294 kPa (3.0 bar) to feed the injector.",
+  "physical_location": "Submerged inside fuel tank lower assembly",
+  "related_components": [
+    "fuel-tank",
+    "throttle-body",
+    "ecu-module",
+    "battery"
+  ],
+  "common_symptoms": [
+    "Whining pump noise missing when ignition is turned ON, sudden engine stalling under load.",
+    "No priming hum when turning ignition ON, fuel starvation on long climbs.",
+    "Silence on key-on priming, high-RPM lean hesitation.",
+    "Weak pump prime hum, fuel starvation under sustained throttle."
+  ],
+  "inspection_guidance": [
+    "Turn ignition OFF, remove rear center cowl to access fuel tank top.",
+    "Press green tabs on quick-connect high-pressure fuel hose to release line."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clean strainer every 15,000 km; replace pump if pressure drops below 2.5 bar.",
+    "required_tools": [
+      "10mm T-Spanner",
+      "Fuel Pressure Gauge",
+      "Safety Glasses",
+      "Shop Towel"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Zero open flames or sparks! Fuel line is under high pressure (3 bar). Wrap rag around quick-connector when disconnecting.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Submerged inside fuel tank lower assembly",
+      "common_symptoms": "Whining pump noise missing when ignition is turned ON, sudden engine stalling under load.",
+      "inspection_guidance": [
+        "Turn ignition OFF, remove rear center cowl to access fuel tank top.",
+        "Press green tabs on quick-connect high-pressure fuel hose to release line."
+      ],
+      "maintenance_interval_catalogue": "Clean strainer every 15,000 km; replace pump if pressure drops below 2.5 bar.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Submerged inside fuel tank lower assembly",
+      "common_symptoms": "No priming hum when turning ignition ON, fuel starvation on long climbs.",
+      "inspection_guidance": [
+        "Listen briefly for the electric pump priming hum when turning the ignition switch ON.",
+        "Avoid running the tank chronically near empty so the submerged pump stays cooled."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Submerged inside fuel tank lower assembly",
+      "common_symptoms": "Silence on key-on priming, high-RPM lean hesitation.",
+      "inspection_guidance": [
+        "Confirm fuel pump priming sound when switching ignition ON.",
+        "Keep fuel level above reserve before high-speed highway stretches."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Submerged inside fuel tank lower assembly",
+      "common_symptoms": "Weak pump prime hum, fuel starvation under sustained throttle.",
+      "inspection_guidance": [
+        "Listen briefly for the electric pump priming hum when switching key ON.",
+        "Avoid repeatedly running the tank near dry."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

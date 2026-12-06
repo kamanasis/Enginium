@@ -1,0 +1,77 @@
+{
+  "component_id": "carburetor-fi",
+  "component_name": "Mikuni CV Carburetor (BS4) / Throttle Body (BS6)",
+  "applicable_models": [
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Fuel Delivery & Air Induction",
+  "category": "Fuel & Intake",
+  "subcategory": "Fuel Metering",
+  "general_mechanical_explanation": "Vacuum diaphragm constant velocity carburetor with TPS sensor (BS4) or electronic fuel injector (BS6).",
+  "operating_principle": "Vacuum diaphragm constant velocity carburetor with TPS sensor (BS4) or electronic fuel injector (BS6).",
+  "physical_location": "Intake tract between airbox and cylinder head",
+  "related_components": [
+    "air-filter",
+    "fuel-cock",
+    "fuel-tank",
+    "spark-plug"
+  ],
+  "common_symptoms": [
+    "Engine refusing to idle without choke, fuel overflow dripping from drain tube, bogging on hard throttle snap."
+  ],
+  "inspection_guidance": [
+    "Turn fuel petcock OFF, loosen float bowl drain screw (flathead) to empty fuel.",
+    "Loosen intake manifold clamp and airbox rubber boot clamp."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clean jets and float bowl every 10,000 km; verify idle speed (1,400 ± 100 RPM).",
+    "required_tools": [
+      "Carburetor Cleaner Spray",
+      "#1 & #2 Philips Screwdrivers",
+      "Precision Flathead Screwdriver"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Fuel is highly inflammable. Drain float bowl completely into container before loosening carburetor bands.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Intake tract between airbox and cylinder head",
+      "common_symptoms": "Engine refusing to idle without choke, fuel overflow dripping from drain tube, bogging on hard throttle snap.",
+      "inspection_guidance": [
+        "Turn fuel petcock OFF, loosen float bowl drain screw (flathead) to empty fuel.",
+        "Loosen intake manifold clamp and airbox rubber boot clamp."
+      ],
+      "maintenance_interval_catalogue": "Clean jets and float bowl every 10,000 km; verify idle speed (1,400 ± 100 RPM).",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,163 @@
+{
+  "component_id": "ecu-module",
+  "component_name": "PGM-FI Electronic Control Unit (ECU / ECM)",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "scooter",
+    "motorcycle"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Ignition & Engine Management",
+  "general_mechanical_explanation": "Calculates injection timing and spark advance 100 times per second using TPS, MAP, O2, and EOT data.",
+  "operating_principle": "Calculates injection timing and spark advance 100 times per second using TPS, MAP, O2, and EOT data.",
+  "physical_location": "Weather-sealed engine control bay near battery/throttle body",
+  "related_components": [
+    "throttle-body",
+    "oxygen-sensor",
+    "fuel-pump",
+    "ignition-coil"
+  ],
+  "common_symptoms": [
+    "Check Engine Light (MIL) blinking specific fault codes (e.g. 7 blinks = EOT sensor), no spark, no fuel pump prime.",
+    "Illuminated MIL check-engine light, fuel pump refusing to prime, no spark.",
+    "MIL engine lamp illuminated, fuel/spark cutout.",
+    "Engine warning MIL light, no fuel-pump prime."
+  ],
+  "inspection_guidance": [
+    "Locate the ECM unit mounted inside the front nose shield apron.",
+    "Inspect the 33-pin waterproof multi-coupler for green copper corrosion or moisture."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Diagnostic self-test via DLC connector if MIL flashes.",
+    "required_tools": [
+      "DLC Diagnostic Link Connector Jumper",
+      "Digital Multimeter",
+      "#2 Philips Screwdriver"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Never disconnect ECU wiring harness couplers while the ignition key is switched ON.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Weather-sealed engine control bay near battery/throttle body",
+      "common_symptoms": "Check Engine Light (MIL) blinking specific fault codes (e.g. 7 blinks = EOT sensor), no spark, no fuel pump prime.",
+      "inspection_guidance": [
+        "Locate the ECM unit mounted inside the front nose shield apron.",
+        "Inspect the 33-pin waterproof multi-coupler for green copper corrosion or moisture."
+      ],
+      "maintenance_interval_catalogue": "Diagnostic self-test via DLC connector if MIL flashes.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Weather-sealed engine control bay near battery/throttle body",
+      "common_symptoms": "Illuminated MIL check-engine light, fuel pump refusing to prime, no spark.",
+      "inspection_guidance": [
+        "Verify battery voltage health and main fuses cleanly if MIL illuminates.",
+        "Have diagnostic fault codes read via OBD port by a qualified workshop."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Weather-sealed engine control bay near battery/throttle body",
+      "common_symptoms": "MIL engine lamp illuminated, fuel/spark cutout.",
+      "inspection_guidance": [
+        "Inspect under-seat relays and main fuses cleanly if MIL illuminates; read codes at an authorized workshop."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Weather-sealed engine control bay near battery/throttle body",
+      "common_symptoms": "Engine warning MIL light, no fuel-pump prime.",
+      "inspection_guidance": [
+        "Inspect fuses and battery voltage if MIL illuminates; read codes at an authorized workshop."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

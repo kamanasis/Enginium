@@ -1,0 +1,78 @@
+{
+  "component_id": "v-belt",
+  "component_name": "Kevlar Reinforced Drive V-Belt",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "CVT Transmission",
+  "general_mechanical_explanation": "Transfers rotating torque between the front variator pulley and rear centrifugal driven pulley.",
+  "operating_principle": "Transfers rotating torque between the front variator pulley and rear centrifugal driven pulley.",
+  "physical_location": "Left CVT transmission case between variator and driven pulley",
+  "related_components": [
+    "variator-rollers",
+    "centrifugal-clutch",
+    "clutch-bell",
+    "final-gearbox"
+  ],
+  "common_symptoms": [
+    "Slipping under steep climbs, rubber burning smell, sudden total loss of propulsion while engine revs."
+  ],
+  "inspection_guidance": [
+    "Remove the 8mm bolts on the left transmission case cover and remove case.",
+    "Loosen front variator nut (17mm) and rear clutch outer bell nut (14mm)."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect every 8,000 km, replace mandatory at 20,000 km.",
+    "required_tools": [
+      "8mm T-Spanner",
+      "17mm & 14mm Sockets",
+      "Universal Pulley Holder",
+      "Vernier Caliper"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Inspect belt width with vernier caliper (service limit: 17.5 mm). Always mount with directional arrow pointing forward.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Left CVT transmission case between variator and driven pulley",
+      "common_symptoms": "Slipping under steep climbs, rubber burning smell, sudden total loss of propulsion while engine revs.",
+      "inspection_guidance": [
+        "Remove the 8mm bolts on the left transmission case cover and remove case.",
+        "Loosen front variator nut (17mm) and rear clutch outer bell nut (14mm)."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 8,000 km, replace mandatory at 20,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

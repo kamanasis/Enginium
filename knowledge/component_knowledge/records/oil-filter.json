@@ -1,0 +1,75 @@
+{
+  "component_id": "oil-filter",
+  "component_name": "Paper Cartridge Engine Oil Filter",
+  "applicable_models": [
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Thermal Management & Lubrication",
+  "category": "Cooling & Lubrication",
+  "subcategory": "Engine Lubrication",
+  "general_mechanical_explanation": "Pleated paper filter element traps sub-micron metallic wear particles from circulating through crankshaft journals.",
+  "operating_principle": "Pleated paper filter element traps sub-micron metallic wear particles from circulating through crankshaft journals.",
+  "physical_location": "Engine crankcase right filter cover / spin-on mount",
+  "related_components": [
+    "engine-oil"
+  ],
+  "common_symptoms": [
+    "Dirty black oil immediately after oil change, reduced oil pressure to cylinder head camshaft."
+  ],
+  "inspection_guidance": [
+    "With engine oil drained, locate the circular oil filter chamber on the right clutch crankcase cover.",
+    "Remove the 3x 8mm flange bolts holding the oil filter cover."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Replace at every engine oil change (every 5,000 km).",
+    "required_tools": [
+      "8mm T-Spanner / Socket",
+      "New Oil Filter Element",
+      "New Cover O-Ring",
+      "Clean Cloth"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Ensure the small inner rubber grommet and spring are placed correctly behind the filter element before closing cover.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Engine crankcase right filter cover / spin-on mount",
+      "common_symptoms": "Dirty black oil immediately after oil change, reduced oil pressure to cylinder head camshaft.",
+      "inspection_guidance": [
+        "With engine oil drained, locate the circular oil filter chamber on the right clutch crankcase cover.",
+        "Remove the 3x 8mm flange bolts holding the oil filter cover."
+      ],
+      "maintenance_interval_catalogue": "Replace at every engine oil change (every 5,000 km).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

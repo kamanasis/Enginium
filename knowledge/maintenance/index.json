@@ -1,0 +1,158 @@
+{
+  "collection": "maintenance",
+  "record_count": 14,
+  "records": [
+    {
+      "procedure_id": "mnt-pre-ride-inspection",
+      "title": "Pre-Ride Visual & Safety Inspection",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-pre-ride-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-engine-oil",
+      "title": "Engine Oil Level Check & Replacement Overview",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-engine-oil.json"
+    },
+    {
+      "procedure_id": "mnt-air-filter",
+      "title": "Air Filter Inspection & Cleaning/Replacement",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-air-filter.json"
+    },
+    {
+      "procedure_id": "mnt-spark-plug",
+      "title": "Spark Plug Inspection & Gap Check",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-spark-plug.json"
+    },
+    {
+      "procedure_id": "mnt-drive-chain",
+      "title": "Drive Chain Inspection, Cleaning & Lubrication",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-drive-chain.json"
+    },
+    {
+      "procedure_id": "mnt-tyre-pressure-inspection",
+      "title": "Cold Tyre Pressure & Tread Inspection",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-tyre-pressure-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-brake-inspection",
+      "title": "Brake Pad, Disc & Drum Wear Visual Inspection",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-brake-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-brake-fluid-inspection",
+      "title": "Hydraulic Brake Fluid Level Visual Check",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-brake-fluid-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-battery-inspection",
+      "title": "12V Battery Terminal & Charge Inspection",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-battery-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-cooling-inspection",
+      "title": "Air/Oil/Fan Cooling System Visual Inspection",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-cooling-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-cvt-inspection",
+      "title": "Scooter CVT External & Service-Interval Inspection",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-cvt-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-suspension-inspection",
+      "title": "Front Fork & Rear Shock Visual Inspection",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-suspension-inspection.json"
+    },
+    {
+      "procedure_id": "mnt-periodic-servicing",
+      "title": "Periodic Servicing Checklist & Recordkeeping",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-periodic-servicing.json"
+    },
+    {
+      "procedure_id": "mnt-vehicle-storage",
+      "title": "Short- & Long-Term Two-Wheeler Storage Preparation",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/mnt-vehicle-storage.json"
+    }
+  ]
+}

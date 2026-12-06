@@ -1,0 +1,2191 @@
+{
+  "export_metadata": {
+    "export_version": "1.0.0",
+    "export_date": "2026-11-30",
+    "source_files": [
+      "frontend/src/data/vehicles.js",
+      "frontend/src/data/catalogueSchema.js",
+      "frontend/src/data/bikeParts.js"
+    ],
+    "source_schema_version": "phase-2-catalogue-schema",
+    "blueprint_model_id": "placeholder-bike-v3",
+    "provenance_type": "enginium_catalogue",
+    "source_references": [
+      "src-enginium-vehicles-catalogue",
+      "src-enginium-catalogue-schema",
+      "src-enginium-3d-parts-registry"
+    ]
+  },
+  "vehicle": {
+    "id": "continental-gt-650",
+    "name": "Royal Enfield Continental GT 650",
+    "make": "Royal Enfield",
+    "model": "Continental GT 650 (Twin)",
+    "type": "Motorcycle",
+    "engine": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+    "power": "47.0 BHP @ 7250 rpm",
+    "specs": {
+      "oilType": "10W-50 Fully Synthetic (JASO MA2)",
+      "oilCapacity": "3.1 Litres",
+      "sparkPlugGap": "0.7 - 0.8 mm (Twin NGK CR8E)",
+      "tirePressureFront": "32 psi",
+      "tirePressureRear": "36 psi (Solo) / 39 psi (Pillion)"
+    }
+  },
+  "parts": [
+    {
+      "id": "spark-plug",
+      "name": "Twin NGK Spark Plugs",
+      "category": "Engine & Internals",
+      "icon": "Zap",
+      "image": "/images/parts/spark-plug.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Ignites the twin cylinder combustion chambers synchronized with 270-degree firing order.",
+      "failures": "Carbon accumulation, gap erosion.",
+      "symptoms": "Unbalanced twin exhaust note, idle fluctuation, loss of top-end power.",
+      "interval": "Inspect every 5,000 km, replace at 15,000 km.",
+      "cost": "₹650 (Pair)",
+      "difficulty": "Basic DIY",
+      "safety": "Allow parallel twin block to cool completely before wrenching.",
+      "diySteps": [
+        "Remove seat and unbolt rear fuel tank mounting to tilt slightly.",
+        "Disconnect both high-tension spark plug boots.",
+        "Use 16mm deep thin-wall spark plug socket to remove both plugs.",
+        "Check electrode gap (0.7-0.8mm) using feeler gauge and torque to 14 Nm."
+      ],
+      "tools": [
+        "16mm Thin-Wall Plug Socket",
+        "Torque Wrench",
+        "Feeler Gauge"
+      ],
+      "subcategory": "Combustion Ignition Interface",
+      "description": "Ignites the twin cylinder combustion chambers synchronized with 270-degree firing order.",
+      "purpose": "Ignites the twin cylinder combustion chambers synchronized with 270-degree firing order.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head combustion chamber port",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "spark-plug",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Electrode Gap": "0.7 - 0.8 mm (Twin NGK CR8E)",
+        "Configuration": "Twin Cylinder (Dual NGK CR8E)"
+      },
+      "inspectionSteps": [
+        "Remove seat and unbolt rear fuel tank mounting to tilt slightly.",
+        "Disconnect both high-tension spark plug boots."
+      ],
+      "requiredTools": [
+        "16mm Thin-Wall Plug Socket",
+        "Torque Wrench",
+        "Feeler Gauge"
+      ],
+      "safetyWarnings": "Allow parallel twin block to cool completely before wrenching.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect every 5,000 km, replace at 15,000 km.",
+      "estimatedCost": "₹650 (Pair)",
+      "relatedParts": [
+        "ignition-coil",
+        "air-filter",
+        "throttle-body",
+        "battery"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "engine-oil",
+      "name": "Full Synthetic 10W-50 & Filter",
+      "category": "Cooling & Lubrication",
+      "icon": "Droplet",
+      "image": "/images/parts/engine-oil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Lubricates the parallel-twin cylinders, 6-speed gearbox, and slip-assist clutch.",
+      "failures": "Thermal breakdown, clutch drag if wrong friction modifier used.",
+      "symptoms": "Stiff gear shifts, heavy engine heat on legs, clanking tappet noise.",
+      "interval": "Change every 10,000 km or 12 months.",
+      "cost": "₹2,800 - ₹3,400",
+      "difficulty": "Yellow",
+      "safety": "Engine holds over 3 litres of hot oil. Ensure drain pan has at least 4L capacity.",
+      "diySteps": [
+        "Warm oil for 3 minutes, place pan under sump, and loosen 8mm Allen drain bolt.",
+        "Unscrew spin-on oil filter and lightly oil gasket on replacement filter.",
+        "Torque drain bolt (25 Nm) and fill 3.1L of 10W-50 JASO MA2 synthetic oil."
+      ],
+      "tools": [
+        "8mm Allen Key",
+        "Oil Filter Wrench",
+        "5L Drain Basin",
+        "Funnel"
+      ],
+      "subcategory": "Engine Lubrication",
+      "description": "Lubricates the parallel-twin cylinders, 6-speed gearbox, and slip-assist clutch.",
+      "purpose": "Lubricates the parallel-twin cylinders, 6-speed gearbox, and slip-assist clutch.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Engine crankcase sump & oil filter housing",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Oil Grade": "10W-50 Fully Synthetic (JASO MA2)",
+        "Service Capacity": "3.1 Litres"
+      },
+      "inspectionSteps": [
+        "Warm oil for 3 minutes, place pan under sump, and loosen 8mm Allen drain bolt.",
+        "Unscrew spin-on oil filter and lightly oil gasket on replacement filter."
+      ],
+      "requiredTools": [
+        "8mm Allen Key",
+        "Oil Filter Wrench",
+        "5L Drain Basin",
+        "Funnel"
+      ],
+      "safetyWarnings": "Engine holds over 3 litres of hot oil. Ensure drain pan has at least 4L capacity.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Change every 10,000 km or 12 months.",
+      "estimatedCost": "₹2,800 - ₹3,400",
+      "relatedParts": [
+        "oil-cooler",
+        "piston-rings",
+        "clutch-assembly",
+        "valves-tappets"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cylinder-block",
+      "name": "648cc Parallel-Twin Air/Oil-Cooled Block",
+      "category": "Engine & Internals",
+      "icon": "Cpu",
+      "image": "/images/parts/cylinder-block.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "648cc SOHC parallel-twin finned cylinder unit with a 270-degree crank and external front oil cooler.",
+      "failures": "Oil cooler fin obstruction, base/head gasket weep.",
+      "symptoms": "Elevated sump temperature in traffic, oil mist around front oil cooler lines.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never pry or straighten bent oil-cooler fins with sharp metal tools.",
+      "diySteps": [
+        "Inspect cylinder cooling fins and front oil-cooler lines for seepage when cold.",
+        "Clean road debris gently from the oil cooler mesh with mild detergent water."
+      ],
+      "tools": [
+        "Soft Brush"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "648cc SOHC parallel-twin finned cylinder unit with a 270-degree crank and external front oil cooler.",
+      "purpose": "648cc SOHC parallel-twin finned cylinder unit with a 270-degree crank and external front oil cooler.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Center engine block above crankcase",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "cylinder-block",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect cylinder cooling fins and front oil-cooler lines for seepage when cold.",
+        "Clean road debris gently from the oil cooler mesh with mild detergent water."
+      ],
+      "requiredTools": [
+        "Soft Brush"
+      ],
+      "safetyWarnings": "Never pry or straighten bent oil-cooler fins with sharp metal tools.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "piston-rings",
+        "valves-tappets",
+        "spark-plug",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "fuel-tank",
+      "name": "Cafe Racer Scalloped Fuel Tank",
+      "category": "Fuel & Intake",
+      "icon": "Fuel",
+      "image": "/images/parts/fuel-tank.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Sculpted cafe-racer fuel tank cleared for clip-on handlebar steering lock.",
+      "failures": "Pinched breather hose on reassembly, worn filler neck seal.",
+      "symptoms": "Tank vacuum hiss when opened, fuel smell near cap.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Support any raised tank securely away from sparks and flames.",
+      "diySteps": [
+        "Check that fuel tank rubber cushions rest squarely on the frame backbone.",
+        "Confirm overflow and breather hoses underneath remain unpinched."
+      ],
+      "tools": [
+        "Basic Metric Sockets"
+      ],
+      "subcategory": "Fuel Storage & Supply",
+      "description": "Sculpted cafe-racer fuel tank cleared for clip-on handlebar steering lock.",
+      "purpose": "Sculpted cafe-racer fuel tank cleared for clip-on handlebar steering lock.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Upper main backbone above engine",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "fuel-tank",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check that fuel tank rubber cushions rest squarely on the frame backbone.",
+        "Confirm overflow and breather hoses underneath remain unpinched."
+      ],
+      "requiredTools": [
+        "Basic Metric Sockets"
+      ],
+      "safetyWarnings": "Support any raised tank securely away from sparks and flames.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "fuel-pump",
+        "throttle-body"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "exhaust-muffler",
+      "name": "Dual Swept Headers & Twin Megaphones",
+      "category": "Exhaust System",
+      "icon": "Flame",
+      "image": "/images/parts/exhaust-muffler.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Symmetric twin exhaust system routing both cylinders into upswept megaphone silencers.",
+      "failures": "Header flange gasket leak, loose slip-on clamp.",
+      "symptoms": "Exhaust popping on overrun, uneven exhaust pulses.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Twin stainless headers remain extremely hot after riding.",
+      "diySteps": [
+        "Inspect dual exhaust header collars on both cylinder ports for soot streaks.",
+        "Check slip-on clamps and muffler hanger bolts for tightness."
+      ],
+      "tools": [
+        "Basic Metric Socket & Allen Key Set"
+      ],
+      "subcategory": "Header & Muffler",
+      "description": "Symmetric twin exhaust system routing both cylinders into upswept megaphone silencers.",
+      "purpose": "Symmetric twin exhaust system routing both cylinders into upswept megaphone silencers.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Cylinder head exhaust port along lower side frame",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect dual exhaust header collars on both cylinder ports for soot streaks.",
+        "Check slip-on clamps and muffler hanger bolts for tightness."
+      ],
+      "requiredTools": [
+        "Basic Metric Socket & Allen Key Set"
+      ],
+      "safetyWarnings": "Twin stainless headers remain extremely hot after riding.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "catalytic-converter",
+        "oxygen-sensor",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "chain",
+      "name": "Final Drive Chain & Sprocket Assembly",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/chain.jpg",
+      "imageCredit": "Wikimedia Commons / Ralf Roletschek",
+      "function": "Transfers parallel-twin torque from the 6-speed gearbox to the rear sprocket.",
+      "failures": "Dry chain links, tight spots, hooked sprocket teeth.",
+      "symptoms": "Driveline lash in low gears, uneven chain noise at highway speed.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Support the GT 650 securely on a paddock stand before cleaning or inspecting the chain.",
+      "diySteps": [
+        "Clean with an O/X-ring safe chain cleaner and brush, then lubricate evenly.",
+        "Verify chain slack and swingarm alignment marks against the owner's manual."
+      ],
+      "tools": [
+        "Paddock Stand",
+        "Chain Brush & Lube",
+        "Axle Socket Set"
+      ],
+      "subcategory": "Final Chain Drive",
+      "description": "Transfers parallel-twin torque from the 6-speed gearbox to the rear sprocket.",
+      "purpose": "Transfers parallel-twin torque from the 6-speed gearbox to the rear sprocket.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left side running between front and rear sprockets",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "chain",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Clean with an O/X-ring safe chain cleaner and brush, then lubricate evenly.",
+        "Verify chain slack and swingarm alignment marks against the owner's manual."
+      ],
+      "requiredTools": [
+        "Paddock Stand",
+        "Chain Brush & Lube",
+        "Axle Socket Set"
+      ],
+      "safetyWarnings": "Support the GT 650 securely on a paddock stand before cleaning or inspecting the chain.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "gearbox",
+        "swingarm",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "clutch-assembly",
+      "name": "Slip & Assist Multi-Plate Clutch",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/clutch-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "6-speed slip-and-assist clutch designed to soften lever pull and reduce rear-wheel hop on downshifts.",
+      "failures": "Worn friction plates, stretched clutch actuation cable.",
+      "symptoms": "False neutrals, high clutch biting point, heavy lever pull.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Maintain proper lever free-play per the owner's manual to prevent clutch drag.",
+      "diySteps": [
+        "Inspect upper clutch perch adjuster and lower actuation arm alignment.",
+        "Lubricate the inner clutch cable if action feels stiff or gritty."
+      ],
+      "tools": [
+        "Open Wrench Set",
+        "Cable Luber"
+      ],
+      "subcategory": "Clutch System",
+      "description": "6-speed slip-and-assist clutch designed to soften lever pull and reduce rear-wheel hop on downshifts.",
+      "purpose": "6-speed slip-and-assist clutch designed to soften lever pull and reduce rear-wheel hop on downshifts.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Right crankcase clutch cover housing",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "clutch-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect upper clutch perch adjuster and lower actuation arm alignment.",
+        "Lubricate the inner clutch cable if action feels stiff or gritty."
+      ],
+      "requiredTools": [
+        "Open Wrench Set",
+        "Cable Luber"
+      ],
+      "safetyWarnings": "Maintain proper lever free-play per the owner's manual to prevent clutch drag.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-cable",
+        "gearbox",
+        "engine-oil",
+        "chain"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "front-brake-disc",
+      "name": "Floating Front Rotor & Dual-Channel ABS",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/front-brake-disc.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Front hydraulic brake rotor paired with an ABS wheel-speed tone ring for twin-cylinder stopping power.",
+      "failures": "Seized floating carrier bobbins, minimum-thickness wear, brake fluid moisture.",
+      "symptoms": "Brake shudder at highway speed, spongy front lever.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Never ride if front brake lever feels spongy or travels close to the clip-on grip.",
+      "diySteps": [
+        "Clean the ABS tone ring slots and inspect floating bobbins for grit.",
+        "Check fluid clarity and level through the front master cylinder sight glass."
+      ],
+      "tools": [
+        "Brake Cleaner",
+        "Shop Rag"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "Front hydraulic brake rotor paired with an ABS wheel-speed tone ring for twin-cylinder stopping power.",
+      "purpose": "Front hydraulic brake rotor paired with an ABS wheel-speed tone ring for twin-cylinder stopping power.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front wheel hub & lower fork caliper bracket",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "front-brake-disc",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Clean the ABS tone ring slots and inspect floating bobbins for grit.",
+        "Check fluid clarity and level through the front master cylinder sight glass."
+      ],
+      "requiredTools": [
+        "Brake Cleaner",
+        "Shop Rag"
+      ],
+      "safetyWarnings": "Never ride if front brake lever feels spongy or travels close to the clip-on grip.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "brake-pads",
+        "front-tyre",
+        "telescopic-forks"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "brake-pads",
+      "name": "Twin-Piston Hydraulic Calipers & Pads",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/brake-pads.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Clamps front and rear brake rotors evenly with progressive hydraulic feedback.",
+      "failures": "Uneven pad wear, brake dust buildup around pistons.",
+      "symptoms": "Squealing on light lever pressure, wheel drag.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Bed in new brake pads smoothly and verify lever pressure before traffic use.",
+      "diySteps": [
+        "Check remaining pad friction grooves through the caliper opening.",
+        "Keep caliper pistons clean of heavy brake dust."
+      ],
+      "tools": [
+        "Brake Cleaner",
+        "Torch"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "Clamps front and rear brake rotors evenly with progressive hydraulic feedback.",
+      "purpose": "Clamps front and rear brake rotors evenly with progressive hydraulic feedback.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front/rear hydraulic brake caliper body",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "brake-pads",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check remaining pad friction grooves through the caliper opening.",
+        "Keep caliper pistons clean of heavy brake dust."
+      ],
+      "requiredTools": [
+        "Brake Cleaner",
+        "Torch"
+      ],
+      "safetyWarnings": "Bed in new brake pads smoothly and verify lever pressure before traffic use.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-brake-disc",
+        "rear-brake-disc"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-shock-absorbers",
+      "name": "Twin Piggyback Gas-Charged Shocks",
+      "category": "Suspension & Steering",
+      "icon": "Shield",
+      "image": "/images/parts/rear-shock-absorbers.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual piggyback-reservoir coil-over shocks stabilizing high-speed cornering loads.",
+      "failures": "Damper seal misting, mismatched left/right preload settings.",
+      "symptoms": "Rear wallow through sweepers, harsh bump impact.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Do not puncture or heat pressurized piggyback gas reservoirs.",
+      "diySteps": [
+        "Confirm left and right preload collars match evenly.",
+        "Wipe chrome damper rods clean to check seal condition."
+      ],
+      "tools": [
+        "OE C-Spanner"
+      ],
+      "subcategory": "Rear Suspension & Swingarm",
+      "description": "Dual piggyback-reservoir coil-over shocks stabilizing high-speed cornering loads.",
+      "purpose": "Dual piggyback-reservoir coil-over shocks stabilizing high-speed cornering loads.",
+      "system": "Damping & Steering Geometry",
+      "location": "Twin dampers between swingarm and rear sub-frame",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "rear-shock-absorbers",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Confirm left and right preload collars match evenly.",
+        "Wipe chrome damper rods clean to check seal condition."
+      ],
+      "requiredTools": [
+        "OE C-Spanner"
+      ],
+      "safetyWarnings": "Do not puncture or heat pressurized piggyback gas reservoirs.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "swingarm",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "front-tyre",
+      "name": "Wheels & Tyres (32/36 psi Spec)",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/front-tyre.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "High-speed wheel and tyre assembly supporting stable twin-cylinder cornering and braking.",
+      "failures": "Loose wire spokes (on spoked rims), squared highway wear, pressure drop.",
+      "symptoms": "High-speed weave, heavy steering tip-in.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Check tyre sidewall date codes, valve stems, and pressure before highway rides.",
+      "diySteps": [
+        "Set cold pressures to 32 psi front / 36 psi rear (39 psi pillion) using a calibrated gauge.",
+        "Inspect tread grooves and rim spokes/beads before fast rides."
+      ],
+      "tools": [
+        "Digital Pressure Gauge"
+      ],
+      "subcategory": "Wheels & Tyres",
+      "description": "High-speed wheel and tyre assembly supporting stable twin-cylinder cornering and braking.",
+      "purpose": "High-speed wheel and tyre assembly supporting stable twin-cylinder cornering and braking.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Front axle between telescopic fork lowers",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "front-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Front Pressure": "32 psi"
+      },
+      "inspectionSteps": [
+        "Set cold pressures to 32 psi front / 36 psi rear (39 psi pillion) using a calibrated gauge.",
+        "Inspect tread grooves and rim spokes/beads before fast rides."
+      ],
+      "requiredTools": [
+        "Digital Pressure Gauge"
+      ],
+      "safetyWarnings": "Check tyre sidewall date codes, valve stems, and pressure before highway rides.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "rear-tyre",
+        "wheel-bearings",
+        "front-brake-disc",
+        "telescopic-forks"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "switchgear-throttle",
+      "name": "Clip-On Handlebars & Controls",
+      "category": "Controls & Accessories",
+      "icon": "Settings",
+      "image": "/images/parts/switchgear-throttle.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Cafe-racer clip-on handlebars housing switchgear, dual throttle cables, and steering stops.",
+      "failures": "Loose bar-end mounts, sticky throttle cable routing.",
+      "symptoms": "Slow throttle snap-back, handlebar vibration above cruising speed.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Throttle must snap shut freely at both full left and full right steering lock.",
+      "diySteps": [
+        "Test throttle snap return from full lock to full lock.",
+        "Inspect clip-on clamp bolts and bar-end mirror mounts for tightness."
+      ],
+      "tools": [
+        "Metric Allen Keys",
+        "10mm Spanner"
+      ],
+      "subcategory": "Handlebar Controls",
+      "description": "Cafe-racer clip-on handlebars housing switchgear, dual throttle cables, and steering stops.",
+      "purpose": "Cafe-racer clip-on handlebars housing switchgear, dual throttle cables, and steering stops.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Left and right handlebar grips & control pods",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "switchgear-throttle",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Test throttle snap return from full lock to full lock.",
+        "Inspect clip-on clamp bolts and bar-end mirror mounts for tightness."
+      ],
+      "requiredTools": [
+        "Metric Allen Keys",
+        "10mm Spanner"
+      ],
+      "safetyWarnings": "Throttle must snap shut freely at both full left and full right steering lock.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-cable",
+        "throttle-body",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "instrument-cluster",
+      "name": "Twin-Pod Analog Speedometer & Tachometer",
+      "category": "Controls & Accessories",
+      "icon": "Gauge",
+      "image": "/images/parts/instrument-cluster.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual-dial speedometer and tachometer pods with multi-function LCD odometer/fuel display.",
+      "failures": "Lens condensation, pinched wheel-speed cable.",
+      "symptoms": "Speed needle dropping intermittently while riding.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Verify ABS and oil-pressure warning indicators illuminate during key-on self-test.",
+      "diySteps": [
+        "Check front wheel speed sensor cable routing along the fork slider for pinches.",
+        "Inspect rubber damper grommets under both instrument pods."
+      ],
+      "tools": [
+        "Microfiber Cloth"
+      ],
+      "subcategory": "Instrumentation",
+      "description": "Dual-dial speedometer and tachometer pods with multi-function LCD odometer/fuel display.",
+      "purpose": "Dual-dial speedometer and tachometer pods with multi-function LCD odometer/fuel display.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Upper triple clamp / cockpit cowl above headlamp",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "instrument-cluster",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check front wheel speed sensor cable routing along the fork slider for pinches.",
+        "Inspect rubber damper grommets under both instrument pods."
+      ],
+      "requiredTools": [
+        "Microfiber Cloth"
+      ],
+      "safetyWarnings": "Verify ABS and oil-pressure warning indicators illuminate during key-on self-test.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "wiring-harness",
+        "battery",
+        "front-tyre",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "battery",
+      "name": "12V High-Crank Battery & Harness",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/battery.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Delivers starting surge current to crank the 648cc parallel-twin and power twin-cylinder EFI.",
+      "failures": "Relay corrosion, discharged cells after long storage.",
+      "symptoms": "Starter solenoid clicking, starter refusing to crank.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Always disconnect the negative cable first when servicing battery terminals.",
+      "diySteps": [
+        "Remove seat and inspect 12V battery terminal bolts and starter relay connectors.",
+        "Confirm resting and charging health with a multimeter if cranking slows."
+      ],
+      "tools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Delivers starting surge current to crank the 648cc parallel-twin and power twin-cylinder EFI.",
+      "purpose": "Delivers starting surge current to crank the 648cc parallel-twin and power twin-cylinder EFI.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Battery tray behind side panel or under-seat/front bay",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "battery",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove seat and inspect 12V battery terminal bolts and starter relay connectors.",
+        "Confirm resting and charging health with a multimeter if cranking slows."
+      ],
+      "requiredTools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Always disconnect the negative cable first when servicing battery terminals.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stator-magneto",
+        "regulator-rectifier",
+        "starter-motor",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "piston-rings",
+      "name": "Twin Pistons & Compression Ring Sets",
+      "category": "Engine & Internals",
+      "subcategory": "Dual-Cylinder Top End",
+      "icon": "Cpu",
+      "image": "/images/parts/piston-rings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual pistons and ring packs sealing left and right 324cc combustion chambers inside the 648cc parallel-twin block.",
+      "failures": "Ring wear, oil scraper carbon sticking, uneven cylinder compression.",
+      "symptoms": "Blue smoke from one or both exhausts, oil consumption rising, mismatched twin exhaust pulse.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Parallel-twin cylinder honing and ring-gap matching require precision measurement tools.",
+      "diySteps": [
+        "Check sight-glass oil level consistently before highway tours and monitor exhaust for smoke.",
+        "Have dual-cylinder compression checked at an authorized workshop if performance drops."
+      ],
+      "tools": [
+        "Compression Gauge (Workshop)"
+      ],
+      "description": "Dual pistons and ring packs sealing left and right 324cc combustion chambers inside the 648cc parallel-twin block.",
+      "purpose": "Dual pistons and ring packs sealing left and right 324cc combustion chambers inside the 648cc parallel-twin block.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Inside cylinder barrel bore",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check sight-glass oil level consistently before highway tours and monitor exhaust for smoke.",
+        "Have dual-cylinder compression checked at an authorized workshop if performance drops."
+      ],
+      "requiredTools": [
+        "Compression Gauge (Workshop)"
+      ],
+      "safetyWarnings": "Parallel-twin cylinder honing and ring-gap matching require precision measurement tools.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "cylinder-block",
+        "valves-tappets",
+        "engine-oil",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "valves-tappets",
+      "name": "8-Valve SOHC Rocker & Screw-Tappet Train",
+      "category": "Engine & Internals",
+      "subcategory": "Dual-Cylinder Valvetrain",
+      "icon": "Settings",
+      "image": "/images/parts/valves-tappets.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Four valves per cylinder actuated by SOHC rockers with screw-and-locknut tappet adjusters.",
+      "failures": "Valve clearance drift across intake/exhaust valves, burnt exhaust valve if clearance closes up.",
+      "symptoms": "Distinct top-end ticking, uneven cold idle, loss of high-RPM smoothness.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "All 8 valve clearances must be measured stone-cold at each cylinder's TDC compression stroke per the 650 service manual.",
+      "diySteps": [
+        "Listen for uneven top-end valve clatter across left and right cylinders at cold start.",
+        "Schedule periodic 8-valve clearance inspection at a qualified service workshop."
+      ],
+      "tools": [
+        "Feeler Gauges & Service Manual"
+      ],
+      "description": "Four valves per cylinder actuated by SOHC rockers with screw-and-locknut tappet adjusters.",
+      "purpose": "Four valves per cylinder actuated by SOHC rockers with screw-and-locknut tappet adjusters.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Upper cylinder head under rocker cover",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "valves-tappets",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Listen for uneven top-end valve clatter across left and right cylinders at cold start.",
+        "Schedule periodic 8-valve clearance inspection at a qualified service workshop."
+      ],
+      "requiredTools": [
+        "Feeler Gauges & Service Manual"
+      ],
+      "safetyWarnings": "All 8 valve clearances must be measured stone-cold at each cylinder's TDC compression stroke per the 650 service manual.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "camshaft-timing",
+        "cylinder-block",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "camshaft-timing",
+      "name": "650 Twin SOHC Camshaft & Cam Chain",
+      "category": "Engine & Internals",
+      "subcategory": "Dual-Cylinder Valvetrain",
+      "icon": "Settings",
+      "image": "/images/parts/camshaft-timing.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Single overhead camshaft phasing intake and exhaust events across the 270-degree parallel twin via central cam chain.",
+      "failures": "Cam chain guide wear, tensioner fatigue, bearing journal scoring from low oil.",
+      "symptoms": "Loud central timing-chain rattle above 2,500 rpm.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Cam timing errors on an 8-valve twin cause piston-to-valve collision; leave timing work to a qualified technician.",
+      "diySteps": [
+        "Check engine oil level consistently so hydraulic lubrication protects cam journals.",
+        "Listen near the center cylinder tunnel for sharp chain rattle."
+      ],
+      "tools": [
+        "Qualified Workshop Service"
+      ],
+      "description": "Single overhead camshaft phasing intake and exhaust events across the 270-degree parallel twin via central cam chain.",
+      "purpose": "Single overhead camshaft phasing intake and exhaust events across the 270-degree parallel twin via central cam chain.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head top end and timing side cavity",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "camshaft-timing",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check engine oil level consistently so hydraulic lubrication protects cam journals.",
+        "Listen near the center cylinder tunnel for sharp chain rattle."
+      ],
+      "requiredTools": [
+        "Qualified Workshop Service"
+      ],
+      "safetyWarnings": "Cam timing errors on an 8-valve twin cause piston-to-valve collision; leave timing work to a qualified technician.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "valves-tappets",
+        "crankshaft",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "crankshaft",
+      "name": "270-Degree Forged Crankshaft & Balancer Shaft",
+      "category": "Engine & Internals",
+      "subcategory": "270° Twin Bottom End",
+      "icon": "Activity",
+      "image": "/images/parts/crankshaft.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "One-piece forged 270-degree phasing crankshaft paired with a gear-driven balancer shaft for low vibration and twin character.",
+      "failures": "Shell bearing wear from oil starvation, balancer gear lash.",
+      "symptoms": "Heavy lower-end knock under load, sudden loss of oil pressure warning.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Shut engine off immediately if an oil-pressure warning light illuminates or lower-end knocking starts.",
+      "diySteps": [
+        "Inspect sump oil sight glass regularly and check oil filter cleanliness during oil changes."
+      ],
+      "tools": [
+        "Workshop Overhaul Tooling"
+      ],
+      "description": "One-piece forged 270-degree phasing crankshaft paired with a gear-driven balancer shaft for low vibration and twin character.",
+      "purpose": "One-piece forged 270-degree phasing crankshaft paired with a gear-driven balancer shaft for low vibration and twin character.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Lower crankcase split assembly",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "crankshaft",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect sump oil sight glass regularly and check oil filter cleanliness during oil changes."
+      ],
+      "requiredTools": [
+        "Workshop Overhaul Tooling"
+      ],
+      "safetyWarnings": "Shut engine off immediately if an oil-pressure warning light illuminates or lower-end knocking starts.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "piston-rings",
+        "camshaft-timing",
+        "gearbox",
+        "clutch-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "oil-cooler",
+      "name": "Front-Mounted External Oil Cooler & Lines",
+      "category": "Cooling & Lubrication",
+      "subcategory": "Thermal Cooling",
+      "icon": "Droplet",
+      "image": null,
+      "function": "Radiates combustion heat from the 10W-50 synthetic oil circuit through a frame-mounted aluminum cooler matrix.",
+      "failures": "Stone-bent cooler fins blocking airflow, weeping banjo crush washers, chafed oil hoses.",
+      "symptoms": "Excessive heat soak in city traffic, oil droplets beneath front downtubes.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Never straighten bent cooler fins with metal screwdrivers and avoid high-pressure washers directly on delicate aluminum fins.",
+      "diySteps": [
+        "Inspect cooler fins for mud/insects and gently wash with mild soap and soft brush when cold.",
+        "Check braided/rubber oil cooler hose fittings for seepage."
+      ],
+      "tools": [
+        "Soft Brush",
+        "Clean Cloth"
+      ],
+      "description": "Radiates combustion heat from the 10W-50 synthetic oil circuit through a frame-mounted aluminum cooler matrix.",
+      "purpose": "Radiates combustion heat from the 10W-50 synthetic oil circuit through a frame-mounted aluminum cooler matrix.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Front downtube frame ahead of cylinder head",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": null,
+      "meshSupport": "none",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect cooler fins for mud/insects and gently wash with mild soap and soft brush when cold.",
+        "Check braided/rubber oil cooler hose fittings for seepage."
+      ],
+      "requiredTools": [
+        "Soft Brush",
+        "Clean Cloth"
+      ],
+      "safetyWarnings": "Never straighten bent cooler fins with metal screwdrivers and avoid high-pressure washers directly on delicate aluminum fins.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "engine-oil",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "air-filter",
+      "name": "Airbox & High-Flow Air Filter Element",
+      "category": "Fuel & Intake",
+      "subcategory": "Air Filtration",
+      "icon": "Wind",
+      "image": "/images/parts/air-filter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supplies filtered intake air from the under-seat airbox to both parallel-twin throttle bodies.",
+      "failures": "Dust clogging, moisture soaking from deep puddle crossings.",
+      "symptoms": "Sluggish top-end pull, elevated fuel consumption.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Never operate the twin without an air filter element seated cleanly inside the airbox seal.",
+      "diySteps": [
+        "Remove right side panel / seat cover to inspect airbox intake snorkel and filter cleanliness.",
+        "Wipe dust from the airbox interior with a damp microfiber cloth before resealing."
+      ],
+      "tools": [
+        "Phillips Screwdriver",
+        "Ignition Key"
+      ],
+      "description": "Supplies filtered intake air from the under-seat airbox to both parallel-twin throttle bodies.",
+      "purpose": "Supplies filtered intake air from the under-seat airbox to both parallel-twin throttle bodies.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Airbox housing behind side utility panel",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "air-filter",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove right side panel / seat cover to inspect airbox intake snorkel and filter cleanliness.",
+        "Wipe dust from the airbox interior with a damp microfiber cloth before resealing."
+      ],
+      "requiredTools": [
+        "Phillips Screwdriver",
+        "Ignition Key"
+      ],
+      "safetyWarnings": "Never operate the twin without an air filter element seated cleanly inside the airbox seal.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "throttle-body",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "throttle-body",
+      "name": "Dual-Bore EFI Throttle Bodies & Injectors",
+      "category": "Fuel & Intake",
+      "subcategory": "Dual-Throttle EFI",
+      "icon": "Fuel",
+      "image": null,
+      "function": "Linked left and right fuel-injected throttle bodies feeding both cylinders evenly with fuel rail pressure.",
+      "failures": "Throttle balance drift between left and right cylinders, carbon deposits around butterflies.",
+      "symptoms": "Surging at steady highway throttle, uneven exhaust temperatures, idle instability.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Twin throttle-body synchronization requires vacuum gauges and manufacturer calibration steps; avoid tampering with factory balance screws.",
+      "diySteps": [
+        "Inspect intake rubber boots between throttle bodies and cylinder head for air leaks or cracks.",
+        "Verify smooth dual-cable snap back."
+      ],
+      "tools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "description": "Linked left and right fuel-injected throttle bodies feeding both cylinders evenly with fuel rail pressure.",
+      "purpose": "Linked left and right fuel-injected throttle bodies feeding both cylinders evenly with fuel rail pressure.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Intake manifold downstream of airbox",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "carburetor",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect intake rubber boots between throttle bodies and cylinder head for air leaks or cracks.",
+        "Verify smooth dual-cable snap back."
+      ],
+      "requiredTools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "safetyWarnings": "Twin throttle-body synchronization requires vacuum gauges and manufacturer calibration steps; avoid tampering with factory balance screws.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "air-filter",
+        "fuel-pump",
+        "ecu-module",
+        "oxygen-sensor"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "fuel-pump",
+      "name": "In-Tank High-Pressure EFI Fuel Pump",
+      "category": "Fuel & Intake",
+      "subcategory": "Fuel Storage & Supply",
+      "icon": "Fuel",
+      "image": null,
+      "function": "Pressurizes petrol inside the sculpted fuel tank to supply dual injectors cleanly under wide-open twin load.",
+      "failures": "Clogged suction sock, relay power drop, pump wear from dry-running.",
+      "symptoms": "Silence on key-on priming, high-RPM lean hesitation.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Depressurize fuel rail couplers with rags wrapped around fittings and work well away from ignition sources.",
+      "diySteps": [
+        "Confirm fuel pump priming sound when switching ignition ON.",
+        "Keep fuel level above reserve before high-speed highway stretches."
+      ],
+      "tools": [
+        "Clean Rags"
+      ],
+      "description": "Pressurizes petrol inside the sculpted fuel tank to supply dual injectors cleanly under wide-open twin load.",
+      "purpose": "Pressurizes petrol inside the sculpted fuel tank to supply dual injectors cleanly under wide-open twin load.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Submerged inside fuel tank lower assembly",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "fuel-cock",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Confirm fuel pump priming sound when switching ignition ON.",
+        "Keep fuel level above reserve before high-speed highway stretches."
+      ],
+      "requiredTools": [
+        "Clean Rags"
+      ],
+      "safetyWarnings": "Depressurize fuel rail couplers with rags wrapped around fittings and work well away from ignition sources.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "fuel-tank",
+        "throttle-body",
+        "ecu-module",
+        "battery"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "oxygen-sensor",
+      "name": "Twin Header Oxygen (Lambda) Sensors",
+      "category": "Exhaust System",
+      "subcategory": "Dual Exhaust & Emissions",
+      "icon": "Cpu",
+      "image": null,
+      "function": "Left and right exhaust O2 sensors enabling independent closed-loop fuel trim across both parallel-twin cylinders.",
+      "failures": "Header lead damage, sensor fouling.",
+      "symptoms": "MIL engine warning light, mismatched spark plug soot between cylinders.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Allow dual exhaust headers to cool completely before inspecting O2 sensor leads.",
+      "diySteps": [
+        "Inspect left and right sensor harness leads near front downtubes for heat damage or loose connectors."
+      ],
+      "tools": [
+        "Flashlight"
+      ],
+      "description": "Left and right exhaust O2 sensors enabling independent closed-loop fuel trim across both parallel-twin cylinders.",
+      "purpose": "Left and right exhaust O2 sensors enabling independent closed-loop fuel trim across both parallel-twin cylinders.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Threaded bung on exhaust header pipe",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect left and right sensor harness leads near front downtubes for heat damage or loose connectors."
+      ],
+      "requiredTools": [
+        "Flashlight"
+      ],
+      "safetyWarnings": "Allow dual exhaust headers to cool completely before inspecting O2 sensor leads.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "exhaust-muffler",
+        "catalytic-converter",
+        "throttle-body",
+        "ecu-module"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "catalytic-converter",
+      "name": "Twin Exhaust Catalytic Converters",
+      "category": "Exhaust System",
+      "subcategory": "Dual Exhaust & Emissions",
+      "icon": "Flame",
+      "image": "/images/parts/catalytic-converter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Integrated dual catalysts treating exhaust gases from both left and right cylinder headers.",
+      "failures": "Internal substrate rattle, soot restriction after ignition coil issues.",
+      "symptoms": "Rattling inside header/silencer joints, restricted upper-RPM pull.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Avoid prolonged misfiring or bump-starting repeatedly, which can send unburned fuel into hot catalysts.",
+      "diySteps": [
+        "Check twin exhaust mounts, header studs, and slip-on joints for soot leaks."
+      ],
+      "tools": [
+        "Gloves"
+      ],
+      "description": "Integrated dual catalysts treating exhaust gases from both left and right cylinder headers.",
+      "purpose": "Integrated dual catalysts treating exhaust gases from both left and right cylinder headers.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Mid-pipe header chamber ahead of silencer",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check twin exhaust mounts, header studs, and slip-on joints for soot leaks."
+      ],
+      "requiredTools": [
+        "Gloves"
+      ],
+      "safetyWarnings": "Avoid prolonged misfiring or bump-starting repeatedly, which can send unburned fuel into hot catalysts.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "exhaust-muffler",
+        "oxygen-sensor"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "gearbox",
+      "name": "6-Speed Constant-Mesh Twin Gearbox",
+      "category": "Clutch & Transmission",
+      "subcategory": "6-Speed Slip-Assist Drivetrain",
+      "icon": "Settings",
+      "image": "/images/parts/gearbox.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "6-speed close-ratio transmission delivering relaxed highway overdrive and crisp shifts (distinct from 350cc 5-speed models).",
+      "failures": "Bent shift linkage rod, worn selector drum detent, rough shifts from degraded oil.",
+      "symptoms": "Missed 5th-to-6th upshift, stiff shifter lever.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Check external shift linkage heim joints and clutch free-play before assuming internal gearbox faults.",
+      "diySteps": [
+        "Lubricate exposed gearshift linkage ball joints lightly and verify pinch bolt security."
+      ],
+      "tools": [
+        "Metric Wrenches",
+        "Light Grease"
+      ],
+      "description": "6-speed close-ratio transmission delivering relaxed highway overdrive and crisp shifts (distinct from 350cc 5-speed models).",
+      "purpose": "6-speed close-ratio transmission delivering relaxed highway overdrive and crisp shifts (distinct from 350cc 5-speed models).",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear crankcase transmission cavity",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "gearbox",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Lubricate exposed gearshift linkage ball joints lightly and verify pinch bolt security."
+      ],
+      "requiredTools": [
+        "Metric Wrenches",
+        "Light Grease"
+      ],
+      "safetyWarnings": "Check external shift linkage heim joints and clutch free-play before assuming internal gearbox faults.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "chain",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "clutch-cable",
+      "name": "Heavy-Duty Slip-Assist Clutch Cable",
+      "category": "Clutch & Transmission",
+      "subcategory": "6-Speed Slip-Assist Drivetrain",
+      "icon": "RefreshCw",
+      "image": "/images/parts/clutch-cable.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Routes lever action from the left clip-on bar cleanly around the twin headstock to the slip-assist clutch arm.",
+      "failures": "Inner wire fraying from sharp clip-on bend, stretched cable jacket.",
+      "symptoms": "Hard gear shifts, clutch dragging when stopped in 1st gear.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Verify clutch cable slack does not tighten as you turn the clip-on handlebars to full steering lock.",
+      "diySteps": [
+        "Inspect inner wire strands at the lever pivot and confirm free-play at full left/right lock."
+      ],
+      "tools": [
+        "Cable Luber",
+        "Open Wrenches"
+      ],
+      "description": "Routes lever action from the left clip-on bar cleanly around the twin headstock to the slip-assist clutch arm.",
+      "purpose": "Routes lever action from the left clip-on bar cleanly around the twin headstock to the slip-assist clutch arm.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left handlebar perch routed to crankcase release arm",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "clutch-cable",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect inner wire strands at the lever pivot and confirm free-play at full left/right lock."
+      ],
+      "requiredTools": [
+        "Cable Luber",
+        "Open Wrenches"
+      ],
+      "safetyWarnings": "Verify clutch cable slack does not tighten as you turn the clip-on handlebars to full steering lock.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "switchgear-throttle",
+        "gearbox"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-brake-disc",
+      "name": "Rear Hydraulic Disc & Dual-Channel ABS",
+      "category": "Braking System",
+      "subcategory": "Dual-Channel ABS Hydraulics",
+      "icon": "Disc",
+      "image": null,
+      "function": "Rear steel brake disc and hydraulic caliper integrated with dual-channel ABS wheel-speed tone ring.",
+      "failures": "Scored rotor, chain-lube contamination, moisture in DOT 4 rear fluid.",
+      "symptoms": "Spongy rear brake pedal, pulsing pedal feedback, ABS warning lamp.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Shield the rear brake disc carefully whenever spraying chain lubricant; never ride with spongy rear brakes.",
+      "diySteps": [
+        "Inspect rear brake reservoir fluid window behind right side rail.",
+        "Wipe rear ABS tone ring slots cleanly and clean disc rotor with brake cleaner if sprayed."
+      ],
+      "tools": [
+        "Brake Cleaner",
+        "Clean Rag"
+      ],
+      "description": "Rear steel brake disc and hydraulic caliper integrated with dual-channel ABS wheel-speed tone ring.",
+      "purpose": "Rear steel brake disc and hydraulic caliper integrated with dual-channel ABS wheel-speed tone ring.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Rear wheel hub & swingarm caliper carrier",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect rear brake reservoir fluid window behind right side rail.",
+        "Wipe rear ABS tone ring slots cleanly and clean disc rotor with brake cleaner if sprayed."
+      ],
+      "requiredTools": [
+        "Brake Cleaner",
+        "Clean Rag"
+      ],
+      "safetyWarnings": "Shield the rear brake disc carefully whenever spraying chain lubricant; never ride with spongy rear brakes.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "brake-pads",
+        "rear-tyre",
+        "swingarm"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "telescopic-forks",
+      "name": "Conventional Front Telescopic Forks",
+      "category": "Suspension & Steering",
+      "subcategory": "Front Suspension",
+      "icon": "Shield",
+      "image": "/images/parts/telescopic-forks.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Front hydraulic telescopic forks clamping forged clip-ons and stabilizing twin-cylinder braking forces.",
+      "failures": "Leaking fork oil seal, corroded stanchion chrome, oxidized fork oil.",
+      "symptoms": "Oil film along chrome fork tubes, excessive front dive under hard braking.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Leaky fork oil running onto the front brake rotor degrades stopping power immediately; repair leaking seals promptly.",
+      "diySteps": [
+        "Wipe chrome fork stanchions clean and check after compression bounces for fresh oil rings.",
+        "Inspect rubber dust seals for cracks."
+      ],
+      "tools": [
+        "Clean Microfiber Cloth"
+      ],
+      "description": "Front hydraulic telescopic forks clamping forged clip-ons and stabilizing twin-cylinder braking forces.",
+      "purpose": "Front hydraulic telescopic forks clamping forged clip-ons and stabilizing twin-cylinder braking forces.",
+      "system": "Damping & Steering Geometry",
+      "location": "Front steering triple clamps to front axle",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "telescopic-forks",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Wipe chrome fork stanchions clean and check after compression bounces for fresh oil rings.",
+        "Inspect rubber dust seals for cracks."
+      ],
+      "requiredTools": [
+        "Clean Microfiber Cloth"
+      ],
+      "safetyWarnings": "Leaky fork oil running onto the front brake rotor degrades stopping power immediately; repair leaking seals promptly.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "steering-bearings",
+        "front-tyre",
+        "front-brake-disc",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "swingarm",
+      "name": "Twin-Sided Steel Swingarm & Axle Adjusters",
+      "category": "Suspension & Steering",
+      "subcategory": "Rear Suspension & Swingarm",
+      "icon": "Shield",
+      "image": "/images/parts/swingarm.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Tubular box-section rear swingarm anchoring the dual piggyback shocks and rear axle chain blocks.",
+      "failures": "Dry swingarm pivot bearings, misaligned left/right chain adjuster plates.",
+      "symptoms": "Rear wheel weave on fast sweepers, uneven chain wear.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Support bike securely on a rear paddock stand; confirm left and right axle adjuster alignment identically.",
+      "diySteps": [
+        "Inspect the swingarm chain buffer slider pad and compare left/right adjuster notches."
+      ],
+      "tools": [
+        "Paddock Stand",
+        "Metric Spanners"
+      ],
+      "description": "Tubular box-section rear swingarm anchoring the dual piggyback shocks and rear axle chain blocks.",
+      "purpose": "Tubular box-section rear swingarm anchoring the dual piggyback shocks and rear axle chain blocks.",
+      "system": "Damping & Steering Geometry",
+      "location": "Pivots behind engine crankcase to rear axle",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "swingarm",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect the swingarm chain buffer slider pad and compare left/right adjuster notches."
+      ],
+      "requiredTools": [
+        "Paddock Stand",
+        "Metric Spanners"
+      ],
+      "safetyWarnings": "Support bike securely on a rear paddock stand; confirm left and right axle adjuster alignment identically.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "rear-shock-absorbers",
+        "chain",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "steering-bearings",
+      "name": "Steering Head Bearings & Upper Triple Clamp",
+      "category": "Suspension & Steering",
+      "subcategory": "Steering Head",
+      "icon": "CircleDot",
+      "image": "/images/parts/steering-bearings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Handles headstock loads for confident high-speed cafe-racer corner turn-in.",
+      "failures": "Center wear notch, dry bearing grease, loose steering stem nut.",
+      "symptoms": "Headstock knock when pulling front brake, weave at highway speeds.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Precise steering stem adjustment is critical for high-speed stability on a 650cc motorcycle.",
+      "diySteps": [
+        "Check steering sweep lock-to-lock with front wheel unloaded for smooth resistance without center notches."
+      ],
+      "tools": [
+        "Front Support Stand"
+      ],
+      "description": "Handles headstock loads for confident high-speed cafe-racer corner turn-in.",
+      "purpose": "Handles headstock loads for confident high-speed cafe-racer corner turn-in.",
+      "system": "Damping & Steering Geometry",
+      "location": "Frame headstock steering stem column",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check steering sweep lock-to-lock with front wheel unloaded for smooth resistance without center notches."
+      ],
+      "requiredTools": [
+        "Front Support Stand"
+      ],
+      "safetyWarnings": "Precise steering stem adjustment is critical for high-speed stability on a 650cc motorcycle.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "telescopic-forks",
+        "switchgear-throttle",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-tyre",
+      "name": "Rear Wheel, Cush Hub & Tyre (36 psi Reference)",
+      "category": "Wheels & Tyres",
+      "subcategory": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/rear-tyre.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Transfers twin-cylinder torque through rubber cush-drive dampers (spoked tube-type or 2023+ alloy tubeless trims vary by year).",
+      "failures": "Flat-spotted highway center tread, loose spokes (spoked trims), hardened cush drive blocks.",
+      "symptoms": "Driveline lash in low gears, vague rear feedback in corners.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Confirm spoked tube-type vs cast alloy tubeless compatibility before selecting replacement tyres or valves.",
+      "diySteps": [
+        "Set cold rear tyre pressure to 36 psi solo / 39 psi pillion reference using a calibrated gauge.",
+        "Inspect rear tread depth and cush-drive hub play during tyre service."
+      ],
+      "tools": [
+        "Digital Tyre Pressure Gauge"
+      ],
+      "description": "Transfers twin-cylinder torque through rubber cush-drive dampers (spoked tube-type or 2023+ alloy tubeless trims vary by year).",
+      "purpose": "Transfers twin-cylinder torque through rubber cush-drive dampers (spoked tube-type or 2023+ alloy tubeless trims vary by year).",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Rear swingarm / final-drive axle",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "rear-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Rear Pressure": "36 psi (Solo) / 39 psi (Pillion)"
+      },
+      "inspectionSteps": [
+        "Set cold rear tyre pressure to 36 psi solo / 39 psi pillion reference using a calibrated gauge.",
+        "Inspect rear tread depth and cush-drive hub play during tyre service."
+      ],
+      "requiredTools": [
+        "Digital Tyre Pressure Gauge"
+      ],
+      "safetyWarnings": "Confirm spoked tube-type vs cast alloy tubeless compatibility before selecting replacement tyres or valves.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-tyre",
+        "wheel-bearings",
+        "chain",
+        "rear-brake-disc"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "wheel-bearings",
+      "name": "Front & Rear Sealed Hub Bearings",
+      "category": "Wheels & Tyres",
+      "subcategory": "Hub Bearings",
+      "icon": "CircleDot",
+      "image": "/images/parts/wheel-bearings.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "High-speed sealed ball bearings supporting front and rear wheel rotation.",
+      "failures": "Dust seal water entry, worn races causing hub play.",
+      "symptoms": "Speed-sensitive hub hum, lateral wheel wobble.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never ride a 650 twin with loose or rumbling wheel bearings.",
+      "diySteps": [
+        "Rock elevated front and rear tyres sideways to check for bearing play and spin smoothly to listen for grit."
+      ],
+      "tools": [
+        "Paddock Stand"
+      ],
+      "description": "High-speed sealed ball bearings supporting front and rear wheel rotation.",
+      "purpose": "High-speed sealed ball bearings supporting front and rear wheel rotation.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Pressed inside front and rear wheel hub bores",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Rock elevated front and rear tyres sideways to check for bearing play and spin smoothly to listen for grit."
+      ],
+      "requiredTools": [
+        "Paddock Stand"
+      ],
+      "safetyWarnings": "Never ride a 650 twin with loose or rumbling wheel bearings.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-tyre",
+        "rear-tyre",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "headlight-assembly",
+      "name": "Round Cafe Headlamp (Halogen / 2023+ LED Trim)",
+      "category": "Electrical & Ignition",
+      "subcategory": "Lighting",
+      "vehicleCompatibility": "Earlier model years fit an H4 halogen round headlamp; 2023+ updated alloy trims fit a factory LED headlamp unit",
+      "icon": "Zap",
+      "image": "/images/parts/headlight-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Chrome or blacked-out round headlamp mounted ahead of the clip-on triple tree.",
+      "failures": "Blown halogen filament (halogen trims), loose connector socket, misaligned aim.",
+      "symptoms": "Flickering or dead main beam, poor night visibility.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Avoid touching halogen glass bulbs directly with bare fingers; adjust aim so oncoming riders are not dazzled.",
+      "diySteps": [
+        "Check low beam, high beam, and pass switch operation before night rides.",
+        "Check headlamp stay bolts for vibration tightness."
+      ],
+      "tools": [
+        "Phillips Screwdriver",
+        "Metric Allen Key"
+      ],
+      "description": "Chrome or blacked-out round headlamp mounted ahead of the clip-on triple tree.",
+      "purpose": "Chrome or blacked-out round headlamp mounted ahead of the clip-on triple tree.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Front fork stays / nacelle or front cowl",
+      "meshId": "headlight-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check low beam, high beam, and pass switch operation before night rides.",
+        "Check headlamp stay bolts for vibration tightness."
+      ],
+      "requiredTools": [
+        "Phillips Screwdriver",
+        "Metric Allen Key"
+      ],
+      "safetyWarnings": "Avoid touching halogen glass bulbs directly with bare fingers; adjust aim so oncoming riders are not dazzled.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "wiring-harness",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "stator-magneto",
+      "name": "High-Output 3-Phase Alternator Stator",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "Zap",
+      "image": "/images/parts/stator-magneto.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supplies electrical power for twin-cylinder ignition, EFI fuel pump, ABS unit, and lighting.",
+      "failures": "Burnt stator phase winding, oil-wicking grommet, weak charging output.",
+      "symptoms": "Battery dying over short rides, low system voltage warning.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Inspect stator phase connectors cleanly with battery disconnected.",
+      "diySteps": [
+        "Inspect left crankcase generator wire exit for oil seepage or heat-browned connector pins."
+      ],
+      "tools": [
+        "Multimeter"
+      ],
+      "description": "Supplies electrical power for twin-cylinder ignition, EFI fuel pump, ABS unit, and lighting.",
+      "purpose": "Supplies electrical power for twin-cylinder ignition, EFI fuel pump, ABS unit, and lighting.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Left crankcase generator cover around flywheel",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "stator-magneto",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect left crankcase generator wire exit for oil seepage or heat-browned connector pins."
+      ],
+      "requiredTools": [
+        "Multimeter"
+      ],
+      "safetyWarnings": "Inspect stator phase connectors cleanly with battery disconnected.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "regulator-rectifier",
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "regulator-rectifier",
+      "name": "3-Phase Regulator / Rectifier (RR Unit)",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/regulator-rectifier.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Converts 3-phase alternator output into stable regulated 12V DC charging current.",
+      "failures": "Overheating rectifier bridge, oxidized connector plug.",
+      "symptoms": "Battery repeatedly flat, voltage instability across RPM.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Do not disconnect battery terminals with the twin engine running.",
+      "diySteps": [
+        "Check RR plug housing for melted pins or corrosion and verify cooling airflow path."
+      ],
+      "tools": [
+        "Multimeter"
+      ],
+      "description": "Converts 3-phase alternator output into stable regulated 12V DC charging current.",
+      "purpose": "Converts 3-phase alternator output into stable regulated 12V DC charging current.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Frame-mounted finned unit under tank / side panel",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check RR plug housing for melted pins or corrosion and verify cooling airflow path."
+      ],
+      "requiredTools": [
+        "Multimeter"
+      ],
+      "safetyWarnings": "Do not disconnect battery terminals with the twin engine running.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stator-magneto",
+        "battery",
+        "wiring-harness",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "starter-motor",
+      "name": "650 Twin Electric Starter Motor & Relay",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "Zap",
+      "image": "/images/parts/starter-motor.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Geared 12V starter motor and heavy-duty solenoid cranking the 648cc twin.",
+      "failures": "Sticky relay contacts, worn carbon brushes, corroded ground cable.",
+      "symptoms": "Rapid clicking from under seat on thumbing starter, slow cranking even with fresh battery.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Disconnect battery negative post before tightening heavy starter solenoid cables.",
+      "diySteps": [
+        "Inspect relay terminal boots and starter lug nut tightness under the seat."
+      ],
+      "tools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "description": "Geared 12V starter motor and heavy-duty solenoid cranking the 648cc twin.",
+      "purpose": "Geared 12V starter motor and heavy-duty solenoid cranking the 648cc twin.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted against upper/rear crankcase starter drive",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "starter-motor",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect relay terminal boots and starter lug nut tightness under the seat."
+      ],
+      "requiredTools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Disconnect battery negative post before tightening heavy starter solenoid cables.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "ignition-coil",
+      "name": "Parallel-Twin Ignition Coils & Plug Leads",
+      "category": "Electrical & Ignition",
+      "subcategory": "Ignition & Engine Management",
+      "icon": "Zap",
+      "image": "/images/parts/ignition-coil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Feeds synchronized high-voltage spark to both left and right NGK spark plugs.",
+      "failures": "Cracked spark plug boot, damp HT lead arcing to cylinder fins, loose low-tension spade.",
+      "symptoms": "Single-cylinder misfire on twin, popping on overrun, poor wet-weather running.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Switch ignition OFF before handling HT boots or coil primary connectors.",
+      "diySteps": [
+        "Inspect both HT leads and rubber plug boots for firm seating and freedom from rubbing."
+      ],
+      "tools": [
+        "Flashlight"
+      ],
+      "description": "Feeds synchronized high-voltage spark to both left and right NGK spark plugs.",
+      "purpose": "Feeds synchronized high-voltage spark to both left and right NGK spark plugs.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted under fuel tank backbone above spark plug",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "ignition-coil",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect both HT leads and rubber plug boots for firm seating and freedom from rubbing."
+      ],
+      "requiredTools": [
+        "Flashlight"
+      ],
+      "safetyWarnings": "Switch ignition OFF before handling HT boots or coil primary connectors.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "spark-plug",
+        "ecu-module",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "ecu-module",
+      "name": "Dual-Cylinder EMS / ECU Module",
+      "category": "Electrical & Ignition",
+      "subcategory": "Ignition & Engine Management",
+      "icon": "Cpu",
+      "image": "/images/parts/cdi-unit.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Coordinates dual fuel injectors, 270-degree ignition advance, and diagnostic OBD alerts.",
+      "failures": "Corroded multi-pin seal, relay fault.",
+      "symptoms": "MIL engine lamp illuminated, fuel/spark cutout.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never weld on the chassis or jump-start improperly with the ECU connected.",
+      "diySteps": [
+        "Inspect under-seat relays and main fuses cleanly if MIL illuminates; read codes at an authorized workshop."
+      ],
+      "tools": [
+        "OBD Diagnostic Tool (Workshop)"
+      ],
+      "description": "Coordinates dual fuel injectors, 270-degree ignition advance, and diagnostic OBD alerts.",
+      "purpose": "Coordinates dual fuel injectors, 270-degree ignition advance, and diagnostic OBD alerts.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Weather-sealed engine control bay near battery/throttle body",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect under-seat relays and main fuses cleanly if MIL illuminates; read codes at an authorized workshop."
+      ],
+      "requiredTools": [
+        "OBD Diagnostic Tool (Workshop)"
+      ],
+      "safetyWarnings": "Never weld on the chassis or jump-start improperly with the ECU connected.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "throttle-body",
+        "oxygen-sensor",
+        "fuel-pump",
+        "ignition-coil"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "wiring-harness",
+      "name": "Main Wiring Loom, Relays & Fuse Box",
+      "category": "Electrical & Ignition",
+      "subcategory": "Wiring & Protection",
+      "icon": "Cpu",
+      "image": "/images/parts/wiring-harness.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Main electrical harness, auxiliary relays, and under-seat fuse box serving EFI, ABS, and twin-pod gauges.",
+      "failures": "Rubbed wires around steering head, corroded relay sockets, blown blade fuses.",
+      "symptoms": "Accessories cutting out at steering lock, fuel pump relay intermittent.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Use only exact-amperage replacement fuses; inspect relays cleanly with dielectric grease if recommended.",
+      "diySteps": [
+        "Inspect under-seat fuse box and check steering-head wiring sleeve for chafing during full lock."
+      ],
+      "tools": [
+        "Spare Fuses",
+        "Flashlight"
+      ],
+      "description": "Main electrical harness, auxiliary relays, and under-seat fuse box serving EFI, ABS, and twin-pod gauges.",
+      "purpose": "Main electrical harness, auxiliary relays, and under-seat fuse box serving EFI, ABS, and twin-pod gauges.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Routed along main frame spine, headstock, and tail",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "wiring-harness",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect under-seat fuse box and check steering-head wiring sleeve for chafing during full lock."
+      ],
+      "requiredTools": [
+        "Spare Fuses",
+        "Flashlight"
+      ],
+      "safetyWarnings": "Use only exact-amperage replacement fuses; inspect relays cleanly with dielectric grease if recommended.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "ecu-module",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "main-chassis",
+      "name": "Harris Twin-Downtube Steel Cradle Chassis",
+      "category": "Frame & Body",
+      "subcategory": "Chassis & Bodywork",
+      "icon": "Shield",
+      "image": "/images/parts/main-chassis.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Double-cradle tubular steel frame engineered for high-speed stability, paired with cafe seat/cowl mounts.",
+      "failures": "Loose engine cradle bolts, damaged steering stops after tip-overs.",
+      "symptoms": "Increased vibration buzz, uneven handlebar clearance near tank.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Inspect steering-head lock stops if the bike has ever tipped over so clip-ons never crush thumbs against the tank.",
+      "diySteps": [
+        "Visually inspect frame cradle welds, lower downtubes, and seat latch lock."
+      ],
+      "tools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "description": "Double-cradle tubular steel frame engineered for high-speed stability, paired with cafe seat/cowl mounts.",
+      "purpose": "Double-cradle tubular steel frame engineered for high-speed stability, paired with cafe seat/cowl mounts.",
+      "system": "Chassis & Bodywork",
+      "location": "Central structural frame connecting headstock to sub-frame",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "main-chassis",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Visually inspect frame cradle welds, lower downtubes, and seat latch lock."
+      ],
+      "requiredTools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "safetyWarnings": "Inspect steering-head lock stops if the bike has ever tipped over so clip-ons never crush thumbs against the tank.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stands-footpegs",
+        "swingarm",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "stands-footpegs",
+      "name": "Rearset Footpegs & Side Stand (With Inhibitor)",
+      "category": "Frame & Body",
+      "subcategory": "Stands & Rider Mounts",
+      "icon": "Shield",
+      "image": "/images/parts/stands-footpegs.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Sporty rearset rider footpeg brackets and forged side stand with engine cutoff switch (Continental GT 650 omits a center stand from factory).",
+      "failures": "Sticky side-stand cutoff switch, loose rearset heel-guard bolts.",
+      "symptoms": "Engine cutting off when releasing clutch in 1st gear, loose shifter/brake toe pegs.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Ensure the side stand retracts fully and cleanly clears rearset brackets before leaning into left corners.",
+      "diySteps": [
+        "Clean side-stand pivot switch plunger with contact cleaner and check rearset mounting bolts."
+      ],
+      "tools": [
+        "Contact Cleaner",
+        "Metric Allen Keys"
+      ],
+      "description": "Sporty rearset rider footpeg brackets and forged side stand with engine cutoff switch (Continental GT 650 omits a center stand from factory).",
+      "purpose": "Sporty rearset rider footpeg brackets and forged side stand with engine cutoff switch (Continental GT 650 omits a center stand from factory).",
+      "system": "Chassis & Bodywork",
+      "location": "Lower central frame crossmember & rider brackets",
+      "vehicleCompatibility": "Royal Enfield Continental GT 650 (648cc Parallel-Twin SOHC; spoked vs 2023+ alloy wheel & halogen vs LED headlamp vary by model year)",
+      "meshId": "main-chassis",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Clean side-stand pivot switch plunger with contact cleaner and check rearset mounting bolts."
+      ],
+      "requiredTools": [
+        "Contact Cleaner",
+        "Metric Allen Keys"
+      ],
+      "safetyWarnings": "Ensure the side stand retracts fully and cleanly clears rearset brackets before leaning into left corners.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "main-chassis"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    }
+  ]
+}

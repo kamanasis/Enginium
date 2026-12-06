@@ -1,0 +1,51 @@
+{
+  "procedure_id": "mnt-spark-plug",
+  "title": "Spark Plug Inspection & Gap Check",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Verify healthy ignition electrode condition and gap.",
+  "required_tools": [
+    "Correct spark plug box spanner (size per model)",
+    "Feeler gauge",
+    "Brass wire brush"
+  ],
+  "required_materials": [
+    "Replacement OEM-spec spark plug (if electrodes worn or insulator cracked)"
+  ],
+  "difficulty_level": "Basic maintenance",
+  "safety_precautions": [
+    "Wait until cylinder head is COMPLETELY COLD — removing a plug from a hot aluminium head can strip threads.",
+    "Keep dirt out of the open spark plug hole."
+  ],
+  "preparation": [
+    "Confirm exact OEM spark plug heat range and electrode gap in owner manual."
+  ],
+  "step_by_step_procedure": [
+    "Pull the rubber spark plug cap straight off (pull by boot, not wire).",
+    "Blow/brush loose grit away from plug recess before loosening.",
+    "Unscrew counter-clockwise with matching plug spanner.",
+    "Inspect electrode color/wear and check gap with feeler gauge.",
+    "Thread plug back in by hand first to prevent cross-threading, then seat gently per manual."
+  ],
+  "common_mistakes": [
+    "Removing plug on a hot engine.",
+    "Cross-threading or over-tightening without a torque wrench."
+  ],
+  "professional_service_conditions": "Damaged cylinder-head threads or heavy wet oil fouling on the plug.",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

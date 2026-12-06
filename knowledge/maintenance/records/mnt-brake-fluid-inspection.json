@@ -1,0 +1,47 @@
+{
+  "procedure_id": "mnt-brake-fluid-inspection",
+  "title": "Hydraulic Brake Fluid Level Visual Check",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Confirm hydraulic reservoir level and fluid clarity without opening sealed system unnecessarily.",
+  "required_tools": [
+    "Torch",
+    "Clean damp cloth (for wiping sight glass)"
+  ],
+  "required_materials": [
+    "None for visual check"
+  ],
+  "difficulty_level": "Owner visual inspection",
+  "safety_precautions": [
+    "Brake fluid damages painted bodywork and irritates skin/eyes.",
+    "Never mix DOT 3/4 with DOT 5 silicone, and never top up from an old unsealed bottle."
+  ],
+  "preparation": [
+    "Turn handlebars so the master cylinder reservoir sits level."
+  ],
+  "step_by_step_procedure": [
+    "Inspect level through the sight glass: fluid should sit above the LOWER mark.",
+    "Note fluid color (very dark/murky fluid indicates moisture absorption and overdue service).",
+    "Check around banjo bolts and caliper bleeder for any wet fluid leaks."
+  ],
+  "common_mistakes": [
+    "Topping up low fluid without inspecting worn brake pads first (level drops as pads wear)."
+  ],
+  "professional_service_conditions": "Fluid below LOWER mark, wet leaks, spongy lever, or scheduled brake fluid flush/bleed.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

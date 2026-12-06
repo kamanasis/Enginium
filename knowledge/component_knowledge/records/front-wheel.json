@@ -1,0 +1,105 @@
+{
+  "component_id": "front-wheel",
+  "component_name": "12-Inch Front Wheel Rim & 90/90-12 Tubeless Tyre",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "scooter",
+    "motorcycle"
+  ],
+  "system": "Rolling Stock & Hub Bearings",
+  "category": "Wheels & Tyres",
+  "subcategory": "Wheels & Tyres",
+  "general_mechanical_explanation": "12-inch diameter front wheel (larger than older Activas) delivers superior stability over potholes.",
+  "operating_principle": "12-inch diameter front wheel (larger than older Activas) delivers superior stability over potholes.",
+  "physical_location": "Front axle between telescopic fork lowers",
+  "related_components": [
+    "rear-wheel",
+    "wheel-bearings",
+    "front-drum-brake",
+    "front-brake-disc"
+  ],
+  "common_symptoms": [
+    "Front handle wobbling at 40-50 km/h, skidding easily on wet monsoon roads, constant air pressure loss.",
+    "Handlebar shaking at 60 km/h, slow loss of air pressure over 3 days, vibration under braking."
+  ],
+  "inspection_guidance": [
+    "Check tyre surface for tread wear indicators (TWI bumps in grooves).",
+    "Inspect rim lip for dents or bead leaks using soapy water spray."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Check cold tyre pressure weekly (22 psi); replace tyre every 25,000 - 30,000 km.",
+    "required_tools": [
+      "19mm & 14mm Spanners",
+      "Tyre Pressure Gauge",
+      "Foot Pump / Inflator"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Always maintain 22 psi front pressure. Under-inflation causes heavy steering and rapid shoulder tread cupping.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Front axle between telescopic fork lowers",
+      "common_symptoms": "Front handle wobbling at 40-50 km/h, skidding easily on wet monsoon roads, constant air pressure loss.",
+      "inspection_guidance": [
+        "Check tyre surface for tread wear indicators (TWI bumps in grooves).",
+        "Inspect rim lip for dents or bead leaks using soapy water spray."
+      ],
+      "maintenance_interval_catalogue": "Check cold tyre pressure weekly (22 psi); replace tyre every 25,000 - 30,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Front axle between telescopic fork lowers",
+      "common_symptoms": "Handlebar shaking at 60 km/h, slow loss of air pressure over 3 days, vibration under braking.",
+      "inspection_guidance": [
+        "Inspect tyre tread depth at wear indicator bars across center grooves.",
+        "Check rim lip for radial or lateral runout (spin wheel by hand, limit: 1.0 mm)."
+      ],
+      "maintenance_interval_catalogue": "Maintain cold pressure weekly (28 psi); replace tyre when tread reaches 1.5mm TWI.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Cold Front Pressure": "22 psi"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Cold Front Pressure": "28 psi"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

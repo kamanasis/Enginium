@@ -1,0 +1,192 @@
+{
+  "component_id": "crankshaft",
+  "component_name": "Crankshaft & Connecting Rod",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Powertrain & Valvetrain",
+  "category": "Engine & Internals",
+  "subcategory": "Core Cylinder & Crankcase",
+  "general_mechanical_explanation": "Heavy forged counterbalanced shaft that converts piston linear force into rotary motion and drives the magneto and primary gear.",
+  "operating_principle": "Heavy forged counterbalanced shaft that converts piston linear force into rotary motion and drives the magneto and primary gear.",
+  "physical_location": "Lower crankcase split assembly",
+  "related_components": [
+    "piston-rings",
+    "camshaft-timing",
+    "gearbox",
+    "clutch-assembly"
+  ],
+  "common_symptoms": [
+    "Deep rumbling vibration at medium revs, heavy metallic clunk when decelerating.",
+    "Deep heavy mechanical knocking noise from crankcase that increases with engine RPM under load.",
+    "Deep bottom-end rumble under load, sudden harsh handlebar/footpeg vibration.",
+    "Heavy lower-end knock under load, sudden loss of oil pressure warning.",
+    "Deep bottom-end knocking under load, unusual engine vibration."
+  ],
+  "inspection_guidance": [
+    "Strip top end (head, cylinder) and side covers (clutch, alternator).",
+    "Remove all crankcase perimeter bolts in reverse sequence."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect during complete engine overhaul (50,000+ km).",
+    "required_tools": [
+      "Crankcase Separator",
+      "Hydraulic Press",
+      "Dial Test Indicator",
+      "Torque Wrench"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Requires split-crankcase disassembly. Special bearing pullers and press tools are mandatory.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Lower crankcase split assembly",
+      "common_symptoms": "Deep rumbling vibration at medium revs, heavy metallic clunk when decelerating.",
+      "inspection_guidance": [
+        "Strip top end (head, cylinder) and side covers (clutch, alternator).",
+        "Remove all crankcase perimeter bolts in reverse sequence."
+      ],
+      "maintenance_interval_catalogue": "Inspect during complete engine overhaul (50,000+ km).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Lower crankcase split assembly",
+      "common_symptoms": "Deep heavy mechanical knocking noise from crankcase that increases with engine RPM under load.",
+      "inspection_guidance": [
+        "Full engine crankcase split required.",
+        "Remove both crankcase halves, lift crankshaft assembly out."
+      ],
+      "maintenance_interval_catalogue": "Inspect big-end radial play during major engine overhaul (typ. 60,000+ km).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Lower crankcase split assembly",
+      "common_symptoms": "Deep bottom-end rumble under load, sudden harsh handlebar/footpeg vibration.",
+      "inspection_guidance": [
+        "Note any unusual low-frequency knocking under hard acceleration and inspect sump drain oil for metallic glitter."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Lower crankcase split assembly",
+      "common_symptoms": "Heavy lower-end knock under load, sudden loss of oil pressure warning.",
+      "inspection_guidance": [
+        "Inspect sump oil sight glass regularly and check oil filter cleanliness during oil changes."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Lower crankcase split assembly",
+      "common_symptoms": "Deep bottom-end knocking under load, unusual engine vibration.",
+      "inspection_guidance": [
+        "Inspect drained oil during routine service for any fine metallic debris."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

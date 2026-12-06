@@ -1,0 +1,77 @@
+{
+  "component_id": "clutch-bell",
+  "component_name": "Clutch Outer Bell Housing",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "CVT Transmission",
+  "general_mechanical_explanation": "Cylindrical steel drum attached to the final transmission input shaft that mates with centrifugal shoes.",
+  "operating_principle": "Cylindrical steel drum attached to the final transmission input shaft that mates with centrifugal shoes.",
+  "physical_location": "Outer drum over CVT centrifugal clutch shoes",
+  "related_components": [
+    "centrifugal-clutch",
+    "v-belt",
+    "final-gearbox"
+  ],
+  "common_symptoms": [
+    "Pulsing vibration on launch, screeching metallic noise during standing start acceleration."
+  ],
+  "inspection_guidance": [
+    "Remove transmission case cover using 8mm socket.",
+    "Hold clutch bell with universal clutch holder tool."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect every 8,000 km for scoring or blue heat temper.",
+    "required_tools": [
+      "14mm Socket",
+      "Clutch Holder Tool",
+      "Brake Cleaner / Acetone",
+      "Clean Rag"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Clean inner drum with degreaser only. Never apply oil, grease, or WD-40 inside the clutch bell.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Outer drum over CVT centrifugal clutch shoes",
+      "common_symptoms": "Pulsing vibration on launch, screeching metallic noise during standing start acceleration.",
+      "inspection_guidance": [
+        "Remove transmission case cover using 8mm socket.",
+        "Hold clutch bell with universal clutch holder tool."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 8,000 km for scoring or blue heat temper.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

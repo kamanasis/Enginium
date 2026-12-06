@@ -1,0 +1,2439 @@
+{
+  "export_metadata": {
+    "export_version": "1.0.0",
+    "export_date": "2026-11-30",
+    "source_files": [
+      "frontend/src/data/vehicles.js",
+      "frontend/src/data/catalogueSchema.js",
+      "frontend/src/data/bikeParts.js"
+    ],
+    "source_schema_version": "phase-2-catalogue-schema",
+    "blueprint_model_id": "placeholder-bike-v3",
+    "provenance_type": "enginium_catalogue",
+    "source_references": [
+      "src-enginium-vehicles-catalogue",
+      "src-enginium-catalogue-schema",
+      "src-enginium-3d-parts-registry"
+    ]
+  },
+  "vehicle": {
+    "id": "activa",
+    "name": "Honda Activa 6G",
+    "make": "Honda",
+    "model": "Activa 6G",
+    "type": "Scooter",
+    "engine": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+    "power": "7.79 PS @ 8000 rpm",
+    "specs": {
+      "oilType": "10W-30 MB (Scooter Spec)",
+      "oilCapacity": "0.8 Litres",
+      "sparkPlugGap": "0.8 mm",
+      "tirePressureFront": "22 psi",
+      "tirePressureRear": "29 psi (Solo) / 36 psi (Pillion)"
+    }
+  },
+  "parts": [
+    {
+      "id": "spark-plug",
+      "name": "Spark Plug (NGK MR7C-9N)",
+      "category": "Engine & Internals",
+      "icon": "Zap",
+      "image": "/images/parts/spark-plug.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Delivers electric spark to ignite compressed air-fuel charge in the combustion chamber.",
+      "failures": "Carbon fouling, gap widening, porcelain insulator cracking, oil fouling.",
+      "symptoms": "Engine cold-starting refusal, intermittent missing during acceleration, low fuel efficiency.",
+      "interval": "Inspect & clean every 4,000 km, replace every 12,000 km.",
+      "cost": "₹140 - ₹190",
+      "difficulty": "Basic DIY",
+      "safety": "Under-seat luggage box must be removed for access. Allow engine to cool before unscrewing.",
+      "diySteps": [
+        "Open the seat, remove 4x 10mm bolts inside the storage bucket using a 10mm T-spanner.",
+        "Lift out the plastic luggage bucket to access the top of the engine cylinder head.",
+        "Pull off the black rubber spark plug cap firmly by hand.",
+        "Use a 16mm spark plug box spanner to turn the spark plug counter-clockwise and remove it.",
+        "Inspect the central electrode. Clean deposits with a brass wire brush and check gap (0.8 - 0.9 mm).",
+        "Hand-thread the plug clockwise into cylinder head first to prevent cross-threading, then tighten with spanner 1/8 turn.",
+        "Push plug cap until it clicks, refit luggage bucket, and tighten the 4 bolts."
+      ],
+      "tools": [
+        "10mm T-spanner",
+        "16mm Spark Plug Spanner",
+        "Feeler Gauge (0.8mm)",
+        "Brass Wire Brush"
+      ],
+      "subcategory": "Combustion Ignition Interface",
+      "description": "Delivers electric spark to ignite compressed air-fuel charge in the combustion chamber.",
+      "purpose": "Delivers electric spark to ignite compressed air-fuel charge in the combustion chamber.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head combustion chamber port",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "spark-plug",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Electrode Gap": "0.8 mm"
+      },
+      "inspectionSteps": [
+        "Open the seat, remove 4x 10mm bolts inside the storage bucket using a 10mm T-spanner.",
+        "Lift out the plastic luggage bucket to access the top of the engine cylinder head."
+      ],
+      "requiredTools": [
+        "10mm T-spanner",
+        "16mm Spark Plug Spanner",
+        "Feeler Gauge (0.8mm)",
+        "Brass Wire Brush"
+      ],
+      "safetyWarnings": "Under-seat luggage box must be removed for access. Allow engine to cool before unscrewing.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect & clean every 4,000 km, replace every 12,000 km.",
+      "estimatedCost": "₹140 - ₹190",
+      "relatedParts": [
+        "ignition-coil",
+        "air-filter",
+        "throttle-body",
+        "battery"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "engine-oil",
+      "name": "Engine Oil 10W-30 (JASO MB)",
+      "category": "Cooling & Lubrication",
+      "icon": "Droplet",
+      "image": "/images/parts/engine-oil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Lubricates low-friction roller rocker arms, crankshaft bearings, and cylinder bore in Honda eSP engine.",
+      "failures": "Thermal breakdown, fuel dilution, sludge buildup, low oil level leading to piston seizure.",
+      "symptoms": "Engine overheating, harsh mechanical noise from valvetrain, sluggish pickup, burning oil smoke.",
+      "interval": "Inspect monthly, replace every 4,000 km (Drain volume: 0.70 L, Dry capacity: 0.80 L).",
+      "cost": "₹340 - ₹420",
+      "difficulty": "Basic DIY",
+      "safety": "Always use JASO MB certified oil for scooters. Never overtighten the 12mm aluminium crankcase drain bolt.",
+      "diySteps": [
+        "Warm the engine for 3 minutes, then place scooter on center stand on level ground.",
+        "Place oil drain pan beneath the left underside of the crankcase.",
+        "Loosen and remove the 12mm oil drain bolt located near the bottom of the engine casing.",
+        "Allow dark oil to drain completely for 5 minutes.",
+        "Inspect the sealing washer, clean the magnetic drain plug, and reinstall (Torque: 24 Nm).",
+        "Remove dipstick on right side, pour in exactly 700ml of fresh 10W-30 JASO MB oil using clean funnel.",
+        "Wipe dipstick clean, insert without screwing in to verify level sits between min/max markings."
+      ],
+      "tools": [
+        "12mm Ring Spanner",
+        "Oil Drain Pan",
+        "Clean Funnel",
+        "Shop Rag"
+      ],
+      "subcategory": "Engine Lubrication",
+      "description": "Lubricates low-friction roller rocker arms, crankshaft bearings, and cylinder bore in Honda eSP engine.",
+      "purpose": "Lubricates low-friction roller rocker arms, crankshaft bearings, and cylinder bore in Honda eSP engine.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Engine crankcase sump & oil filter housing",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Oil Grade": "10W-30 MB (Scooter Spec)",
+        "Service Capacity": "0.8 Litres"
+      },
+      "inspectionSteps": [
+        "Warm the engine for 3 minutes, then place scooter on center stand on level ground.",
+        "Place oil drain pan beneath the left underside of the crankcase."
+      ],
+      "requiredTools": [
+        "12mm Ring Spanner",
+        "Oil Drain Pan",
+        "Clean Funnel",
+        "Shop Rag"
+      ],
+      "safetyWarnings": "Always use JASO MB certified oil for scooters. Never overtighten the 12mm aluminium crankcase drain bolt.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect monthly, replace every 4,000 km (Drain volume: 0.70 L, Dry capacity: 0.80 L).",
+      "estimatedCost": "₹340 - ₹420",
+      "relatedParts": [
+        "piston-rings",
+        "valves-tappets"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "air-filter",
+      "name": "Viscous Paper Air Filter",
+      "category": "Fuel & Intake",
+      "icon": "Wind",
+      "image": "/images/parts/air-filter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Oil-impregnated viscous cellulose paper traps fine road dust without restricting intake airflow.",
+      "failures": "Dirt saturation, paper pleat clogging. Viscous filters cannot be blown with air or washed.",
+      "symptoms": "Severe pickup drop, fuel consumption surging, black exhaust smoke under load.",
+      "interval": "Replace every 15,000 km (or earlier in heavy dust conditions).",
+      "cost": "₹240 - ₹310",
+      "difficulty": "Basic DIY",
+      "safety": "Never blow with compressed air or wash with water/petrol, as this strips the oil layer and ruins filtration.",
+      "diySteps": [
+        "Locate the plastic air cleaner housing on the left side above the transmission case.",
+        "Remove the 5 Philips-head perimeter screws securing the air filter box cover.",
+        "Swing open the cover and pull out the rectangular viscous air filter cartridge.",
+        "Wipe out any loose sand and oil residue inside the airbox housing using a lint-free damp cloth.",
+        "Insert the new genuine Honda viscous filter element with rubber sealing lip facing inward.",
+        "Reinstall the cover, ensuring rubber gasket is seated properly, and tighten the 5 screws evenly."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "Lint-free Cotton Cloth"
+      ],
+      "subcategory": "Air Filtration",
+      "description": "Oil-impregnated viscous cellulose paper traps fine road dust without restricting intake airflow.",
+      "purpose": "Oil-impregnated viscous cellulose paper traps fine road dust without restricting intake airflow.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Airbox housing behind side utility panel",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "air-filter",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Locate the plastic air cleaner housing on the left side above the transmission case.",
+        "Remove the 5 Philips-head perimeter screws securing the air filter box cover."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "Lint-free Cotton Cloth"
+      ],
+      "safetyWarnings": "Never blow with compressed air or wash with water/petrol, as this strips the oil layer and ruins filtration.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Replace every 15,000 km (or earlier in heavy dust conditions).",
+      "estimatedCost": "₹240 - ₹310",
+      "relatedParts": [
+        "throttle-body",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "battery",
+      "name": "Maintenance-Free 12V 3Ah VRLA Battery",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/battery.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supplies current to PGM-FI electronic fuel pump, ACG starter unit, ECU, and full-LED headlamp.",
+      "failures": "Sulphation, terminal corrosion, cell voltage decay below 12.4V.",
+      "symptoms": "Silent electric start, dim headlamp on idle, horn sounding feeble, FI warning lamp flashing.",
+      "interval": "Inspect terminal tightness every 6 months, replace every 3-4 years.",
+      "cost": "₹1,250 - ₹1,650",
+      "difficulty": "Basic DIY",
+      "safety": "Disconnect the black negative (-) terminal first, connect red positive (+) terminal first during installation.",
+      "diySteps": [
+        "Park scooter on center stand and switch ignition to OFF.",
+        "Remove 2 screws securing the front nose apron service panel.",
+        "Gently unclip the plastic panel to access the vertical battery bracket inside.",
+        "Remove the rubber retaining strap.",
+        "Disconnect the negative (-) black terminal bolt first, then the positive (+) red terminal bolt.",
+        "Slide out old battery, clean terminal leads with wire brush.",
+        "Insert new 12V 3Ah / 4Ah VRLA battery, connect (+) red first, then (-) black.",
+        "Apply petroleum jelly to terminals to inhibit sulphate crust and clip front panel back on."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "8mm Open-End Spanner",
+        "Petroleum Jelly"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Supplies current to PGM-FI electronic fuel pump, ACG starter unit, ECU, and full-LED headlamp.",
+      "purpose": "Supplies current to PGM-FI electronic fuel pump, ACG starter unit, ECU, and full-LED headlamp.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Battery tray behind side panel or under-seat/front bay",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "battery",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Park scooter on center stand and switch ignition to OFF.",
+        "Remove 2 screws securing the front nose apron service panel."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "8mm Open-End Spanner",
+        "Petroleum Jelly"
+      ],
+      "safetyWarnings": "Disconnect the black negative (-) terminal first, connect red positive (+) terminal first during installation.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect terminal tightness every 6 months, replace every 3-4 years.",
+      "estimatedCost": "₹1,250 - ₹1,650",
+      "relatedParts": [
+        "regulator-rectifier",
+        "acg-starter",
+        "wiring-harness",
+        "ecu-module"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "variator-rollers",
+      "name": "CVT Variator & Weight Rollers (6x)",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/clutch-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Centrifugal roller weights expand outward inside the variator pulley ramps to automatically vary the drive ratio.",
+      "failures": "Flat-spotting on roller faces, plastic bushing wear, ramp plate guide degradation.",
+      "symptoms": "Jerky initial takeoff, scooter revving loud without speed gain (slipping), loss of top-end speed.",
+      "interval": "Inspect every 8,000 km, replace rollers every 16,000 km.",
+      "cost": "₹280 - ₹450 (Set of 6)",
+      "difficulty": "Moderate DIY",
+      "safety": "A variator holder locking tool is required to loosen the 17mm crankshaft nut without spinning the crank.",
+      "diySteps": [
+        "Remove left crankcase CVT aluminium cover bolts (8mm, 9 pieces) and lift off cover.",
+        "Fix the variator locking tool onto the drive face teeth.",
+        "Loosen the central 17mm variator nut counter-clockwise using a 17mm socket.",
+        "Slide off outer drive face fan, washer, and inner movable variator hub.",
+        "Remove the ramp plate and inspect the 6 cylindrical weight rollers.",
+        "Clean ramp tracks with brake cleaner. If any roller has flat spots, replace all 6 together.",
+        "Install new rollers dry (no grease on modern eSP dry variators), reinstall ramp plate and tighten nut to 59 Nm."
+      ],
+      "tools": [
+        "8mm T-spanner",
+        "17mm Socket & Ratchet",
+        "Variator Holder Tool",
+        "Brake Cleaner"
+      ],
+      "subcategory": "CVT Transmission",
+      "description": "Centrifugal roller weights expand outward inside the variator pulley ramps to automatically vary the drive ratio.",
+      "purpose": "Centrifugal roller weights expand outward inside the variator pulley ramps to automatically vary the drive ratio.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Front drive pulley inside left CVT transmission case",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "crankshaft",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove left crankcase CVT aluminium cover bolts (8mm, 9 pieces) and lift off cover.",
+        "Fix the variator locking tool onto the drive face teeth."
+      ],
+      "requiredTools": [
+        "8mm T-spanner",
+        "17mm Socket & Ratchet",
+        "Variator Holder Tool",
+        "Brake Cleaner"
+      ],
+      "safetyWarnings": "A variator holder locking tool is required to loosen the 17mm crankshaft nut without spinning the crank.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect every 8,000 km, replace rollers every 16,000 km.",
+      "estimatedCost": "₹280 - ₹450 (Set of 6)",
+      "relatedParts": [
+        "v-belt",
+        "centrifugal-clutch",
+        "final-gearbox"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "v-belt",
+      "name": "Kevlar Reinforced Drive V-Belt",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": null,
+      "imageCredit": "Wikimedia Commons",
+      "function": "Transfers rotating torque between the front variator pulley and rear centrifugal driven pulley.",
+      "failures": "Transverse cracking, sidewall narrowing, cord fraying, sudden snap under high load.",
+      "symptoms": "Slipping under steep climbs, rubber burning smell, sudden total loss of propulsion while engine revs.",
+      "interval": "Inspect every 8,000 km, replace mandatory at 20,000 km.",
+      "cost": "₹480 - ₹680",
+      "difficulty": "Moderate DIY",
+      "safety": "Inspect belt width with vernier caliper (service limit: 17.5 mm). Always mount with directional arrow pointing forward.",
+      "diySteps": [
+        "Remove the 8mm bolts on the left transmission case cover and remove case.",
+        "Loosen front variator nut (17mm) and rear clutch outer bell nut (14mm).",
+        "Squeeze rear driven pulley halves apart by hand to let the belt drop into the pulley valley.",
+        "Slide the old belt off the shafts.",
+        "Inspect new belt for rotation direction arrow and loop over rear clutch pulley first.",
+        "Guide front loop over crankshaft splines, refit variator outer face, and hand-tighten nuts.",
+        "Torque 17mm front nut (59 Nm) and 14mm rear nut (49 Nm), rotate pulley by hand to seat belt.",
+        "Reinstall CVT case cover and tighten 8mm bolts in criss-cross pattern."
+      ],
+      "tools": [
+        "8mm T-Spanner",
+        "17mm & 14mm Sockets",
+        "Universal Pulley Holder",
+        "Vernier Caliper"
+      ],
+      "subcategory": "CVT Transmission",
+      "description": "Transfers rotating torque between the front variator pulley and rear centrifugal driven pulley.",
+      "purpose": "Transfers rotating torque between the front variator pulley and rear centrifugal driven pulley.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left CVT transmission case between variator and driven pulley",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "chain",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove the 8mm bolts on the left transmission case cover and remove case.",
+        "Loosen front variator nut (17mm) and rear clutch outer bell nut (14mm)."
+      ],
+      "requiredTools": [
+        "8mm T-Spanner",
+        "17mm & 14mm Sockets",
+        "Universal Pulley Holder",
+        "Vernier Caliper"
+      ],
+      "safetyWarnings": "Inspect belt width with vernier caliper (service limit: 17.5 mm). Always mount with directional arrow pointing forward.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect every 8,000 km, replace mandatory at 20,000 km.",
+      "estimatedCost": "₹480 - ₹680",
+      "relatedParts": [
+        "variator-rollers",
+        "centrifugal-clutch",
+        "clutch-bell",
+        "final-gearbox"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "centrifugal-clutch",
+      "name": "Driven Pulley & Centrifugal Clutch Assembly",
+      "category": "Clutch & Transmission",
+      "icon": "Disc",
+      "image": "/images/parts/clutch-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Triple friction shoes expand centrifugally against the clutch bell when engine RPM crosses ~2,200 RPM.",
+      "failures": "Glazed shoe friction pads, weakened clutch shoe return springs, worn torque cam guide pins.",
+      "symptoms": "Violent scooter shuddering/vibrating at 10-25 km/h, delayed take-off, clutch slipping.",
+      "interval": "Inspect and deglaze every 8,000 km, replace clutch shoes every 24,000 km.",
+      "cost": "₹650 - ₹1,100",
+      "difficulty": "Moderate DIY",
+      "safety": "The heavy central torque spring is under strong compression. Use a clutch compressor tool when disassembling.",
+      "diySteps": [
+        "With CVT cover removed, hold clutch bell with universal holder and remove 14mm nut.",
+        "Slide off outer clutch bell and pull off the entire driven pulley assembly.",
+        "Inspect the 3 friction shoe linings for thickness (service limit: 2.0 mm).",
+        "Scuff glazed shoes lightly with 120-grit emery paper to restore grip.",
+        "Inspect the big torque spring and guide pin slots for free axial movement.",
+        "Slide assembly back onto rear drive shaft, install bell, and torque 14mm nut to 49 Nm."
+      ],
+      "tools": [
+        "14mm Socket Wrench",
+        "Universal Clutch Holder",
+        "120-Grit Sandpaper",
+        "Vernier Caliper"
+      ],
+      "subcategory": "CVT Transmission",
+      "description": "Triple friction shoes expand centrifugally against the clutch bell when engine RPM crosses ~2,200 RPM.",
+      "purpose": "Triple friction shoes expand centrifugally against the clutch bell when engine RPM crosses ~2,200 RPM.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear driven pulley inside left CVT transmission case",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "clutch-assembly",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "With CVT cover removed, hold clutch bell with universal holder and remove 14mm nut.",
+        "Slide off outer clutch bell and pull off the entire driven pulley assembly."
+      ],
+      "requiredTools": [
+        "14mm Socket Wrench",
+        "Universal Clutch Holder",
+        "120-Grit Sandpaper",
+        "Vernier Caliper"
+      ],
+      "safetyWarnings": "The heavy central torque spring is under strong compression. Use a clutch compressor tool when disassembling.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect and deglaze every 8,000 km, replace clutch shoes every 24,000 km.",
+      "estimatedCost": "₹650 - ₹1,100",
+      "relatedParts": [
+        "clutch-bell",
+        "v-belt",
+        "variator-rollers",
+        "final-gearbox"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "clutch-bell",
+      "name": "Clutch Outer Bell Housing",
+      "category": "Clutch & Transmission",
+      "icon": "Disc",
+      "image": "/images/parts/clutch-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Cylindrical steel drum attached to the final transmission input shaft that mates with centrifugal shoes.",
+      "failures": "Heat discolouration (blueing), inner friction drum grooving, out-of-round warping.",
+      "symptoms": "Pulsing vibration on launch, screeching metallic noise during standing start acceleration.",
+      "interval": "Inspect every 8,000 km for scoring or blue heat temper.",
+      "cost": "₹380 - ₹550",
+      "difficulty": "Moderate DIY",
+      "safety": "Clean inner drum with degreaser only. Never apply oil, grease, or WD-40 inside the clutch bell.",
+      "diySteps": [
+        "Remove transmission case cover using 8mm socket.",
+        "Hold clutch bell with universal clutch holder tool.",
+        "Remove central 14mm nut and slide bell straight off the splined shaft.",
+        "Inspect internal braking surface for grooves. If scored deeply, replace housing.",
+        "Clean surface with acetone or isopropyl alcohol on clean rag.",
+        "Reinstall over clutch shoes, tighten 14mm nut to 49 Nm."
+      ],
+      "tools": [
+        "14mm Socket",
+        "Clutch Holder Tool",
+        "Brake Cleaner / Acetone",
+        "Clean Rag"
+      ],
+      "subcategory": "CVT Transmission",
+      "description": "Cylindrical steel drum attached to the final transmission input shaft that mates with centrifugal shoes.",
+      "purpose": "Cylindrical steel drum attached to the final transmission input shaft that mates with centrifugal shoes.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Outer drum over CVT centrifugal clutch shoes",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "clutch-assembly",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove transmission case cover using 8mm socket.",
+        "Hold clutch bell with universal clutch holder tool."
+      ],
+      "requiredTools": [
+        "14mm Socket",
+        "Clutch Holder Tool",
+        "Brake Cleaner / Acetone",
+        "Clean Rag"
+      ],
+      "safetyWarnings": "Clean inner drum with degreaser only. Never apply oil, grease, or WD-40 inside the clutch bell.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect every 8,000 km for scoring or blue heat temper.",
+      "estimatedCost": "₹380 - ₹550",
+      "relatedParts": [
+        "centrifugal-clutch",
+        "v-belt",
+        "final-gearbox"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "final-gearbox",
+      "name": "Final Drive Reduction Gearbox & Oil",
+      "category": "Clutch & Transmission",
+      "icon": "Settings",
+      "image": "/images/parts/gearbox.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Two-stage helical gear reduction unit transfers CVT output shaft rotation to rear wheel axle.",
+      "failures": "Oil starvation, gear tooth pitting, countershaft bearing wear, axle oil seal leaking.",
+      "symptoms": "High-pitched whining or humming noise from rear wheel at speeds above 35 km/h, oil dripping near rear tyre.",
+      "interval": "Replace final drive gear oil (120 ml SAE 10W-30 / 80W-90) every 10,000 km.",
+      "cost": "₹80 (Oil) / ₹1,200 (Gearset)",
+      "difficulty": "Basic DIY",
+      "safety": "Inspect rear axle oil seal regularly. Leaking gear oil will contaminate the rear drum brake shoes.",
+      "diySteps": [
+        "Locate the final drive drain and check bolts near the left rear wheel hub.",
+        "Place oil drain tray under drain bolt (12mm) and remove bolt.",
+        "Allow 120 ml of gear oil to drain out completely.",
+        "Refit drain bolt with copper washer (Torque: 13 Nm).",
+        "Remove upper fill bolt and inject exactly 120 ml of fresh 10W-30 engine oil or 80W-90 gear lubricant using a syringe.",
+        "Reinstall fill bolt and wipe casing clean."
+      ],
+      "tools": [
+        "12mm Ring Spanner",
+        "100ml Plastic Syringe",
+        "Drain Tray",
+        "120ml Gear Oil"
+      ],
+      "subcategory": "Scooter Final Reduction",
+      "description": "Two-stage helical gear reduction unit transfers CVT output shaft rotation to rear wheel axle.",
+      "purpose": "Two-stage helical gear reduction unit transfers CVT output shaft rotation to rear wheel axle.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear axle left reduction gear housing",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "gearbox",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Locate the final drive drain and check bolts near the left rear wheel hub.",
+        "Place oil drain tray under drain bolt (12mm) and remove bolt."
+      ],
+      "requiredTools": [
+        "12mm Ring Spanner",
+        "100ml Plastic Syringe",
+        "Drain Tray",
+        "120ml Gear Oil"
+      ],
+      "safetyWarnings": "Inspect rear axle oil seal regularly. Leaking gear oil will contaminate the rear drum brake shoes.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Replace final drive gear oil (120 ml SAE 10W-30 / 80W-90) every 10,000 km.",
+      "estimatedCost": "₹80 (Oil) / ₹1,200 (Gearset)",
+      "relatedParts": [
+        "v-belt",
+        "centrifugal-clutch",
+        "rear-wheel"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "piston-rings",
+      "name": "47mm eSP Low-Friction Piston & Rings Set",
+      "category": "Engine & Internals",
+      "icon": "Cpu",
+      "image": "/images/parts/piston-rings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Converts combustion pressure into reciprocating motion. Features spiny sleeve and piston skirt coating.",
+      "failures": "Carbon accumulation in ring grooves, stuck oil scraper ring, wrist pin wear, blow-by.",
+      "symptoms": "Blue/white exhaust smoke, excessive engine oil consumption, severe power loss, low compression.",
+      "interval": "Inspect during top-end overhaul (typ. 40,000 - 50,000 km).",
+      "cost": "₹650 - ₹950",
+      "difficulty": "Advanced DIY",
+      "safety": "Stagger piston ring gaps 120 degrees apart. Never align ring gaps with the piston pin axis.",
+      "diySteps": [
+        "Remove cooling shroud, intake manifold, exhaust pipe, and cylinder head.",
+        "Slide cylinder block forward off the crankcase studs.",
+        "Remove wrist pin circlip using needle-nose pliers, press out wrist pin, and remove piston.",
+        "Clean carbon from piston crown using brass scraper.",
+        "Fit new rings (Top 1st ring, 2nd ring with 'T' mark upward, 3-piece oil ring).",
+        "Lubricate piston skirt with fresh engine oil, compress rings, and slide carefully into cylinder bore."
+      ],
+      "tools": [
+        "Feeler Gauge",
+        "Piston Ring Compressor",
+        "Circlip Pliers",
+        "Torque Wrench"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "Converts combustion pressure into reciprocating motion. Features spiny sleeve and piston skirt coating.",
+      "purpose": "Converts combustion pressure into reciprocating motion. Features spiny sleeve and piston skirt coating.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Inside cylinder barrel bore",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove cooling shroud, intake manifold, exhaust pipe, and cylinder head.",
+        "Slide cylinder block forward off the crankcase studs."
+      ],
+      "requiredTools": [
+        "Feeler Gauge",
+        "Piston Ring Compressor",
+        "Circlip Pliers",
+        "Torque Wrench"
+      ],
+      "safetyWarnings": "Stagger piston ring gaps 120 degrees apart. Never align ring gaps with the piston pin axis.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect during top-end overhaul (typ. 40,000 - 50,000 km).",
+      "estimatedCost": "₹650 - ₹950",
+      "relatedParts": [
+        "cylinder-block",
+        "valves-tappets",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cylinder-block",
+      "name": "Cylinder Block with Spiny Cast-Iron Sleeve",
+      "category": "Engine & Internals",
+      "icon": "Shield",
+      "image": "/images/parts/cylinder-block.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Houses the 47.0mm piston bore with spiny outer sleeve for superior heat dissipation into cooling air.",
+      "failures": "Cylinder wall scoring, bore ovality, gasket mating surface warping.",
+      "symptoms": "Piston slap rattling noise under cold idle, rapid loss of engine oil, compression below 9.0 bar.",
+      "interval": "Inspect every 40,000 km or upon top-end rebuild.",
+      "cost": "₹1,400 - ₹2,100",
+      "difficulty": "Advanced DIY",
+      "safety": "Always fit a brand new OEM metal cylinder base and head gasket. Do not reuse old crushed gaskets.",
+      "diySteps": [
+        "Strip body panels and drop engine cooling shroud.",
+        "Unbolt cylinder head bolts in diagonal sequence.",
+        "Pull off cylinder head and slide cylinder block off crankcase dowel pins.",
+        "Inspect inner bore with bore dial gauge for scratch lines or step ridges at top dead center.",
+        "Clean crankcase mating face, install new base gasket, slide block over newly ringed piston.",
+        "Torque cylinder head studs evenly in 2 stages up to 22 Nm."
+      ],
+      "tools": [
+        "Bore Dial Indicator",
+        "10mm & 12mm Deep Sockets",
+        "Torque Wrench",
+        "Gasket Scraper"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "Houses the 47.0mm piston bore with spiny outer sleeve for superior heat dissipation into cooling air.",
+      "purpose": "Houses the 47.0mm piston bore with spiny outer sleeve for superior heat dissipation into cooling air.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Center engine block above crankcase",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "cylinder-block",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Strip body panels and drop engine cooling shroud.",
+        "Unbolt cylinder head bolts in diagonal sequence."
+      ],
+      "requiredTools": [
+        "Bore Dial Indicator",
+        "10mm & 12mm Deep Sockets",
+        "Torque Wrench",
+        "Gasket Scraper"
+      ],
+      "safetyWarnings": "Always fit a brand new OEM metal cylinder base and head gasket. Do not reuse old crushed gaskets.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect every 40,000 km or upon top-end rebuild.",
+      "estimatedCost": "₹1,400 - ₹2,100",
+      "relatedParts": [
+        "piston-rings",
+        "valves-tappets",
+        "spark-plug",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "valves-tappets",
+      "name": "Intake & Exhaust Valves (Tappet Clearances)",
+      "category": "Engine & Internals",
+      "icon": "Settings",
+      "image": "/images/parts/valves-tappets.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Poppet valves seal combustion chamber. Rocker arm tappet gaps accommodate thermal expansion.",
+      "failures": "Tappet gap tightening (recessed valve seats), carbon encrustation on valve face, burnt exhaust valve.",
+      "symptoms": "Hard cold start, engine stalling when coming to idle stop, loud tapping clatter from cylinder head.",
+      "interval": "Inspect and adjust tappet clearances every 8,000 km (Inlet: 0.10 mm, Exhaust: 0.15 mm).",
+      "cost": "₹350 - ₹550 (Valves set)",
+      "difficulty": "Moderate DIY",
+      "safety": "Engine MUST be completely cold (under 35°C) before setting tappet clearances, or values will be inaccurate.",
+      "diySteps": [
+        "Remove luggage trunk and cylinder head valve cover (4x 8mm bolts).",
+        "Rotate cooling fan by hand until the 'T' mark on the flywheel aligns with the crankcase index arrow (TDC on compression).",
+        "Confirm both rocker arms have slight wiggle room.",
+        "Slide a 0.10mm feeler gauge between the intake valve stem and adjusting screw.",
+        "Loosen 9mm locknut, turn squared adjuster screw with tappet tool until gauge drags lightly.",
+        "Tighten 9mm locknut while holding screw stationary.",
+        "Repeat for exhaust valve using 0.15mm gauge, reinstall cover with fresh rubber O-ring gasket."
+      ],
+      "tools": [
+        "9mm Tappet Spanner",
+        "Feeler Gauge (0.10mm & 0.15mm)",
+        "8mm Socket",
+        "Tappet Adjusting Key"
+      ],
+      "subcategory": "Valvetrain & Timing",
+      "description": "Poppet valves seal combustion chamber. Rocker arm tappet gaps accommodate thermal expansion.",
+      "purpose": "Poppet valves seal combustion chamber. Rocker arm tappet gaps accommodate thermal expansion.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Upper cylinder head under rocker cover",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "valves-tappets",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove luggage trunk and cylinder head valve cover (4x 8mm bolts).",
+        "Rotate cooling fan by hand until the 'T' mark on the flywheel aligns with the crankcase index arrow (TDC on compression)."
+      ],
+      "requiredTools": [
+        "9mm Tappet Spanner",
+        "Feeler Gauge (0.10mm & 0.15mm)",
+        "8mm Socket",
+        "Tappet Adjusting Key"
+      ],
+      "safetyWarnings": "Engine MUST be completely cold (under 35°C) before setting tappet clearances, or values will be inaccurate.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect and adjust tappet clearances every 8,000 km (Inlet: 0.10 mm, Exhaust: 0.15 mm).",
+      "estimatedCost": "₹350 - ₹550 (Valves set)",
+      "relatedParts": [
+        "camshaft-timing",
+        "cylinder-block",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "camshaft-timing",
+      "name": "Camshaft & Silent Timing Chain Assembly",
+      "category": "Engine & Internals",
+      "icon": "Settings",
+      "image": "/images/parts/camshaft-timing.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Drives overhead valves via low-friction roller bearings, synchronised to crank rotation via timing chain.",
+      "failures": "Cam lobe wear, stretched timing chain links, automatic hydraulic tensioner failure.",
+      "symptoms": "Loud continuous clattering noise from right side of cylinder, retarded valve timing, poor throttle response.",
+      "interval": "Inspect timing chain tensioner every 12,000 km; replace chain at ~35,000 km.",
+      "cost": "₹380 (Chain) / ₹650 (Camshaft)",
+      "difficulty": "Advanced DIY",
+      "safety": "Ensure cam sprocket timing marks ('O' mark) align exactly flush with cylinder head deck at TDC.",
+      "diySteps": [
+        "Remove cylinder head cover and timing inspection plug.",
+        "Align flywheel 'T' mark to TDC compression stroke.",
+        "Verify the 2 lines on the cam sprocket align horizontal with the cylinder head surface.",
+        "Remove cam chain tensioner on rear of cylinder to release chain slack.",
+        "Unbolt cam sprocket (2x 8mm bolts) and inspect cam lobes for wear grooves.",
+        "Fit new timing chain, align timing marks meticulously, re-arm and release automatic tensioner."
+      ],
+      "tools": [
+        "8mm & 10mm Sockets",
+        "Small Flathead Screwdriver",
+        "Flywheel Holder",
+        "Torque Wrench"
+      ],
+      "subcategory": "Valvetrain & Timing",
+      "description": "Drives overhead valves via low-friction roller bearings, synchronised to crank rotation via timing chain.",
+      "purpose": "Drives overhead valves via low-friction roller bearings, synchronised to crank rotation via timing chain.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head top end and timing side cavity",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "camshaft-timing",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove cylinder head cover and timing inspection plug.",
+        "Align flywheel 'T' mark to TDC compression stroke."
+      ],
+      "requiredTools": [
+        "8mm & 10mm Sockets",
+        "Small Flathead Screwdriver",
+        "Flywheel Holder",
+        "Torque Wrench"
+      ],
+      "safetyWarnings": "Ensure cam sprocket timing marks ('O' mark) align exactly flush with cylinder head deck at TDC.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect timing chain tensioner every 12,000 km; replace chain at ~35,000 km.",
+      "estimatedCost": "₹380 (Chain) / ₹650 (Camshaft)",
+      "relatedParts": [
+        "valves-tappets",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cooling-fan",
+      "name": "Forced Air Cooling Fan & Shroud",
+      "category": "Cooling & Lubrication",
+      "icon": "Wind",
+      "image": null,
+      "imageCredit": "Wikimedia Commons",
+      "function": "Polypropylene radial fan bolted to magneto flywheel forces ambient air through shrouds over cylinder fins.",
+      "failures": "Broken fan blades due to road stones, cracked plastic shroud ducting, loose mounting bolts.",
+      "symptoms": "Engine running excessively hot, thermal cut-off, rattling buzz at high RPM from right engine side.",
+      "interval": "Inspect fan blades every 8,000 km for debris or cracks.",
+      "cost": "₹180 - ₹280",
+      "difficulty": "Basic DIY",
+      "safety": "Never run the engine with the plastic fan shroud removed, as airflow will bypass the cylinder block and seize it.",
+      "diySteps": [
+        "Remove right lower side body panel.",
+        "Remove 4x 8mm bolts securing the plastic fan cover/shroud.",
+        "Inspect the white plastic fan blades bolted to the flywheel.",
+        "Check for cracked or chipped blades and remove any trapped leaves or gravel.",
+        "If damaged, remove 3x 10mm bolts securing fan to rotor and replace with OEM fan.",
+        "Reinstall shroud ensuring air rubber seals are intact."
+      ],
+      "tools": [
+        "8mm & 10mm Sockets",
+        "#2 Philips Screwdriver"
+      ],
+      "subcategory": "Thermal Cooling",
+      "description": "Polypropylene radial fan bolted to magneto flywheel forces ambient air through shrouds over cylinder fins.",
+      "purpose": "Polypropylene radial fan bolted to magneto flywheel forces ambient air through shrouds over cylinder fins.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Right side engine shroud cover",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "stator-magneto",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove right lower side body panel.",
+        "Remove 4x 8mm bolts securing the plastic fan cover/shroud."
+      ],
+      "requiredTools": [
+        "8mm & 10mm Sockets",
+        "#2 Philips Screwdriver"
+      ],
+      "safetyWarnings": "Never run the engine with the plastic fan shroud removed, as airflow will bypass the cylinder block and seize it.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect fan blades every 8,000 km for debris or cracks.",
+      "estimatedCost": "₹180 - ₹280",
+      "relatedParts": [
+        "cylinder-block",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "throttle-body",
+      "name": "PGM-FI Electronic Throttle Body & Injector",
+      "category": "Fuel & Intake",
+      "icon": "Fuel",
+      "image": null,
+      "imageCredit": "Wikimedia Commons",
+      "function": "Electronic butterfly valve regulates air intake; solenoid injector sprays atomized fuel at 294 kPa.",
+      "failures": "Carbon varnish in idle air bypass port, clogged injector micro-filter, sticky throttle shaft.",
+      "symptoms": "Unstable idle RPM, engine cutting off at red lights, flat spot during roll-on acceleration.",
+      "interval": "Throttle body cleaning with spray every 10,000 km.",
+      "cost": "₹350 (Service) / ₹2,400 (Throttle unit)",
+      "difficulty": "Moderate DIY",
+      "safety": "Do NOT force the butterfly valve open with screwdrivers; avoid spraying harsh carb cleaner into the TPS sensor.",
+      "diySteps": [
+        "Remove under-seat luggage box to view the top of the intake manifold.",
+        "Disconnect electrical coupler for the fuel injector and throttle position sensor (TPS).",
+        "Loosen air cleaner intake boot clamp and intake manifold 10mm bolts.",
+        "Remove throttle body assembly and spray electronic throttle-body cleaner through the throat.",
+        "Wipe out black carbon ring behind butterfly with soft cotton swab.",
+        "Reinstall with fresh O-ring gasket and perform ECU idle throttle reset procedure."
+      ],
+      "tools": [
+        "10mm Socket",
+        "Throttle Body Cleaner Spray",
+        "Cotton Swabs",
+        "Philips Screwdriver"
+      ],
+      "subcategory": "Fuel Metering",
+      "description": "Electronic butterfly valve regulates air intake; solenoid injector sprays atomized fuel at 294 kPa.",
+      "purpose": "Electronic butterfly valve regulates air intake; solenoid injector sprays atomized fuel at 294 kPa.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Intake manifold downstream of airbox",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "carburetor",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove under-seat luggage box to view the top of the intake manifold.",
+        "Disconnect electrical coupler for the fuel injector and throttle position sensor (TPS)."
+      ],
+      "requiredTools": [
+        "10mm Socket",
+        "Throttle Body Cleaner Spray",
+        "Cotton Swabs",
+        "Philips Screwdriver"
+      ],
+      "safetyWarnings": "Do NOT force the butterfly valve open with screwdrivers; avoid spraying harsh carb cleaner into the TPS sensor.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Throttle body cleaning with spray every 10,000 km.",
+      "estimatedCost": "₹350 (Service) / ₹2,400 (Throttle unit)",
+      "relatedParts": [
+        "air-filter",
+        "fuel-pump",
+        "ecu-module",
+        "oxygen-sensor"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "fuel-pump",
+      "name": "In-Tank Electric Fuel Pump (BS6 PGM-FI)",
+      "category": "Fuel & Intake",
+      "icon": "Fuel",
+      "image": null,
+      "imageCredit": "Wikimedia Commons",
+      "function": "Submerged 12V DC electric micro-pump pressurises fuel to 294 kPa (3.0 bar) to feed the injector.",
+      "failures": "Pump motor burnout from riding on near-empty tank, clogged intake mesh strainer bag.",
+      "symptoms": "Whining pump noise missing when ignition is turned ON, sudden engine stalling under load.",
+      "interval": "Clean strainer every 15,000 km; replace pump if pressure drops below 2.5 bar.",
+      "cost": "₹1,800 - ₹2,600",
+      "difficulty": "Moderate DIY",
+      "safety": "Zero open flames or sparks! Fuel line is under high pressure (3 bar). Wrap rag around quick-connector when disconnecting.",
+      "diySteps": [
+        "Turn ignition OFF, remove rear center cowl to access fuel tank top.",
+        "Press green tabs on quick-connect high-pressure fuel hose to release line.",
+        "Disconnect the 4-pin electrical coupler.",
+        "Loosen 6x 10mm retaining ring bolts around pump flange in criss-cross order.",
+        "Lift fuel pump assembly out gently without bending the fuel level float arm.",
+        "Inspect intake filter tea-bag for sediment; replace if darkened with rust/silt.",
+        "Re-seat pump with fresh rubber seal ring, torque bolts to 10 Nm, cycle key 3 times to prime line."
+      ],
+      "tools": [
+        "10mm T-Spanner",
+        "Fuel Pressure Gauge",
+        "Safety Glasses",
+        "Shop Towel"
+      ],
+      "subcategory": "Fuel Storage & Supply",
+      "description": "Submerged 12V DC electric micro-pump pressurises fuel to 294 kPa (3.0 bar) to feed the injector.",
+      "purpose": "Submerged 12V DC electric micro-pump pressurises fuel to 294 kPa (3.0 bar) to feed the injector.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Submerged inside fuel tank lower assembly",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "fuel-cock",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Turn ignition OFF, remove rear center cowl to access fuel tank top.",
+        "Press green tabs on quick-connect high-pressure fuel hose to release line."
+      ],
+      "requiredTools": [
+        "10mm T-Spanner",
+        "Fuel Pressure Gauge",
+        "Safety Glasses",
+        "Shop Towel"
+      ],
+      "safetyWarnings": "Zero open flames or sparks! Fuel line is under high pressure (3 bar). Wrap rag around quick-connector when disconnecting.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Clean strainer every 15,000 km; replace pump if pressure drops below 2.5 bar.",
+      "estimatedCost": "₹1,800 - ₹2,600",
+      "relatedParts": [
+        "fuel-tank",
+        "throttle-body",
+        "ecu-module",
+        "battery"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "fuel-tank",
+      "name": "5.3L Metal Fuel Tank & Remote External Lid",
+      "category": "Fuel & Intake",
+      "icon": "Fuel",
+      "image": "/images/parts/fuel-tank.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Stores 5.3 litres of petrol. Activa 6G features an external fuel filler cap operated via handlebar switch.",
+      "failures": "Water condensation rust in bottom sump, blocked tank vent hole causing vacuum lock, lid release cable slack.",
+      "symptoms": "Fuel cap refusing to pop open, engine sputtering after riding 3 km then dying (relieved by opening cap).",
+      "interval": "Inspect cap rubber seal annually; adjust release cable slack as needed.",
+      "cost": "₹1,450 - ₹1,900",
+      "difficulty": "Basic DIY",
+      "safety": "Never overfill beyond the neck collar. Excess fuel will flood the charcoal canister EVAP system.",
+      "diySteps": [
+        "Open fuel lid by pushing 'FUEL' switch on ignition cluster.",
+        "Inspect the rubber sealing ring beneath the cap for cracks or dry rot.",
+        "Clear the tiny atmospheric breather hole in the cap with a thin nylon wire.",
+        "If lid does not pop up smoothly, lubricate release latch with silicone spray.",
+        "Check cable tension behind rear cover if lever feels loose."
+      ],
+      "tools": [
+        "Silicone Lubricant Spray",
+        "Thin Nylon Wire",
+        "Philips Screwdriver"
+      ],
+      "subcategory": "Fuel Storage & Supply",
+      "description": "Stores 5.3 litres of petrol. Activa 6G features an external fuel filler cap operated via handlebar switch.",
+      "purpose": "Stores 5.3 litres of petrol. Activa 6G features an external fuel filler cap operated via handlebar switch.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Upper main backbone above engine",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "fuel-tank",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Open fuel lid by pushing 'FUEL' switch on ignition cluster.",
+        "Inspect the rubber sealing ring beneath the cap for cracks or dry rot."
+      ],
+      "requiredTools": [
+        "Silicone Lubricant Spray",
+        "Thin Nylon Wire",
+        "Philips Screwdriver"
+      ],
+      "safetyWarnings": "Never overfill beyond the neck collar. Excess fuel will flood the charcoal canister EVAP system.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect cap rubber seal annually; adjust release cable slack as needed.",
+      "estimatedCost": "₹1,450 - ₹1,900",
+      "relatedParts": [
+        "fuel-pump",
+        "throttle-body"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "exhaust-muffler",
+      "name": "Exhaust Silencer with Chrome Heat Guard",
+      "category": "Exhaust System",
+      "icon": "Wind",
+      "image": "/images/parts/exhaust-muffler.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Channels burnt gases through internal baffle expansion chambers to silence noise and cool emissions.",
+      "failures": "Header pipe gasket blowout, rust perforations on lower belly seam, loose chrome guard rattles.",
+      "symptoms": "Loud popping or puttering exhaust leak at cylinder head, loud metallic buzzing rattle during acceleration.",
+      "interval": "Inspect mounting bolts every 4,000 km; replace exhaust copper gasket whenever removed.",
+      "cost": "₹1,650 - ₹2,400",
+      "difficulty": "Basic DIY",
+      "safety": "Allow exhaust to cool completely before touching! Header pipe reaches over 350°C during riding.",
+      "diySteps": [
+        "Remove 2x 10mm exhaust header nuts at the cylinder head exhaust port.",
+        "Remove the 2x 14mm heavy chassis mounting bolts on the right rear swingarm.",
+        "Carefully pull muffler assembly outward away from the scooter.",
+        "Pry out the crushed copper exhaust port ring gasket.",
+        "Fit new OEM copper ring gasket into the cylinder head exhaust port.",
+        "Align muffler, hand-thread header nuts first, then fit chassis bolts.",
+        "Torque header nuts to 14 Nm and chassis bolts to 49 Nm."
+      ],
+      "tools": [
+        "10mm & 14mm Sockets & Ratchet",
+        "Torque Wrench",
+        "New Exhaust Copper Gasket"
+      ],
+      "subcategory": "Header & Muffler",
+      "description": "Channels burnt gases through internal baffle expansion chambers to silence noise and cool emissions.",
+      "purpose": "Channels burnt gases through internal baffle expansion chambers to silence noise and cool emissions.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Cylinder head exhaust port along lower side frame",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove 2x 10mm exhaust header nuts at the cylinder head exhaust port.",
+        "Remove the 2x 14mm heavy chassis mounting bolts on the right rear swingarm."
+      ],
+      "requiredTools": [
+        "10mm & 14mm Sockets & Ratchet",
+        "Torque Wrench",
+        "New Exhaust Copper Gasket"
+      ],
+      "safetyWarnings": "Allow exhaust to cool completely before touching! Header pipe reaches over 350°C during riding.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect mounting bolts every 4,000 km; replace exhaust copper gasket whenever removed.",
+      "estimatedCost": "₹1,650 - ₹2,400",
+      "relatedParts": [
+        "oxygen-sensor",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "oxygen-sensor",
+      "name": "Heated Exhaust Oxygen (O2) Sensor",
+      "category": "Exhaust System",
+      "icon": "Cpu",
+      "image": null,
+      "imageCredit": "Wikimedia Commons",
+      "function": "Detects oxygen content in exhaust stream to provide closed-loop lambda feedback to PGM-FI ECU.",
+      "failures": "Lead/silicone contamination, carbon coating, heating element burnout.",
+      "symptoms": "PGM-FI orange MIL malfunction lamp glowing on dashboard, rich fuel consumption, hesitation.",
+      "interval": "Inspect wiring every 12,000 km, replace if diagnostic trouble code (DTC 21) is logged.",
+      "cost": "₹850 - ₹1,200",
+      "difficulty": "Basic DIY",
+      "safety": "Do NOT clean O2 sensor tip with solvents or wire brushes; chemicals permanently destroy zirconia sensing core.",
+      "diySteps": [
+        "Locate the sensor threaded into the front bend of the exhaust header pipe.",
+        "Disconnect the waterproof electrical wire coupler under the lower cowl.",
+        "Use a 17mm slotted O2 sensor wrench or open-end spanner to turn counter-clockwise.",
+        "Carefully inspect tip colour (grey/tan is normal, thick black is rich mixture, white is lean).",
+        "Apply high-temp anti-seize paste to threads (keep paste off sensor tip!).",
+        "Thread in and torque to 25 Nm, reconnect wiring harness coupler."
+      ],
+      "tools": [
+        "17mm Open Spanner / O2 Socket",
+        "High-Temp Anti-Seize Paste"
+      ],
+      "subcategory": "Emissions & Lambda Control",
+      "description": "Detects oxygen content in exhaust stream to provide closed-loop lambda feedback to PGM-FI ECU.",
+      "purpose": "Detects oxygen content in exhaust stream to provide closed-loop lambda feedback to PGM-FI ECU.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Threaded bung on exhaust header pipe",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Locate the sensor threaded into the front bend of the exhaust header pipe.",
+        "Disconnect the waterproof electrical wire coupler under the lower cowl."
+      ],
+      "requiredTools": [
+        "17mm Open Spanner / O2 Socket",
+        "High-Temp Anti-Seize Paste"
+      ],
+      "safetyWarnings": "Do NOT clean O2 sensor tip with solvents or wire brushes; chemicals permanently destroy zirconia sensing core.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect wiring every 12,000 km, replace if diagnostic trouble code (DTC 21) is logged.",
+      "estimatedCost": "₹850 - ₹1,200",
+      "relatedParts": [
+        "exhaust-muffler",
+        "throttle-body",
+        "ecu-module"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "front-drum-brake",
+      "name": "130mm Front Drum Brake & CBS Equalizer",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/rear-brake-drum.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Internal expanding twin brake shoes press outward against 130mm wheel hub drum for front deceleration.",
+      "failures": "Worn brake shoe friction lining, glazed drum surface, squealing brake dust accumulation.",
+      "symptoms": "Spongy front brake lever with deep travel, high-pitched screeching squeal on braking, weak stopping power.",
+      "interval": "Inspect every 4,000 km, replace shoes when wear indicator needle reaches limit mark.",
+      "cost": "₹220 - ₹320 (Shoes set)",
+      "difficulty": "Basic DIY",
+      "safety": "Brake dust contains abrasive silica. Wear dust mask and spray with brake cleaner, never blow with compressed air.",
+      "diySteps": [
+        "Loosen the front brake cable adjuster nut and unhook cable from brake arm.",
+        "Remove 19mm front axle nut and slide front wheel axle out.",
+        "Drop front wheel down and slide out the circular brake backing plate panel.",
+        "Fold the two brake shoes inward against their return springs to remove.",
+        "Clean drum hub interior with brake cleaner spray and scuff drum lightly with 120-grit sandpaper.",
+        "Lubricate the pivot pin and brake cam lightly with high-temp grease (keep grease off shoes!).",
+        "Install new OEM brake shoes with fresh springs, refit wheel, torque axle nut to 59 Nm.",
+        "Adjust cable nut so front brake lever has 10-20mm free play."
+      ],
+      "tools": [
+        "19mm & 14mm Spanners",
+        "Brake Cleaner Spray",
+        "120-Grit Sandpaper",
+        "High-Temp Grease"
+      ],
+      "subcategory": "Combi-Brake System (CBS)",
+      "description": "Internal expanding twin brake shoes press outward against 130mm wheel hub drum for front deceleration.",
+      "purpose": "Internal expanding twin brake shoes press outward against 130mm wheel hub drum for front deceleration.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front wheel hub backing plate",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "front-brake-disc",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Loosen the front brake cable adjuster nut and unhook cable from brake arm.",
+        "Remove 19mm front axle nut and slide front wheel axle out."
+      ],
+      "requiredTools": [
+        "19mm & 14mm Spanners",
+        "Brake Cleaner Spray",
+        "120-Grit Sandpaper",
+        "High-Temp Grease"
+      ],
+      "safetyWarnings": "Brake dust contains abrasive silica. Wear dust mask and spray with brake cleaner, never blow with compressed air.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect every 4,000 km, replace shoes when wear indicator needle reaches limit mark.",
+      "estimatedCost": "₹220 - ₹320 (Shoes set)",
+      "relatedParts": [
+        "cbs-equalizer",
+        "rear-drum-brake",
+        "front-wheel",
+        "rear-brake-cable"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "rear-drum-brake",
+      "name": "130mm Rear Drum Brake & Brake Shoes",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/rear-brake-drum.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Provides primary rear-wheel stopping force via handlebar left lever; linked through CBS equalizer.",
+      "failures": "Glazed shoe surfaces, contaminated lining from leaking final drive seal, worn cam spindle.",
+      "symptoms": "Left brake lever pulling all the way to the grip, poor braking distance, shuddering on deceleration.",
+      "interval": "Inspect every 4,000 km; replace shoes every 12,000 - 16,000 km.",
+      "cost": "₹220 - ₹320",
+      "difficulty": "Moderate DIY",
+      "safety": "Rear axle nut is torqued to a very tight 118 Nm. Use a solid 24mm socket and hold rear brake lever tightly.",
+      "diySteps": [
+        "Loosen rear brake cable adjuster nut completely.",
+        "Remove exhaust muffler to gain clearance to rear wheel.",
+        "Have helper sit on scooter holding rear brake lever, then loosen central 24mm rear wheel axle nut.",
+        "Slide off rear wheel to expose the brake backing plate on the engine crankcase.",
+        "Remove worn brake shoes and inspect drum interior for oil leaks from final drive axle seal.",
+        "Clean with brake cleaner, fit new shoes, reinstall wheel, and torque axle nut firmly to 118 Nm.",
+        "Reinstall exhaust, adjust brake cable thumb nut to 10-20mm free play."
+      ],
+      "tools": [
+        "24mm Socket & Breaker Bar",
+        "14mm Socket (Exhaust)",
+        "Brake Cleaner",
+        "New Rear Brake Shoes"
+      ],
+      "subcategory": "Combi-Brake System (CBS)",
+      "description": "Provides primary rear-wheel stopping force via handlebar left lever; linked through CBS equalizer.",
+      "purpose": "Provides primary rear-wheel stopping force via handlebar left lever; linked through CBS equalizer.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Rear wheel hub backing plate",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Loosen rear brake cable adjuster nut completely.",
+        "Remove exhaust muffler to gain clearance to rear wheel."
+      ],
+      "requiredTools": [
+        "24mm Socket & Breaker Bar",
+        "14mm Socket (Exhaust)",
+        "Brake Cleaner",
+        "New Rear Brake Shoes"
+      ],
+      "safetyWarnings": "Rear axle nut is torqued to a very tight 118 Nm. Use a solid 24mm socket and hold rear brake lever tightly.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect every 4,000 km; replace shoes every 12,000 - 16,000 km.",
+      "estimatedCost": "₹220 - ₹320",
+      "relatedParts": [
+        "cbs-equalizer",
+        "front-drum-brake",
+        "rear-wheel",
+        "rear-brake-cable"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cbs-equalizer",
+      "name": "Combi-Brake System (CBS) Equalizer Linkage",
+      "category": "Braking System",
+      "icon": "HelpCircle",
+      "image": "/images/parts/brake-cable-rod.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Mechanical proportioning lever behind front handlebar cowl distributes left-lever pull to both front and rear brakes.",
+      "failures": "Dry pivot pin binding, unequal cable stretch causing front wheel to lock prematurely, cable fraying.",
+      "symptoms": "Left lever feels excessively hard, front wheel grabbing violently during light rear braking, uneven wear.",
+      "interval": "Inspect and lubricate CBS equalizer pivot every 8,000 km.",
+      "cost": "₹180 - ₹280",
+      "difficulty": "Moderate DIY",
+      "safety": "Ensure front brake free play is calibrated AFTER rear brake free play is set, in exact factory CBS sequence.",
+      "diySteps": [
+        "Remove front handlebar cowl (front and rear halves, 6 screws).",
+        "Inspect the central CBS pivot rocker arm connected to the left brake lever.",
+        "Check both front and rear branch cables for smooth gliding and fraying.",
+        "Spray white lithium grease onto the equalizer pivot barrel.",
+        "Set rear brake cable free play at wheel end (15-20 mm).",
+        "Set front CBS equalizer cable adjuster until front brake just engages without dragging when rear lever is pulled 1/3 way."
+      ],
+      "tools": [
+        "Philips Screwdriver",
+        "10mm Open Spanner",
+        "White Lithium Grease Spray"
+      ],
+      "subcategory": "Combi-Brake System (CBS)",
+      "description": "Mechanical proportioning lever behind front handlebar cowl distributes left-lever pull to both front and rear brakes.",
+      "purpose": "Mechanical proportioning lever behind front handlebar cowl distributes left-lever pull to both front and rear brakes.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Steering neck / front apron brake equalizer bracket",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "brake-pads",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove front handlebar cowl (front and rear halves, 6 screws).",
+        "Inspect the central CBS pivot rocker arm connected to the left brake lever."
+      ],
+      "requiredTools": [
+        "Philips Screwdriver",
+        "10mm Open Spanner",
+        "White Lithium Grease Spray"
+      ],
+      "safetyWarnings": "Ensure front brake free play is calibrated AFTER rear brake free play is set, in exact factory CBS sequence.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect and lubricate CBS equalizer pivot every 8,000 km.",
+      "estimatedCost": "₹180 - ₹280",
+      "relatedParts": [
+        "front-drum-brake",
+        "rear-drum-brake",
+        "rear-brake-cable"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "front-telescopic-forks",
+      "name": "Front Telescopic Hydraulic Suspension Forks",
+      "category": "Suspension & Steering",
+      "icon": "Settings",
+      "image": "/images/parts/telescopic-forks.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual hydraulic telescopic fork stanchions (introduced on Activa 6G) provide 120mm travel over bumps.",
+      "failures": "Fork oil seal weeping, bent fork inner tube from pothole impact, depleted fork oil.",
+      "symptoms": "Oil dripping onto front wheel rim, front end nose-diving violently under braking, harsh clunk over bumps.",
+      "interval": "Inspect fork legs every 4,000 km, replace fork oil (68 ml per leg, 10W fork oil) every 20,000 km.",
+      "cost": "₹250 (Seals) / ₹1,800 (Fork assembly)",
+      "difficulty": "Moderate DIY",
+      "safety": "Wipe inner chrome stanchions after riding. Dried bug splatter and mud cuts rubber oil seals within 1,000 km.",
+      "diySteps": [
+        "Support scooter securely under center stand with weight on rear wheel.",
+        "Remove front wheel, speedometer cable, and front fender.",
+        "Loosen upper fork clamp pinch bolts (14mm) on the triple tree stem.",
+        "Slide fork leg downward out of the triple tree clamp.",
+        "Pry dust seal up, remove internal wire retaining clip.",
+        "Drain old black fork oil into graduated cylinder.",
+        "Fit new rubber oil seal, pour in exactly 68 ml of 10W fork oil per leg, and reassemble."
+      ],
+      "tools": [
+        "14mm & 12mm Sockets",
+        "Seal Driver / PVC Pipe",
+        "Measuring Cylinder",
+        "10W Fork Oil"
+      ],
+      "subcategory": "Front Suspension",
+      "description": "Dual hydraulic telescopic fork stanchions (introduced on Activa 6G) provide 120mm travel over bumps.",
+      "purpose": "Dual hydraulic telescopic fork stanchions (introduced on Activa 6G) provide 120mm travel over bumps.",
+      "system": "Damping & Steering Geometry",
+      "location": "Front steering triple clamps to front axle",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "telescopic-forks",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Support scooter securely under center stand with weight on rear wheel.",
+        "Remove front wheel, speedometer cable, and front fender."
+      ],
+      "requiredTools": [
+        "14mm & 12mm Sockets",
+        "Seal Driver / PVC Pipe",
+        "Measuring Cylinder",
+        "10W Fork Oil"
+      ],
+      "safetyWarnings": "Wipe inner chrome stanchions after riding. Dried bug splatter and mud cuts rubber oil seals within 1,000 km.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect fork legs every 4,000 km, replace fork oil (68 ml per leg, 10W fork oil) every 20,000 km.",
+      "estimatedCost": "₹250 (Seals) / ₹1,800 (Fork assembly)",
+      "relatedParts": [
+        "steering-bearings",
+        "front-wheel",
+        "front-drum-brake"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "rear-shock-absorber",
+      "name": "Rear 3-Step Adjustable Hydraulic Shock Absorber",
+      "category": "Suspension & Steering",
+      "icon": "Settings",
+      "image": "/images/parts/rear-shock-absorbers.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Damps vertical vibration between unit-swing engine casing and passenger chassis frame.",
+      "failures": "Hydraulic oil leakage from damper rod, bottom rubber mounting bush perishing, spring sag.",
+      "symptoms": "Scooter bouncing repeatedly after hitting road dips, rear tyre bottoming out against under-seat plastic bucket.",
+      "interval": "Inspect for oil misting every 4,000 km; replace if bouncy (typ. 30,000 km).",
+      "cost": "₹650 - ₹950",
+      "difficulty": "Basic DIY",
+      "safety": "Always support engine block with wooden block before removing the lower shock bolt.",
+      "diySteps": [
+        "Park scooter on level center stand and place wooden wedge under rear tyre.",
+        "Remove left side body panel to access upper shock mount bolt (14mm).",
+        "Remove upper mounting bolt and washer.",
+        "Remove lower 12mm mounting bolt at the engine crankcase bracket.",
+        "Slide out old shock absorber assembly.",
+        "Install new OEM unit, thread lower bolt first, then upper bolt.",
+        "Torque upper bolt to 44 Nm and lower bolt to 29 Nm.",
+        "Use pin spanner to adjust lower spring preload cam (Position 1: Soft, Position 2: Standard, Position 3: Heavy load)."
+      ],
+      "tools": [
+        "14mm & 12mm Ring Spanners",
+        "Preload Pin Spanner",
+        "Wooden Support Block"
+      ],
+      "subcategory": "Rear Suspension & Swingarm",
+      "description": "Damps vertical vibration between unit-swing engine casing and passenger chassis frame.",
+      "purpose": "Damps vertical vibration between unit-swing engine casing and passenger chassis frame.",
+      "system": "Damping & Steering Geometry",
+      "location": "Left side damper between crankcase and frame",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "rear-shock-absorbers",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Park scooter on level center stand and place wooden wedge under rear tyre.",
+        "Remove left side body panel to access upper shock mount bolt (14mm)."
+      ],
+      "requiredTools": [
+        "14mm & 12mm Ring Spanners",
+        "Preload Pin Spanner",
+        "Wooden Support Block"
+      ],
+      "safetyWarnings": "Always support engine block with wooden block before removing the lower shock bolt.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect for oil misting every 4,000 km; replace if bouncy (typ. 30,000 km).",
+      "estimatedCost": "₹650 - ₹950",
+      "relatedParts": [
+        "rear-wheel",
+        "chassis-frame"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "steering-bearings",
+      "name": "Steering Head Cone Set & Steel Ball Races",
+      "category": "Suspension & Steering",
+      "icon": "CircleDot",
+      "image": "/images/parts/steering-bearings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Allows smooth handlebar steering rotation while supporting front-end braking and impact loads.",
+      "failures": "Ball denting ('notching' at straight-ahead position), grease dry-out, excessive play/wobble.",
+      "symptoms": "Handlebar feels locked in center or 'notchy' when turning, front-end metallic clunk when braking.",
+      "interval": "Inspect steering free play every 4,000 km; repack with lithium grease every 12,000 km.",
+      "cost": "₹280 - ₹420 (Race set)",
+      "difficulty": "Advanced DIY",
+      "safety": "Never overtighten the steering stem castle nut. Overtightening dents the race and creates dangerous steering stiffness.",
+      "diySteps": [
+        "Remove front handlebar cowl and headlight assembly.",
+        "Remove front wheel and front fork legs.",
+        "Loosen upper handlebar clamp bolt (14mm) and lift handlebar off steering stem.",
+        "Unscrew upper steering stem locknut and top cone race.",
+        "Catch loose steel ball bearings (upper and lower sets) in clean tray.",
+        "Tap out old outer steel bearing races from chassis headstock using brass drift.",
+        "Press in new hardened races, pack with high-pressure wheel bearing grease, assemble balls.",
+        "Adjust locknut until handlebar swings freely from lock-to-lock without any front-to-back play."
+      ],
+      "tools": [
+        "Hook Spanner / C-Spanner",
+        "Brass Drift & Hammer",
+        "High-Pressure Lithium Grease",
+        "Tray"
+      ],
+      "subcategory": "Steering Head",
+      "description": "Allows smooth handlebar steering rotation while supporting front-end braking and impact loads.",
+      "purpose": "Allows smooth handlebar steering rotation while supporting front-end braking and impact loads.",
+      "system": "Damping & Steering Geometry",
+      "location": "Frame headstock steering stem column",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove front handlebar cowl and headlight assembly.",
+        "Remove front wheel and front fork legs."
+      ],
+      "requiredTools": [
+        "Hook Spanner / C-Spanner",
+        "Brass Drift & Hammer",
+        "High-Pressure Lithium Grease",
+        "Tray"
+      ],
+      "safetyWarnings": "Never overtighten the steering stem castle nut. Overtightening dents the race and creates dangerous steering stiffness.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect steering free play every 4,000 km; repack with lithium grease every 12,000 km.",
+      "estimatedCost": "₹280 - ₹420 (Race set)",
+      "relatedParts": [
+        "front-telescopic-forks",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "front-wheel",
+      "name": "12-Inch Front Wheel Rim & 90/90-12 Tubeless Tyre",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/front-tyre.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "12-inch diameter front wheel (larger than older Activas) delivers superior stability over potholes.",
+      "failures": "Tread balding below 1.5mm TWI indicator, puncture, rim bend from hard curb impact.",
+      "symptoms": "Front handle wobbling at 40-50 km/h, skidding easily on wet monsoon roads, constant air pressure loss.",
+      "interval": "Check cold tyre pressure weekly (22 psi); replace tyre every 25,000 - 30,000 km.",
+      "cost": "₹1,200 - ₹1,650 (Tyre)",
+      "difficulty": "Basic DIY",
+      "safety": "Always maintain 22 psi front pressure. Under-inflation causes heavy steering and rapid shoulder tread cupping.",
+      "diySteps": [
+        "Check tyre surface for tread wear indicators (TWI bumps in grooves).",
+        "Inspect rim lip for dents or bead leaks using soapy water spray.",
+        "To remove wheel: loosen front brake cable and speedometer cable screw.",
+        "Remove 19mm front axle nut, pull axle out while supporting wheel.",
+        "Roll wheel out, inspect bearings by spinning inner race with finger.",
+        "Reinstall wheel, ensure speedometer drive notch engages cleanly, torque axle nut to 59 Nm."
+      ],
+      "tools": [
+        "19mm & 14mm Spanners",
+        "Tyre Pressure Gauge",
+        "Foot Pump / Inflator"
+      ],
+      "subcategory": "Wheels & Tyres",
+      "description": "12-inch diameter front wheel (larger than older Activas) delivers superior stability over potholes.",
+      "purpose": "12-inch diameter front wheel (larger than older Activas) delivers superior stability over potholes.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Front axle between telescopic fork lowers",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "front-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Front Pressure": "22 psi"
+      },
+      "inspectionSteps": [
+        "Check tyre surface for tread wear indicators (TWI bumps in grooves).",
+        "Inspect rim lip for dents or bead leaks using soapy water spray."
+      ],
+      "requiredTools": [
+        "19mm & 14mm Spanners",
+        "Tyre Pressure Gauge",
+        "Foot Pump / Inflator"
+      ],
+      "safetyWarnings": "Always maintain 22 psi front pressure. Under-inflation causes heavy steering and rapid shoulder tread cupping.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Check cold tyre pressure weekly (22 psi); replace tyre every 25,000 - 30,000 km.",
+      "estimatedCost": "₹1,200 - ₹1,650 (Tyre)",
+      "relatedParts": [
+        "rear-wheel",
+        "wheel-bearings",
+        "front-drum-brake"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "rear-wheel",
+      "name": "10-Inch Rear Wheel Rim & 90/100-10 Tubeless Tyre",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/rear-tyre.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supports 65% of vehicle and pillion weight while transmitting engine torque to tarmac.",
+      "failures": "Center tread flattening from commuter riding, rim bead corrosion, tubeless valve stem rot.",
+      "symptoms": "Rear tyre fish-tailing in corners, harsh bumpy ride, frequent punctures.",
+      "interval": "Check cold pressure weekly (29 psi solo, 36 psi pillion); replace tyre at 20,000 - 25,000 km.",
+      "cost": "₹1,150 - ₹1,550",
+      "difficulty": "Moderate DIY",
+      "safety": "Never ride with less than 29 psi. Low rear tyre pressure causes rim bending and overheating tyre blowout.",
+      "diySteps": [
+        "Remove exhaust muffler to expose rear wheel hub.",
+        "Hold rear brake lever firmly, loosen central 24mm rear axle locknut.",
+        "Slide wheel off the splined output axle shaft.",
+        "Inspect tyre tread depth (replace if below 1.5mm).",
+        "Inspect splines on wheel hub; grease lightly with anti-seize before reinstalling.",
+        "Mount wheel, install heavy washer, torque 24mm axle nut firmly to 118 Nm.",
+        "Refit exhaust with new gasket."
+      ],
+      "tools": [
+        "24mm Socket & Breaker Bar",
+        "14mm Socket",
+        "Tyre Pressure Gauge"
+      ],
+      "subcategory": "Wheels & Tyres",
+      "description": "Supports 65% of vehicle and pillion weight while transmitting engine torque to tarmac.",
+      "purpose": "Supports 65% of vehicle and pillion weight while transmitting engine torque to tarmac.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Rear swingarm / final-drive axle",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "rear-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Rear Pressure": "29 psi (Solo) / 36 psi (Pillion)"
+      },
+      "inspectionSteps": [
+        "Remove exhaust muffler to expose rear wheel hub.",
+        "Hold rear brake lever firmly, loosen central 24mm rear axle locknut."
+      ],
+      "requiredTools": [
+        "24mm Socket & Breaker Bar",
+        "14mm Socket",
+        "Tyre Pressure Gauge"
+      ],
+      "safetyWarnings": "Never ride with less than 29 psi. Low rear tyre pressure causes rim bending and overheating tyre blowout.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Check cold pressure weekly (29 psi solo, 36 psi pillion); replace tyre at 20,000 - 25,000 km.",
+      "estimatedCost": "₹1,150 - ₹1,550",
+      "relatedParts": [
+        "front-wheel",
+        "wheel-bearings",
+        "final-gearbox",
+        "rear-drum-brake"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "acg-starter",
+      "name": "ACG Electronic Silent Starter & Generator",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/stator-magneto.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Brushless ACG motor directly cranks crankshaft without any noisy starter motor gears (Silent Start).",
+      "failures": "Stator coil winding open circuit, crank position sensor (CKP) failure, magnetic rotor delamination.",
+      "symptoms": "Scooter refusing to crank silently, engine dying when heated, battery not charging above 12.8V.",
+      "interval": "Inspect stator output voltage (over 13.5V at 3000 RPM) every 12,000 km.",
+      "cost": "₹1,800 - ₹2,700",
+      "difficulty": "Advanced DIY",
+      "safety": "The ACG starter utilizes high-current electronic commutation managed directly by the ECU. Disconnect battery first.",
+      "diySteps": [
+        "Remove right side cooling fan cover and cooling fan.",
+        "Use special flywheel rotor puller tool to unseat the magnetic flywheel from crankshaft taper.",
+        "Inspect stator stator poles and copper lacquer insulation for heat charring.",
+        "Check crank angle pulse sensor gap (0.7 mm).",
+        "Test coil resistance across pins with digital multimeter (0.4 - 0.8 ohms).",
+        "Re-torque flywheel center nut to 54 Nm using flywheel holder."
+      ],
+      "tools": [
+        "Flywheel Puller Tool",
+        "Flywheel Holder",
+        "Digital Multimeter",
+        "17mm Socket"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Brushless ACG motor directly cranks crankshaft without any noisy starter motor gears (Silent Start).",
+      "purpose": "Brushless ACG motor directly cranks crankshaft without any noisy starter motor gears (Silent Start).",
+      "system": "Charging, Starting & Ignition",
+      "location": "Crankshaft right end combining stator & silent starter",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "starter-motor",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove right side cooling fan cover and cooling fan.",
+        "Use special flywheel rotor puller tool to unseat the magnetic flywheel from crankshaft taper."
+      ],
+      "requiredTools": [
+        "Flywheel Puller Tool",
+        "Flywheel Holder",
+        "Digital Multimeter",
+        "17mm Socket"
+      ],
+      "safetyWarnings": "The ACG starter utilizes high-current electronic commutation managed directly by the ECU. Disconnect battery first.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect stator output voltage (over 13.5V at 3000 RPM) every 12,000 km.",
+      "estimatedCost": "₹1,800 - ₹2,700",
+      "relatedParts": [
+        "battery",
+        "ecu-module",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "ecu-module",
+      "name": "PGM-FI Electronic Control Unit (ECU / ECM)",
+      "category": "Electrical & Ignition",
+      "icon": "Cpu",
+      "image": "/images/parts/cdi-unit.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Calculates injection timing and spark advance 100 times per second using TPS, MAP, O2, and EOT data.",
+      "failures": "Water ingress through damaged harness seals, diagnostic sensor fault lockouts, voltage surge damage.",
+      "symptoms": "Check Engine Light (MIL) blinking specific fault codes (e.g. 7 blinks = EOT sensor), no spark, no fuel pump prime.",
+      "interval": "Diagnostic self-test via DLC connector if MIL flashes.",
+      "cost": "₹2,800 - ₹3,600",
+      "difficulty": "Moderate DIY",
+      "safety": "Never disconnect ECU wiring harness couplers while the ignition key is switched ON.",
+      "diySteps": [
+        "Locate the ECM unit mounted inside the front nose shield apron.",
+        "Inspect the 33-pin waterproof multi-coupler for green copper corrosion or moisture.",
+        "Disconnect battery negative (-) before unplugging ECU.",
+        "Use DLC shorting tool (SCS connector) under seat to read stored diagnostic error codes.",
+        "Perform ECU throttle calibration reset after any throttle body servicing."
+      ],
+      "tools": [
+        "DLC Diagnostic Link Connector Jumper",
+        "Digital Multimeter",
+        "#2 Philips Screwdriver"
+      ],
+      "subcategory": "Ignition & Engine Management",
+      "description": "Calculates injection timing and spark advance 100 times per second using TPS, MAP, O2, and EOT data.",
+      "purpose": "Calculates injection timing and spark advance 100 times per second using TPS, MAP, O2, and EOT data.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Weather-sealed engine control bay near battery/throttle body",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Locate the ECM unit mounted inside the front nose shield apron.",
+        "Inspect the 33-pin waterproof multi-coupler for green copper corrosion or moisture."
+      ],
+      "requiredTools": [
+        "DLC Diagnostic Link Connector Jumper",
+        "Digital Multimeter",
+        "#2 Philips Screwdriver"
+      ],
+      "safetyWarnings": "Never disconnect ECU wiring harness couplers while the ignition key is switched ON.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Diagnostic self-test via DLC connector if MIL flashes.",
+      "estimatedCost": "₹2,800 - ₹3,600",
+      "relatedParts": [
+        "throttle-body",
+        "oxygen-sensor",
+        "fuel-pump",
+        "ignition-coil"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "led-headlight",
+      "name": "Signature Full-LED Headlamp Assembly",
+      "category": "Electrical & Ignition",
+      "icon": "Zap",
+      "image": "/images/parts/headlight-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Low-power high-output LED array with precision reflector provides clear white night illumination.",
+      "failures": "Internal LED driver diode failure, polycarbonate lens fogging/yellowing, adjustment screw stripping.",
+      "symptoms": "Complete headlamp failure, low beam dead while high beam works, flickering light at idle.",
+      "interval": "Inspect vertical beam aim annually (adjust via bottom screw).",
+      "cost": "₹1,400 - ₹1,950",
+      "difficulty": "Basic DIY",
+      "safety": "LED headlamps run on dedicated regulated DC power. Do not tap aftermarket high-wattage horns directly into headlamp line.",
+      "diySteps": [
+        "Remove 4 rear handlebar cowl screws and 2 lower front screws.",
+        "Gently unhook plastic tabs to separate front handlebar cowl.",
+        "Unplug the 3-pin waterproof headlamp connector.",
+        "Remove 3x Philips screws holding the LED light unit to the plastic cowl.",
+        "Install replacement genuine Honda LED headlamp unit.",
+        "Reassemble cowl and use vertical aiming screw beneath chin to set cutoff line 5 meters away."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "Aiming Target / Wall"
+      ],
+      "subcategory": "Lighting",
+      "description": "Low-power high-output LED array with precision reflector provides clear white night illumination.",
+      "purpose": "Low-power high-output LED array with precision reflector provides clear white night illumination.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Front handlebar / apron cowl housing",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "headlight-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove 4 rear handlebar cowl screws and 2 lower front screws.",
+        "Gently unhook plastic tabs to separate front handlebar cowl."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "Aiming Target / Wall"
+      ],
+      "safetyWarnings": "LED headlamps run on dedicated regulated DC power. Do not tap aftermarket high-wattage horns directly into headlamp line.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect vertical beam aim annually (adjust via bottom screw).",
+      "estimatedCost": "₹1,400 - ₹1,950",
+      "relatedParts": [
+        "battery",
+        "acg-starter",
+        "wiring-harness",
+        "multi-switchgear"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "multi-switchgear",
+      "name": "Integrated 5-in-1 Multi-Function Key Switch",
+      "category": "Controls & Accessories",
+      "icon": "Activity",
+      "image": "/images/parts/multi-switchgear.jpg",
+      "imageCredit": "Honda Precision Spec",
+      "function": "Central magnetic shutter lock combines ignition, steering lock, seat open, and external fuel cap open switches.",
+      "failures": "Internal tumbler wear, broken remote fuel/seat release bowden cables, sticky magnetic shutter.",
+      "symptoms": "Key difficult to rotate into ignition position, 'SEAT' or 'FUEL' toggle buttons failing to trigger release.",
+      "interval": "Lubricate lock cylinder with graphite powder (never oil or grease) annually.",
+      "cost": "₹750 - ₹1,100",
+      "difficulty": "Moderate DIY",
+      "safety": "Never spray WD-40 or heavy grease into ignition keyhole as dust sticks and permanently jams tumblers.",
+      "diySteps": [
+        "Remove front apron and inner leg shield panel.",
+        "Inspect the dual bowden cable splitter attached to the back of the switchgear.",
+        "Puff dry lock-graphite powder into keyhole and cycle key 10 times.",
+        "Check remote cable tension and adjust cable inline barrel adjusters if fuel/seat release is stiff.",
+        "Ensure magnetic shutter key aligns with exterior key fob."
+      ],
+      "tools": [
+        "Dry Graphite Lubricant Powder",
+        "Philips Screwdriver",
+        "10mm Spanner"
+      ],
+      "subcategory": "Handlebar Controls",
+      "description": "Central magnetic shutter lock combines ignition, steering lock, seat open, and external fuel cap open switches.",
+      "purpose": "Central magnetic shutter lock combines ignition, steering lock, seat open, and external fuel cap open switches.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Handlebar cubes & front apron ignition lock cylinder",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "switchgear-throttle",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove front apron and inner leg shield panel.",
+        "Inspect the dual bowden cable splitter attached to the back of the switchgear."
+      ],
+      "requiredTools": [
+        "Dry Graphite Lubricant Powder",
+        "Philips Screwdriver",
+        "10mm Spanner"
+      ],
+      "safetyWarnings": "Never spray WD-40 or heavy grease into ignition keyhole as dust sticks and permanently jams tumblers.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Lubricate lock cylinder with graphite powder (never oil or grease) annually.",
+      "estimatedCost": "₹750 - ₹1,100",
+      "relatedParts": [
+        "led-headlight",
+        "rear-brake-cable",
+        "wiring-harness",
+        "instrument-cluster"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "wiring-harness",
+      "name": "Main Chassis Wiring Loom & Blade Fuse Box",
+      "category": "Electrical & Ignition",
+      "icon": "Activity",
+      "image": "/images/parts/wiring-harness.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Routes DC electrical current, sensor signals, and chassis earth grounds across the scooter.",
+      "failures": "Rodent wire chew under floorboard, blown 10A/15A mini blade fuses, corroded main earth ground bolt.",
+      "symptoms": "Complete electrical blackout, specific circuit dead (e.g. horn dead while lights work), blown fuse replacing.",
+      "interval": "Inspect fuse box under front apron every 6 months.",
+      "cost": "₹30 (Fuse) / ₹1,800 (Harness)",
+      "difficulty": "Basic DIY",
+      "safety": "Never replace a blown fuse with a wire jumper or higher amp fuse! Always diagnose why the fuse tripped.",
+      "diySteps": [
+        "Remove front service panel to access fuse block adjacent to battery.",
+        "Open transparent fuse box lid to view blade fuses (Main: 15A, Sub/FI: 10A, Lights: 10A).",
+        "Pull suspect fuse with plastic fuse puller clip.",
+        "Hold to light: if the inner U-shaped bridge is melted, replace with identical rating fuse.",
+        "Inspect chassis earth terminal (green wire) bolted to rear frame for rust; clean with sandpaper."
+      ],
+      "tools": [
+        "Fuse Puller Tool",
+        "Spare 10A & 15A Mini Blade Fuses",
+        "Sandpaper"
+      ],
+      "subcategory": "Wiring & Protection",
+      "description": "Routes DC electrical current, sensor signals, and chassis earth grounds across the scooter.",
+      "purpose": "Routes DC electrical current, sensor signals, and chassis earth grounds across the scooter.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Routed along main frame spine, headstock, and tail",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "wiring-harness",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove front service panel to access fuse block adjacent to battery.",
+        "Open transparent fuse box lid to view blade fuses (Main: 15A, Sub/FI: 10A, Lights: 10A)."
+      ],
+      "requiredTools": [
+        "Fuse Puller Tool",
+        "Spare 10A & 15A Mini Blade Fuses",
+        "Sandpaper"
+      ],
+      "safetyWarnings": "Never replace a blown fuse with a wire jumper or higher amp fuse! Always diagnose why the fuse tripped.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect fuse box under front apron every 6 months.",
+      "estimatedCost": "₹30 (Fuse) / ₹1,800 (Harness)",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "ecu-module"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "chassis-frame",
+      "name": "Underbone Tubular Steel Chassis Frame",
+      "category": "Frame & Body",
+      "icon": "Shield",
+      "image": "/images/parts/main-chassis.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Welded high-rigidity steel tubular backbone supports rider floorboard, engine swing unit, and fuel tank.",
+      "failures": "Floorboard undercarriage rust from monsoon water accumulation, misaligned steering head from collision.",
+      "symptoms": "Scooter pulling to one side when riding hands-free, cracked metal creak over rough road bumps.",
+      "interval": "Inspect underbody floorboard frame tubes annually for rust; treat with anti-corrosion spray.",
+      "cost": "₹4,500 - ₹6,500",
+      "difficulty": "Advanced DIY",
+      "safety": "Never weld damaged structural chassis tubes without certified frame alignment jig verification.",
+      "diySteps": [
+        "Lift rubber foot mat on floorboard, remove 4x bolts and lift plastic floorboard.",
+        "Inspect main center backbone tube and engine mounting cross-member for rust scale or cracked welds.",
+        "Wire-brush any surface surface rust, wipe clean with paint thinner.",
+        "Apply zinc-phosphate rust primer followed by rubberised underbody chassis coating spray.",
+        "Reinstall floorboard and rubber floor mat."
+      ],
+      "tools": [
+        "Wire Brush",
+        "Zinc Primer Spray",
+        "Anti-Corrosion Chassis Paint",
+        "10mm T-Spanner"
+      ],
+      "subcategory": "Chassis & Bodywork",
+      "description": "Welded high-rigidity steel tubular backbone supports rider floorboard, engine swing unit, and fuel tank.",
+      "purpose": "Welded high-rigidity steel tubular backbone supports rider floorboard, engine swing unit, and fuel tank.",
+      "system": "Chassis & Bodywork",
+      "location": "Central underbone / tubular frame beneath bodywork",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "main-chassis",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Lift rubber foot mat on floorboard, remove 4x bolts and lift plastic floorboard.",
+        "Inspect main center backbone tube and engine mounting cross-member for rust scale or cracked welds."
+      ],
+      "requiredTools": [
+        "Wire Brush",
+        "Zinc Primer Spray",
+        "Anti-Corrosion Chassis Paint",
+        "10mm T-Spanner"
+      ],
+      "safetyWarnings": "Never weld damaged structural chassis tubes without certified frame alignment jig verification.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect underbody floorboard frame tubes annually for rust; treat with anti-corrosion spray.",
+      "estimatedCost": "₹4,500 - ₹6,500",
+      "relatedParts": [
+        "center-side-stand",
+        "body-panels"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "center-side-stand",
+      "name": "Dual-Spring Center Stand & Side Stand with Cut-Off",
+      "category": "Frame & Body",
+      "icon": "Shield",
+      "image": "/images/parts/stands-footpegs.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supports parked vehicle. Side stand includes microswitch engine cut-off sensor for rider safety.",
+      "failures": "Bent stand pivot tube, weakened dual return springs, side stand cut-off switch stuck with road grime.",
+      "symptoms": "Scooter refusing to start with side stand retracted, stand dragging and scraping during left turns.",
+      "interval": "Lubricate stand pivot bolts with heavy chassis grease every 4,000 km.",
+      "cost": "₹180 (Switch) / ₹380 (Stand)",
+      "difficulty": "Basic DIY",
+      "safety": "Wear safety glasses when stretching strong stand return springs into position using a spring puller tool.",
+      "diySteps": [
+        "Inspect side stand cut-off switch mounted on the inner pivot bolt.",
+        "Spray electrical contact cleaner into switch plunger to remove road grit if engine won't crank.",
+        "Inspect heavy dual return springs on center stand for tension loss.",
+        "Clean pivot pin with degreaser and grease with heavy waterproof chassis grease.",
+        "Verify stand flips up instantly with crisp snap when released."
+      ],
+      "tools": [
+        "Brake Cleaner / Contact Cleaner",
+        "Chassis Grease",
+        "Spring Puller Tool",
+        "14mm Spanner"
+      ],
+      "subcategory": "Stands & Rider Mounts",
+      "description": "Supports parked vehicle. Side stand includes microswitch engine cut-off sensor for rider safety.",
+      "purpose": "Supports parked vehicle. Side stand includes microswitch engine cut-off sensor for rider safety.",
+      "system": "Chassis & Bodywork",
+      "location": "Lower center-frame pivot brackets & side-stand switch",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "main-chassis",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect side stand cut-off switch mounted on the inner pivot bolt.",
+        "Spray electrical contact cleaner into switch plunger to remove road grit if engine won't crank."
+      ],
+      "requiredTools": [
+        "Brake Cleaner / Contact Cleaner",
+        "Chassis Grease",
+        "Spring Puller Tool",
+        "14mm Spanner"
+      ],
+      "safetyWarnings": "Wear safety glasses when stretching strong stand return springs into position using a spring puller tool.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Lubricate stand pivot bolts with heavy chassis grease every 4,000 km.",
+      "estimatedCost": "₹180 (Switch) / ₹380 (Stand)",
+      "relatedParts": [
+        "chassis-frame",
+        "ecu-module",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "ignition-coil",
+      "name": "High-Tension Ignition Coil & Plug Cap",
+      "category": "Electrical & Ignition",
+      "icon": "Zap",
+      "image": "/images/parts/ignition-coil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Steps up battery/ECU ignition trigger pulse to high voltage to fire the spark plug inside the under-seat engine bay.",
+      "failures": "Cracked high-tension lead insulation, corroded plug boot resistor, moisture tracking.",
+      "symptoms": "Hard starting in rain, misfire under load, intermittent spark.",
+      "interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Switch ignition OFF and disconnect the battery negative terminal before probing ignition coil connectors.",
+      "diySteps": [
+        "Remove the under-seat storage tub to inspect the ignition lead and waterproof spark plug boot.",
+        "Check for chafing along the fan shroud and ensure the plug boot snaps down firmly."
+      ],
+      "tools": [
+        "10mm T-Spanner",
+        "Clean Rag"
+      ],
+      "subcategory": "Ignition & Engine Management",
+      "description": "Steps up battery/ECU ignition trigger pulse to high voltage to fire the spark plug inside the under-seat engine bay.",
+      "purpose": "Steps up battery/ECU ignition trigger pulse to high voltage to fire the spark plug inside the under-seat engine bay.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted under fuel tank backbone above spark plug",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "ignition-coil",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove the under-seat storage tub to inspect the ignition lead and waterproof spark plug boot.",
+        "Check for chafing along the fan shroud and ensure the plug boot snaps down firmly."
+      ],
+      "requiredTools": [
+        "10mm T-Spanner",
+        "Clean Rag"
+      ],
+      "safetyWarnings": "Switch ignition OFF and disconnect the battery negative terminal before probing ignition coil connectors.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "spark-plug",
+        "ecu-module",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "regulator-rectifier",
+      "name": "Voltage Regulator / Rectifier (RR Unit)",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/regulator-rectifier.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Regulates and stabilizes charging output from the ACG alternator to protect the 12V VRLA battery and PGM-FI electronics.",
+      "failures": "Overcharging heating up battery, undercharging leading to dead battery, corroded multi-pin plug.",
+      "symptoms": "Repeatedly discharged battery, flickering LED headlamp, MIL fault code.",
+      "interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Never disconnect battery leads while the engine is running, as unregulated voltage spikes can damage the ECU.",
+      "diySteps": [
+        "Visually inspect the charging coupler and battery posts behind the front service cover.",
+        "Have charging output tested by an authorized technician if battery drains repeatedly."
+      ],
+      "tools": [
+        "Multimeter",
+        "Phillips Screwdriver"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Regulates and stabilizes charging output from the ACG alternator to protect the 12V VRLA battery and PGM-FI electronics.",
+      "purpose": "Regulates and stabilizes charging output from the ACG alternator to protect the 12V VRLA battery and PGM-FI electronics.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Frame-mounted finned unit under tank / side panel",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Visually inspect the charging coupler and battery posts behind the front service cover.",
+        "Have charging output tested by an authorized technician if battery drains repeatedly."
+      ],
+      "requiredTools": [
+        "Multimeter",
+        "Phillips Screwdriver"
+      ],
+      "safetyWarnings": "Never disconnect battery leads while the engine is running, as unregulated voltage spikes can damage the ECU.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-brake-cable",
+      "name": "Rear & Front CBS Brake Control Cables",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/brake-cable-rod.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Braided inner steel cables routing left/right handlebar brake inputs to the front/rear drum cam arms and parking lock.",
+      "failures": "Frayed cable strands, seized outer housing from monsoon water, stretched cable end barrel.",
+      "symptoms": "Heavy brake lever pull, brake failing to release cleanly, excess lever free-play.",
+      "interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Replace any frayed or kinked brake cable immediately; never lubricate PTFE-lined cables with sticky grease.",
+      "diySteps": [
+        "Squeeze both handlebar levers and check smooth return and free-play.",
+        "Inspect rear axle adjuster nut threads and front CBS cable boots near the fork leg."
+      ],
+      "tools": [
+        "Cable Adjuster Spanners"
+      ],
+      "subcategory": "Combi-Brake System (CBS)",
+      "description": "Braided inner steel cables routing left/right handlebar brake inputs to the front/rear drum cam arms and parking lock.",
+      "purpose": "Braided inner steel cables routing left/right handlebar brake inputs to the front/rear drum cam arms and parking lock.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Left handlebar lever routed to rear drum cam",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Squeeze both handlebar levers and check smooth return and free-play.",
+        "Inspect rear axle adjuster nut threads and front CBS cable boots near the fork leg."
+      ],
+      "requiredTools": [
+        "Cable Adjuster Spanners"
+      ],
+      "safetyWarnings": "Replace any frayed or kinked brake cable immediately; never lubricate PTFE-lined cables with sticky grease.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "rear-drum-brake",
+        "cbs-equalizer",
+        "multi-switchgear"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "wheel-bearings",
+      "name": "Sealed Front & Rear Hub Wheel Bearings",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/wheel-bearings.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Deep-groove sealed ball bearings allowing low-friction rotation of the 12-inch front wheel and final-drive rear axle.",
+      "failures": "Water ingress past dust seals, pitted bearing balls, loose hub axial play.",
+      "symptoms": "Grinding rumble from front hub, side-to-side wobble when rocking wheel.",
+      "interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never ride with noticeable lateral play in either wheel hub.",
+      "diySteps": [
+        "With scooter on center stand, rock the elevated front wheel sideways to feel for bearing play.",
+        "Spin wheel smoothly and listen for gritty dry bearing noise."
+      ],
+      "tools": [
+        "No tools needed for play check"
+      ],
+      "subcategory": "Hub Bearings",
+      "description": "Deep-groove sealed ball bearings allowing low-friction rotation of the 12-inch front wheel and final-drive rear axle.",
+      "purpose": "Deep-groove sealed ball bearings allowing low-friction rotation of the 12-inch front wheel and final-drive rear axle.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Pressed inside front and rear wheel hub bores",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "With scooter on center stand, rock the elevated front wheel sideways to feel for bearing play.",
+        "Spin wheel smoothly and listen for gritty dry bearing noise."
+      ],
+      "requiredTools": [
+        "No tools needed for play check"
+      ],
+      "safetyWarnings": "Never ride with noticeable lateral play in either wheel hub.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-wheel",
+        "rear-wheel",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "instrument-cluster",
+      "name": "Speedometer, Fuel Gauge & MIL Console",
+      "category": "Controls & Accessories",
+      "icon": "Gauge",
+      "image": "/images/parts/instrument-cluster.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Cockpit display showing speed, odometer, fuel level, PGM-FI MIL indicator, and Smart/ESP warnings depending on trim.",
+      "failures": "Snapped mechanical speedo drive cable (STD/DLX), dusty speed sensor coupler, burnt panel backlight.",
+      "symptoms": "Speedometer needle stuck at zero, MIL warning blinking, inaccurate fuel gauge.",
+      "interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "If the amber PGM-FI malfunction lamp remains lit or blinks while riding, schedule a diagnostic check promptly.",
+      "diySteps": [
+        "Verify all telltale indicators self-test when switching ignition ON.",
+        "Inspect the speedometer drive routing near the front fork slider if needle fails."
+      ],
+      "tools": [
+        "Clean Cloth"
+      ],
+      "subcategory": "Instrumentation",
+      "description": "Cockpit display showing speed, odometer, fuel level, PGM-FI MIL indicator, and Smart/ESP warnings depending on trim.",
+      "purpose": "Cockpit display showing speed, odometer, fuel level, PGM-FI MIL indicator, and Smart/ESP warnings depending on trim.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Upper triple clamp / cockpit cowl above headlamp",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": "instrument-cluster",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Verify all telltale indicators self-test when switching ignition ON.",
+        "Inspect the speedometer drive routing near the front fork slider if needle fails."
+      ],
+      "requiredTools": [
+        "Clean Cloth"
+      ],
+      "safetyWarnings": "If the amber PGM-FI malfunction lamp remains lit or blinks while riding, schedule a diagnostic check promptly.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "wiring-harness",
+        "battery",
+        "front-wheel"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "body-panels",
+      "name": "Front Apron, Floorboard & Under-Seat Tub",
+      "category": "Frame & Body",
+      "icon": "Shield",
+      "image": null,
+      "function": "Scooter-specific aerodynamic front apron, step-through floorboard, side panels, and under-seat helmet storage bay shielding wiring and powertrain.",
+      "failures": "Broken plastic mounting tabs, loose floorboard screws, cracked rear grab rail bezel.",
+      "symptoms": "Buzzing plastic rattle at idle or over speed bumps, loose battery service lid.",
+      "interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Verify the 4 bolts securing the under-seat storage tub are snug before riding after spark-plug or throttle inspection.",
+      "diySteps": [
+        "Check floorboard rubber mat drain channels and front apron battery-lid screws.",
+        "Inspect side body panel clips after servicing air filter or cooling shroud."
+      ],
+      "tools": [
+        "Phillips Screwdriver",
+        "10mm T-Spanner"
+      ],
+      "subcategory": "Chassis & Bodywork",
+      "description": "Scooter-specific aerodynamic front apron, step-through floorboard, side panels, and under-seat helmet storage bay shielding wiring and powertrain.",
+      "purpose": "Scooter-specific aerodynamic front apron, step-through floorboard, side panels, and under-seat helmet storage bay shielding wiring and powertrain.",
+      "system": "Chassis & Bodywork",
+      "location": "Side panels, front apron, floorboard, and mudguards",
+      "vehicleCompatibility": "Honda Activa 6G (BS6 109.5cc eSP PGM-FI, 130mm CBS Drum Brakes; STD / DLX / Smart variant trim details unpinned)",
+      "meshId": null,
+      "meshSupport": "none",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check floorboard rubber mat drain channels and front apron battery-lid screws.",
+        "Inspect side body panel clips after servicing air filter or cooling shroud."
+      ],
+      "requiredTools": [
+        "Phillips Screwdriver",
+        "10mm T-Spanner"
+      ],
+      "safetyWarnings": "Verify the 4 bolts securing the under-seat storage tub are snug before riding after spark-plug or throttle inspection.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "chassis-frame",
+        "air-filter",
+        "fuel-tank"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "component_id": "front-telescopic-forks",
+  "component_name": "Front Telescopic Hydraulic Suspension Forks",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "scooter",
+    "motorcycle"
+  ],
+  "system": "Damping & Steering Geometry",
+  "category": "Suspension & Steering",
+  "subcategory": "Front Suspension",
+  "general_mechanical_explanation": "Dual hydraulic telescopic fork stanchions (introduced on Activa 6G) provide 120mm travel over bumps.",
+  "operating_principle": "Dual hydraulic telescopic fork stanchions (introduced on Activa 6G) provide 120mm travel over bumps.",
+  "physical_location": "Front steering triple clamps to front axle",
+  "related_components": [
+    "steering-bearings",
+    "front-wheel",
+    "front-drum-brake",
+    "front-brake-disc"
+  ],
+  "common_symptoms": [
+    "Oil dripping onto front wheel rim, front end nose-diving violently under braking, harsh clunk over bumps.",
+    "Oil rings and drips down fork lowers onto brake caliper, front end bottoming out with metal clunk over speed breakers."
+  ],
+  "inspection_guidance": [
+    "Support scooter securely under center stand with weight on rear wheel.",
+    "Remove front wheel, speedometer cable, and front fender."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect fork legs every 4,000 km, replace fork oil (68 ml per leg, 10W fork oil) every 20,000 km.",
+    "required_tools": [
+      "14mm & 12mm Sockets",
+      "Seal Driver / PVC Pipe",
+      "Measuring Cylinder",
+      "10W Fork Oil"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Wipe inner chrome stanchions after riding. Dried bug splatter and mud cuts rubber oil seals within 1,000 km.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Front steering triple clamps to front axle",
+      "common_symptoms": "Oil dripping onto front wheel rim, front end nose-diving violently under braking, harsh clunk over bumps.",
+      "inspection_guidance": [
+        "Support scooter securely under center stand with weight on rear wheel.",
+        "Remove front wheel, speedometer cable, and front fender."
+      ],
+      "maintenance_interval_catalogue": "Inspect fork legs every 4,000 km, replace fork oil (68 ml per leg, 10W fork oil) every 20,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Front steering triple clamps to front axle",
+      "common_symptoms": "Oil rings and drips down fork lowers onto brake caliper, front end bottoming out with metal clunk over speed breakers.",
+      "inspection_guidance": [
+        "Jack motorcycle under engine crankcase until front wheel is off ground.",
+        "Remove front wheel, mudguard, and brake caliper."
+      ],
+      "maintenance_interval_catalogue": "Inspect chrome tubes weekly; replace fork oil (145 ml per leg, 10W / 20W oil) every 15,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

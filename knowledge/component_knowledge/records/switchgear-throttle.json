@@ -1,0 +1,195 @@
+{
+  "component_id": "switchgear-throttle",
+  "component_name": "Handlebar Switchgear & Throttle Cable",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Rider Controls & Instrumentation",
+  "category": "Controls & Accessories",
+  "subcategory": "Handlebar Controls",
+  "general_mechanical_explanation": "Left and right handlebar control pods housing turn signal switch, horn button, high/low beam selector, pass switch, starter push button, and twist grip throttle cable.",
+  "operating_principle": "Left and right handlebar control pods housing turn signal switch, horn button, high/low beam selector, pass switch, starter push button, and twist grip throttle cable.",
+  "physical_location": "Left and right handlebar grips & control pods",
+  "related_components": [
+    "clutch-cable",
+    "carburetor",
+    "wiring-harness",
+    "carburetor-fi",
+    "throttle-body"
+  ],
+  "common_symptoms": [
+    "Horn works intermittently, turn signals don't cancel smoothly, throttle fails to snap shut when released (dangerous!).",
+    "Engine suddenly cutting out when handlebars are turned, sticky throttle tube not snapping back, horn dead.",
+    "Sluggish grip snap-back, intermittent starter button or turn indicator action.",
+    "Slow throttle snap-back, handlebar vibration above cruising speed.",
+    "Dead USB port, sluggish throttle snap-back."
+  ],
+  "inspection_guidance": [
+    "Remove the two Philips screws holding the right-hand handlebar switch pod together.",
+    "Separate switch halves to access the throttle tube drum."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clean switch internals with contact cleaner and lubricate throttle cable every 6,000 km.",
+    "required_tools": [
+      "Philips Screwdriver",
+      "10mm Open Wrench",
+      "Cable Lube Tool",
+      "Electrical Contact Cleaner"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Throttle MUST snap closed instantly when released at all handlebar angles (full left, center, full right). A sticking throttle causes runaway crashes.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Left and right handlebar grips & control pods",
+      "common_symptoms": "Horn works intermittently, turn signals don't cancel smoothly, throttle fails to snap shut when released (dangerous!).",
+      "inspection_guidance": [
+        "Remove the two Philips screws holding the right-hand handlebar switch pod together.",
+        "Separate switch halves to access the throttle tube drum."
+      ],
+      "maintenance_interval_catalogue": "Clean switch internals with contact cleaner and lubricate throttle cable every 6,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Left and right handlebar grips & control pods",
+      "common_symptoms": "Engine suddenly cutting out when handlebars are turned, sticky throttle tube not snapping back, horn dead.",
+      "inspection_guidance": [
+        "Remove 2x Philips screws holding right handlebar switchgear clamshell.",
+        "Separate clamshell halves, unhook throttle cable barrel nipple from twist-grip cam."
+      ],
+      "maintenance_interval_catalogue": "Lubricate throttle cables with light machine oil every 5,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Left and right handlebar grips & control pods",
+      "common_symptoms": "Sluggish grip snap-back, intermittent starter button or turn indicator action.",
+      "inspection_guidance": [
+        "Test throttle grip return across full steering lock before riding.",
+        "Inspect dual cable boots near the twist grip."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Left and right handlebar grips & control pods",
+      "common_symptoms": "Slow throttle snap-back, handlebar vibration above cruising speed.",
+      "inspection_guidance": [
+        "Test throttle snap return from full lock to full lock.",
+        "Inspect clip-on clamp bolts and bar-end mirror mounts for tightness."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Left and right handlebar grips & control pods",
+      "common_symptoms": "Dead USB port, sluggish throttle snap-back.",
+      "inspection_guidance": [
+        "Check throttle cable snap-back and inspect USB weatherproof flap before monsoon rides."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,70 @@
+{
+  "record_id": "trb-unusual-sounds-vibration",
+  "problem_title": "Metallic rattle, tapping, or abnormal vibration",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Powertrain & Valvetrain",
+    "Exhaust & Emissions Control",
+    "Clutch & Final Drivetrain"
+  ],
+  "related_components": [
+    "valves-tappets",
+    "camshaft-timing",
+    "chain",
+    "v-belt",
+    "variator-rollers",
+    "centrifugal-clutch",
+    "exhaust-muffler"
+  ],
+  "observable_symptoms": [
+    "Light ticking following engine RPM",
+    "Rattle during road speed or deceleration",
+    "Buzzing from exhaust heat shield"
+  ],
+  "possible_causes": [
+    "Drifted valve tappet clearance",
+    "Slack timing chain or tensioner",
+    "Dry/loose drive chain (motorcycles)",
+    "Worn CVT rollers/belt (scooters)",
+    "Loose exhaust bracket or heat shield"
+  ],
+  "cause_explanations": {
+    "valves-tappets": "Excessive tappet clearance creates rhythmic top-end ticking proportional to RPM.",
+    "exhaust-muffler": "Loose heat-shield bolts vibrate loudly at specific engine speeds."
+  },
+  "follow_up_questions": [
+    "Does the sound speed up with engine revs while stationary?",
+    "Is it louder when cold?",
+    "Does it come from the exhaust heat shield area?"
+  ],
+  "safe_initial_checks": [
+    "Once completely cool, gently check exhaust heat shield and guards for loose fasteners.",
+    "Visually check motorcycle drive chain slack on center stand (engine OFF)."
+  ],
+  "recommended_actions": [
+    "Tighten loose exterior heat shield fasteners.",
+    "Stop riding immediately if heavy internal knocking or oil warning light occurs."
+  ],
+  "required_tools": [
+    "Torch",
+    "Metric spanners (for external shields only)"
+  ],
+  "professional_service_conditions": "Valve clearance adjustment, timing chain/tensioner work, or deep crankcase knocking.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

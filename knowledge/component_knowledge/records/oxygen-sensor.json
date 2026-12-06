@@ -1,0 +1,162 @@
+{
+  "component_id": "oxygen-sensor",
+  "component_name": "Heated Exhaust Oxygen (O2) Sensor",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "scooter",
+    "motorcycle"
+  ],
+  "system": "Exhaust & Emissions Control",
+  "category": "Exhaust System",
+  "subcategory": "Emissions & Lambda Control",
+  "general_mechanical_explanation": "Detects oxygen content in exhaust stream to provide closed-loop lambda feedback to PGM-FI ECU.",
+  "operating_principle": "Detects oxygen content in exhaust stream to provide closed-loop lambda feedback to PGM-FI ECU.",
+  "physical_location": "Threaded bung on exhaust header pipe",
+  "related_components": [
+    "exhaust-muffler",
+    "throttle-body",
+    "ecu-module",
+    "catalytic-converter"
+  ],
+  "common_symptoms": [
+    "PGM-FI orange MIL malfunction lamp glowing on dashboard, rich fuel consumption, hesitation.",
+    "MIL engine warning lamp glowing, poor fuel economy, sooty exhaust tip.",
+    "MIL engine warning light, mismatched spark plug soot between cylinders.",
+    "MIL engine warning lamp glowing, sluggish response."
+  ],
+  "inspection_guidance": [
+    "Locate the sensor threaded into the front bend of the exhaust header pipe.",
+    "Disconnect the waterproof electrical wire coupler under the lower cowl."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect wiring every 12,000 km, replace if diagnostic trouble code (DTC 21) is logged.",
+    "required_tools": [
+      "17mm Open Spanner / O2 Socket",
+      "High-Temp Anti-Seize Paste"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Do NOT clean O2 sensor tip with solvents or wire brushes; chemicals permanently destroy zirconia sensing core.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Threaded bung on exhaust header pipe",
+      "common_symptoms": "PGM-FI orange MIL malfunction lamp glowing on dashboard, rich fuel consumption, hesitation.",
+      "inspection_guidance": [
+        "Locate the sensor threaded into the front bend of the exhaust header pipe.",
+        "Disconnect the waterproof electrical wire coupler under the lower cowl."
+      ],
+      "maintenance_interval_catalogue": "Inspect wiring every 12,000 km, replace if diagnostic trouble code (DTC 21) is logged.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Threaded bung on exhaust header pipe",
+      "common_symptoms": "MIL engine warning lamp glowing, poor fuel economy, sooty exhaust tip.",
+      "inspection_guidance": [
+        "Trace the O2 sensor lead along the front frame downtube for melted sheath or loose coupler pins.",
+        "Inspect MIL status at ignition key-on."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Threaded bung on exhaust header pipe",
+      "common_symptoms": "MIL engine warning light, mismatched spark plug soot between cylinders.",
+      "inspection_guidance": [
+        "Inspect left and right sensor harness leads near front downtubes for heat damage or loose connectors."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Threaded bung on exhaust header pipe",
+      "common_symptoms": "MIL engine warning lamp glowing, sluggish response.",
+      "inspection_guidance": [
+        "Check sensor wiring harness lead for kinks or heat damage."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

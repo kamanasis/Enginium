@@ -1,0 +1,77 @@
+{
+  "component_id": "center-side-stand",
+  "component_name": "Dual-Spring Center Stand & Side Stand with Cut-Off",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Chassis & Bodywork",
+  "category": "Frame & Body",
+  "subcategory": "Stands & Rider Mounts",
+  "general_mechanical_explanation": "Supports parked vehicle. Side stand includes microswitch engine cut-off sensor for rider safety.",
+  "operating_principle": "Supports parked vehicle. Side stand includes microswitch engine cut-off sensor for rider safety.",
+  "physical_location": "Lower center-frame pivot brackets & side-stand switch",
+  "related_components": [
+    "chassis-frame",
+    "ecu-module",
+    "engine-oil"
+  ],
+  "common_symptoms": [
+    "Scooter refusing to start with side stand retracted, stand dragging and scraping during left turns."
+  ],
+  "inspection_guidance": [
+    "Inspect side stand cut-off switch mounted on the inner pivot bolt.",
+    "Spray electrical contact cleaner into switch plunger to remove road grit if engine won't crank."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Lubricate stand pivot bolts with heavy chassis grease every 4,000 km.",
+    "required_tools": [
+      "Brake Cleaner / Contact Cleaner",
+      "Chassis Grease",
+      "Spring Puller Tool",
+      "14mm Spanner"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Wear safety glasses when stretching strong stand return springs into position using a spring puller tool.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Lower center-frame pivot brackets & side-stand switch",
+      "common_symptoms": "Scooter refusing to start with side stand retracted, stand dragging and scraping during left turns.",
+      "inspection_guidance": [
+        "Inspect side stand cut-off switch mounted on the inner pivot bolt.",
+        "Spray electrical contact cleaner into switch plunger to remove road grit if engine won't crank."
+      ],
+      "maintenance_interval_catalogue": "Lubricate stand pivot bolts with heavy chassis grease every 4,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

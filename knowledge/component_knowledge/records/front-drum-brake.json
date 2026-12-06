@@ -1,0 +1,78 @@
+{
+  "component_id": "front-drum-brake",
+  "component_name": "130mm Front Drum Brake & CBS Equalizer",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "Combi-Brake System (CBS)",
+  "general_mechanical_explanation": "Internal expanding twin brake shoes press outward against 130mm wheel hub drum for front deceleration.",
+  "operating_principle": "Internal expanding twin brake shoes press outward against 130mm wheel hub drum for front deceleration.",
+  "physical_location": "Front wheel hub backing plate",
+  "related_components": [
+    "cbs-equalizer",
+    "rear-drum-brake",
+    "front-wheel",
+    "rear-brake-cable"
+  ],
+  "common_symptoms": [
+    "Spongy front brake lever with deep travel, high-pitched screeching squeal on braking, weak stopping power."
+  ],
+  "inspection_guidance": [
+    "Loosen the front brake cable adjuster nut and unhook cable from brake arm.",
+    "Remove 19mm front axle nut and slide front wheel axle out."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect every 4,000 km, replace shoes when wear indicator needle reaches limit mark.",
+    "required_tools": [
+      "19mm & 14mm Spanners",
+      "Brake Cleaner Spray",
+      "120-Grit Sandpaper",
+      "High-Temp Grease"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Brake dust contains abrasive silica. Wear dust mask and spray with brake cleaner, never blow with compressed air.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Front wheel hub backing plate",
+      "common_symptoms": "Spongy front brake lever with deep travel, high-pitched screeching squeal on braking, weak stopping power.",
+      "inspection_guidance": [
+        "Loosen the front brake cable adjuster nut and unhook cable from brake arm.",
+        "Remove 19mm front axle nut and slide front wheel axle out."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 4,000 km, replace shoes when wear indicator needle reaches limit mark.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

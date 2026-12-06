@@ -1,0 +1,191 @@
+{
+  "component_id": "clutch-cable",
+  "component_name": "Clutch Cable",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "Clutch System",
+  "general_mechanical_explanation": "Transfers the pulling motion from the clutch lever to release the clutch plates inside the gearbox.",
+  "operating_principle": "Transfers the pulling motion from the clutch lever to release the clutch plates inside the gearbox.",
+  "physical_location": "Left handlebar perch routed to crankcase release arm",
+  "related_components": [
+    "clutch-assembly",
+    "switchgear-throttle",
+    "gearbox"
+  ],
+  "common_symptoms": [
+    "Stiff clutch lever, gear shifting difficulty, motorcycle creeping forward when clutch lever is fully pulled.",
+    "Heavy clutch lever pull, motorcycle creeping forward when in gear with lever held, sudden snap.",
+    "Heavy stiff clutch pull, clutch dragging in 1st gear, creaking lever motion.",
+    "Hard gear shifts, clutch dragging when stopped in 1st gear.",
+    "Heavy city clutch fatigue, creeping in 1st gear with lever pulled."
+  ],
+  "inspection_guidance": [
+    "Park vehicle on center stand. Locate the lower end of the clutch cable near the engine right cover.",
+    "Loosen the lock nut on the bracket using a 12mm open wrench."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Lubricate every 3,000 km, replace if frayed or sticking.",
+    "required_tools": [
+      "12mm Wrench",
+      "10mm Wrench",
+      "WD-40 / Cable Lube Tool"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Improper slack adjustment can burn the clutch plates or prevent full disengagement, causing sudden acceleration.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Left handlebar perch routed to crankcase release arm",
+      "common_symptoms": "Stiff clutch lever, gear shifting difficulty, motorcycle creeping forward when clutch lever is fully pulled.",
+      "inspection_guidance": [
+        "Park vehicle on center stand. Locate the lower end of the clutch cable near the engine right cover.",
+        "Loosen the lock nut on the bracket using a 12mm open wrench."
+      ],
+      "maintenance_interval_catalogue": "Lubricate every 3,000 km, replace if frayed or sticking.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Left handlebar perch routed to crankcase release arm",
+      "common_symptoms": "Heavy clutch lever pull, motorcycle creeping forward when in gear with lever held, sudden snap.",
+      "inspection_guidance": [
+        "Slacken the upper cable adjuster screw at the handlebar clutch lever perch.",
+        "Align slot in adjuster screw and perch, pull cable out, and disconnect barrel nipple."
+      ],
+      "maintenance_interval_catalogue": "Lubricate with cable oiler every 3,000 km; replace if frayed.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Left handlebar perch routed to crankcase release arm",
+      "common_symptoms": "Heavy stiff clutch pull, clutch dragging in 1st gear, creaking lever motion.",
+      "inspection_guidance": [
+        "Pull back the rubber perch boot and inspect the inner wire around the lever barrel.",
+        "Turn the handlebar knurled adjuster gently to maintain clean free-play."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Left handlebar perch routed to crankcase release arm",
+      "common_symptoms": "Hard gear shifts, clutch dragging when stopped in 1st gear.",
+      "inspection_guidance": [
+        "Inspect inner wire strands at the lever pivot and confirm free-play at full left/right lock."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Left handlebar perch routed to crankcase release arm",
+      "common_symptoms": "Heavy city clutch fatigue, creeping in 1st gear with lever pulled.",
+      "inspection_guidance": [
+        "Check lever free-play at perch adjuster and inspect wire strands inside the perch slot."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

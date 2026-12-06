@@ -1,0 +1,28 @@
+{
+  "hazard_id": "saf-brake-failure",
+  "hazard_description": "Complete brake loss, spongy/soft hydraulic lever, or severely uneven braking.",
+  "observable_warning_signs": [
+    "Lever pulls to handlebar with no resistance",
+    "Pedal sinks without slowing bike",
+    "Severe pull or lockup on braking"
+  ],
+  "immediate_safe_actions": [
+    "Do NOT ride.",
+    "If moving when failure occurs, ease off throttle, downshift gently (motorcycles), use remaining brake carefully, and coast safely off the road."
+  ],
+  "actions_to_avoid": [
+    "Do NOT ride \"slowly\" to a mechanic with failed brakes.",
+    "Do NOT bleed hydraulics or replace pads without proper training and torque tools."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Transport vehicle to a qualified mechanic for full brake system inspection.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-diagnosis-rules"
+  ],
+  "verification_status": "verified"
+}

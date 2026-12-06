@@ -1,0 +1,194 @@
+{
+  "component_id": "clutch-assembly",
+  "component_name": "Clutch Basket & Friction Plates Pack",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "Clutch System",
+  "general_mechanical_explanation": "Wet multi-plate clutch system submerged in engine oil that couples and uncouples crankshaft power to the 4-speed/5-speed transmission gearbox.",
+  "operating_principle": "Wet multi-plate clutch system submerged in engine oil that couples and uncouples crankshaft power to the 4-speed/5-speed transmission gearbox.",
+  "physical_location": "Right crankcase clutch cover housing",
+  "related_components": [
+    "clutch-cable",
+    "gearbox",
+    "engine-oil",
+    "chain"
+  ],
+  "common_symptoms": [
+    "Engine revs up when accelerating in 3rd/4th gear but speed doesn't increase (clutch slipping), hard gear shifts.",
+    "Clutch slipping in 3rd/4th gear (engine revs shoot up without bike accelerating), hard gear shifts, clutch drag.",
+    "Engine RPM rising without matching acceleration, hard neutral selection.",
+    "False neutrals, high clutch biting point, heavy lever pull.",
+    "RPM rising without matching acceleration, hard neutral finding."
+  ],
+  "inspection_guidance": [
+    "Drain engine oil and disconnect rear brake return spring and kick-starter lever.",
+    "Remove right-hand crankcase clutch cover bolts (8mm) in a criss-cross pattern."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clutch plate lifespan typically 25,000 - 35,000 km.",
+    "required_tools": [
+      "8mm T-Spanner",
+      "Clutch Castle Nut Spanner / Socket",
+      "Clutch Hub Holding Tool",
+      "Torque Wrench"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Always soak new friction plates in clean engine oil for at least 30 minutes prior to installation.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Right crankcase clutch cover housing",
+      "common_symptoms": "Engine revs up when accelerating in 3rd/4th gear but speed doesn't increase (clutch slipping), hard gear shifts.",
+      "inspection_guidance": [
+        "Drain engine oil and disconnect rear brake return spring and kick-starter lever.",
+        "Remove right-hand crankcase clutch cover bolts (8mm) in a criss-cross pattern."
+      ],
+      "maintenance_interval_catalogue": "Clutch plate lifespan typically 25,000 - 35,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Right crankcase clutch cover housing",
+      "common_symptoms": "Clutch slipping in 3rd/4th gear (engine revs shoot up without bike accelerating), hard gear shifts, clutch drag.",
+      "inspection_guidance": [
+        "Drain engine oil and remove right clutch crankcase cover (8mm bolts).",
+        "Remove 4x clutch spring retainer bolts (10mm) in criss-cross pattern."
+      ],
+      "maintenance_interval_catalogue": "Inspect free play every 1,000 km; replace friction plates every 20,000 - 25,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Right crankcase clutch cover housing",
+      "common_symptoms": "Engine RPM rising without matching acceleration, hard neutral selection.",
+      "inspection_guidance": [
+        "Inspect the clutch lever pivot and cable sleeve for fraying or binding.",
+        "Confirm smooth clutch engagement and verify cable free-play against the owner's manual."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Right crankcase clutch cover housing",
+      "common_symptoms": "False neutrals, high clutch biting point, heavy lever pull.",
+      "inspection_guidance": [
+        "Inspect upper clutch perch adjuster and lower actuation arm alignment.",
+        "Lubricate the inner clutch cable if action feels stiff or gritty."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Right crankcase clutch cover housing",
+      "common_symptoms": "RPM rising without matching acceleration, hard neutral finding.",
+      "inspection_guidance": [
+        "Inspect clutch lever feel and check engine oil sight-glass level."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

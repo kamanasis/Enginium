@@ -1,0 +1,77 @@
+{
+  "component_id": "variator-rollers",
+  "component_name": "CVT Variator & Weight Rollers (6x)",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Clutch & Final Drivetrain",
+  "category": "Clutch & Transmission",
+  "subcategory": "CVT Transmission",
+  "general_mechanical_explanation": "Centrifugal roller weights expand outward inside the variator pulley ramps to automatically vary the drive ratio.",
+  "operating_principle": "Centrifugal roller weights expand outward inside the variator pulley ramps to automatically vary the drive ratio.",
+  "physical_location": "Front drive pulley inside left CVT transmission case",
+  "related_components": [
+    "v-belt",
+    "centrifugal-clutch",
+    "final-gearbox"
+  ],
+  "common_symptoms": [
+    "Jerky initial takeoff, scooter revving loud without speed gain (slipping), loss of top-end speed."
+  ],
+  "inspection_guidance": [
+    "Remove left crankcase CVT aluminium cover bolts (8mm, 9 pieces) and lift off cover.",
+    "Fix the variator locking tool onto the drive face teeth."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect every 8,000 km, replace rollers every 16,000 km.",
+    "required_tools": [
+      "8mm T-spanner",
+      "17mm Socket & Ratchet",
+      "Variator Holder Tool",
+      "Brake Cleaner"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "A variator holder locking tool is required to loosen the 17mm crankshaft nut without spinning the crank.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Front drive pulley inside left CVT transmission case",
+      "common_symptoms": "Jerky initial takeoff, scooter revving loud without speed gain (slipping), loss of top-end speed.",
+      "inspection_guidance": [
+        "Remove left crankcase CVT aluminium cover bolts (8mm, 9 pieces) and lift off cover.",
+        "Fix the variator locking tool onto the drive face teeth."
+      ],
+      "maintenance_interval_catalogue": "Inspect every 8,000 km, replace rollers every 16,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

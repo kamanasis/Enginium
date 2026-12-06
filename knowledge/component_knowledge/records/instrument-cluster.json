@@ -1,0 +1,224 @@
+{
+  "component_id": "instrument-cluster",
+  "component_name": "Instrument Cluster & Speedometer Cable",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Rider Controls & Instrumentation",
+  "category": "Controls & Accessories",
+  "subcategory": "Instrumentation",
+  "general_mechanical_explanation": "Dashboard display unit conveying vehicle speed, total odometer mileage, fuel gauge level, neutral indicator, and high beam warning.",
+  "operating_principle": "Dashboard display unit conveying vehicle speed, total odometer mileage, fuel gauge level, neutral indicator, and high beam warning.",
+  "physical_location": "Upper triple clamp / cockpit cowl above headlamp",
+  "related_components": [
+    "wiring-harness",
+    "battery",
+    "front-tyre",
+    "switchgear-throttle",
+    "front-wheel"
+  ],
+  "common_symptoms": [
+    "Speedometer needle stays at 0 km/h or jumps erratically, odometer numbers stop advancing, fuel gauge needle stuck.",
+    "Speedometer needle stuck at zero, MIL warning blinking, inaccurate fuel gauge.",
+    "Speedometer reading 0 km/h while riding, tachometer needle jumping erratically or stuck.",
+    "Speed readout dropping to zero, warning indicators failing self-check.",
+    "Speed needle dropping intermittently while riding.",
+    "Zero speed reading while riding, dim LCD segments."
+  ],
+  "inspection_guidance": [
+    "Unscrew the knurled metal collar nut at the bottom of the front wheel speedometer gear hub.",
+    "Pull out the square-tipped flexible inner steel speedometer drive cable."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Lubricate speedometer drive cable core every 6,000 km.",
+    "required_tools": [
+      "Pliers (for gentle grip)",
+      "Multipurpose Grease",
+      "Clean Wiping Rag"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Ensure speedometer cable is routed smoothly with no sharp bends that cause internal friction and cable snap.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Upper triple clamp / cockpit cowl above headlamp",
+      "common_symptoms": "Speedometer needle stays at 0 km/h or jumps erratically, odometer numbers stop advancing, fuel gauge needle stuck.",
+      "inspection_guidance": [
+        "Unscrew the knurled metal collar nut at the bottom of the front wheel speedometer gear hub.",
+        "Pull out the square-tipped flexible inner steel speedometer drive cable."
+      ],
+      "maintenance_interval_catalogue": "Lubricate speedometer drive cable core every 6,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Upper triple clamp / cockpit cowl above headlamp",
+      "common_symptoms": "Speedometer needle stuck at zero, MIL warning blinking, inaccurate fuel gauge.",
+      "inspection_guidance": [
+        "Verify all telltale indicators self-test when switching ignition ON.",
+        "Inspect the speedometer drive routing near the front fork slider if needle fails."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Upper triple clamp / cockpit cowl above headlamp",
+      "common_symptoms": "Speedometer reading 0 km/h while riding, tachometer needle jumping erratically or stuck.",
+      "inspection_guidance": [
+        "Check speedometer cable threaded into front wheel hub drive gear.",
+        "Unscrew knurled cable nut at front wheel, pull inner square wire out to check for snapping."
+      ],
+      "maintenance_interval_catalogue": "Inspect speedo drive gear and cable every 5,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Upper triple clamp / cockpit cowl above headlamp",
+      "common_symptoms": "Speed readout dropping to zero, warning indicators failing self-check.",
+      "inspection_guidance": [
+        "Observe telltale lamp self-test on every key turn.",
+        "Keep bezel seals clean without blasting high-pressure water directly onto the console glass."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Upper triple clamp / cockpit cowl above headlamp",
+      "common_symptoms": "Speed needle dropping intermittently while riding.",
+      "inspection_guidance": [
+        "Check front wheel speed sensor cable routing along the fork slider for pinches.",
+        "Inspect rubber damper grommets under both instrument pods."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Upper triple clamp / cockpit cowl above headlamp",
+      "common_symptoms": "Zero speed reading while riding, dim LCD segments.",
+      "inspection_guidance": [
+        "Watch key-on self-test and trace front wheel speed cable routing cleanly."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

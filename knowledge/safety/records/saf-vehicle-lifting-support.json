@@ -1,0 +1,28 @@
+{
+  "hazard_id": "saf-vehicle-lifting-support",
+  "hazard_description": "Crushing or tip-over hazard when lifting or supporting a motorcycle/scooter for inspection.",
+  "observable_warning_signs": [
+    "Soft/sloped ground",
+    "Unstable makeshift blocks",
+    "Wobbly stand"
+  ],
+  "immediate_safe_actions": [
+    "Use a firm, flat concrete surface and the center stand or a rated paddock stand.",
+    "Chock the opposite wheel."
+  ],
+  "actions_to_avoid": [
+    "Do NOT support a bike on bricks, unstable wood, or soft soil.",
+    "Do NOT leave vehicle unattended while raised on a jack."
+  ],
+  "riding_unsafe": false,
+  "professional_assistance_requirements": "Workshop hydraulic lift for heavy frame/swingarm/fork removal.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

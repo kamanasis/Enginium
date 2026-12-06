@@ -1,0 +1,62 @@
+{
+  "record_id": "trb-battery-charging",
+  "problem_title": "Battery drains repeatedly or charging system fault",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Charging, Starting & Ignition"
+  ],
+  "related_components": [
+    "battery",
+    "regulator-rectifier",
+    "stator-magneto",
+    "acg-starter",
+    "wiring-harness"
+  ],
+  "observable_symptoms": [
+    "Battery dies within days of charging",
+    "Weak horn and dim lights at idle",
+    "Starter clicks rapidly"
+  ],
+  "possible_causes": [
+    "Aged battery unable to hold charge",
+    "Faulty regulator-rectifier over/under-charging",
+    "Weak stator coil / ACG winding",
+    "Parasitic drain or loose ground"
+  ],
+  "cause_explanations": {
+    "regulator-rectifier": "Fails to convert AC stator output to regulated ~14V DC.",
+    "stator-magneto": "Damaged stator windings fail to replenish battery while riding."
+  },
+  "follow_up_questions": [
+    "How old is the battery?",
+    "Do headlights flare overly bright or stay dim as revs rise?"
+  ],
+  "safe_initial_checks": [
+    "Check battery terminals are clean and tight with ignition OFF."
+  ],
+  "recommended_actions": [
+    "Have battery load-tested and charging voltage measured at idle and mid-RPM by a technician."
+  ],
+  "required_tools": [
+    "Multimeter (if trained)",
+    "10mm wrench for terminal check"
+  ],
+  "professional_service_conditions": "Stator/ACG replacement, regulator-rectifier testing, or parasitic draw tracing.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

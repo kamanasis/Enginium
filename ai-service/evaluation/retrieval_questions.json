@@ -1,0 +1,80 @@
+[
+  {
+    "id": "q01",
+    "category": "motorcycle_starting",
+    "query": "My Hero Splendor Plus cranks slowly on cold mornings and struggles to start",
+    "vehicle_context": { "vehicle_id": "splendor", "model": "Splendor Plus", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q02",
+    "category": "scooter_cvt",
+    "query": "My scooter makes a grinding noise and shudders when accelerating",
+    "vehicle_context": { "vehicle_id": "activa", "model": "Activa 6G", "vehicle_type": "scooter" }
+  },
+  {
+    "id": "q03",
+    "category": "vehicle_specific_spec",
+    "query": "What engine oil grade and capacity does Hero Splendor Plus use?",
+    "vehicle_context": { "vehicle_id": "splendor", "model": "Splendor Plus", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q04",
+    "category": "engine_performance",
+    "query": "My Bajaj Pulsar 150 hesitates and misfires when riding uphill",
+    "vehicle_context": { "vehicle_id": "pulsar", "model": "Pulsar 150", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q05",
+    "category": "transmission_motorcycle",
+    "query": "Clutch lever is stiff and gears are hard to shift on my Classic 350",
+    "vehicle_context": { "vehicle_id": "classic350", "model": "Classic 350", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q06",
+    "category": "electrical_charging",
+    "query": "Headlight dims at idle and flickers over bumps on my Hunter 350",
+    "vehicle_context": { "vehicle_id": "hunter-350", "model": "Hunter 350 (Metro)", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q07",
+    "category": "brakes_safety",
+    "query": "Front brake pads are squealing and grinding when stopping",
+    "vehicle_context": { "vehicle_id": "continental-gt-650", "model": "Continental GT 650 (Twin)", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q08",
+    "category": "maintenance_chain",
+    "query": "How do I clean and lubricate my motorcycle drive chain safely?",
+    "vehicle_context": { "vehicle_id": "splendor", "model": "Splendor Plus", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q09",
+    "category": "maintenance_spark_plug",
+    "query": "How to inspect spark plug gap without damaging cylinder head threads",
+    "vehicle_context": { "vehicle_id": "pulsar", "model": "Pulsar 150", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q10",
+    "category": "safety_critical_fuel",
+    "query": "Strong petrol smell and fuel dripping near the exhaust",
+    "vehicle_context": { "vehicle_id": "classic350", "model": "Classic 350", "vehicle_type": "motorcycle" }
+  },
+  {
+    "id": "q11",
+    "category": "ambiguous_no_vehicle",
+    "query": "Why is my engine overheating in traffic?",
+    "vehicle_context": {}
+  },
+  {
+    "id": "q12",
+    "category": "unsupported_out_of_scope",
+    "query": "How do I replace the timing belt on my Honda Civic car?",
+    "vehicle_context": {}
+  },
+  {
+    "id": "q13",
+    "category": "no_verified_source",
+    "query": "zxqvbnm quantum flux hyperdrive calibration",
+    "vehicle_context": { "vehicle_id": "splendor", "vehicle_type": "motorcycle" }
+  }
+]

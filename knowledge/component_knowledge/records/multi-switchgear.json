@@ -1,0 +1,77 @@
+{
+  "component_id": "multi-switchgear",
+  "component_name": "Integrated 5-in-1 Multi-Function Key Switch",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Rider Controls & Instrumentation",
+  "category": "Controls & Accessories",
+  "subcategory": "Handlebar Controls",
+  "general_mechanical_explanation": "Central magnetic shutter lock combines ignition, steering lock, seat open, and external fuel cap open switches.",
+  "operating_principle": "Central magnetic shutter lock combines ignition, steering lock, seat open, and external fuel cap open switches.",
+  "physical_location": "Handlebar cubes & front apron ignition lock cylinder",
+  "related_components": [
+    "led-headlight",
+    "rear-brake-cable",
+    "wiring-harness",
+    "instrument-cluster"
+  ],
+  "common_symptoms": [
+    "Key difficult to rotate into ignition position, 'SEAT' or 'FUEL' toggle buttons failing to trigger release."
+  ],
+  "inspection_guidance": [
+    "Remove front apron and inner leg shield panel.",
+    "Inspect the dual bowden cable splitter attached to the back of the switchgear."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Lubricate lock cylinder with graphite powder (never oil or grease) annually.",
+    "required_tools": [
+      "Dry Graphite Lubricant Powder",
+      "Philips Screwdriver",
+      "10mm Spanner"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Never spray WD-40 or heavy grease into ignition keyhole as dust sticks and permanently jams tumblers.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Handlebar cubes & front apron ignition lock cylinder",
+      "common_symptoms": "Key difficult to rotate into ignition position, 'SEAT' or 'FUEL' toggle buttons failing to trigger release.",
+      "inspection_guidance": [
+        "Remove front apron and inner leg shield panel.",
+        "Inspect the dual bowden cable splitter attached to the back of the switchgear."
+      ],
+      "maintenance_interval_catalogue": "Lubricate lock cylinder with graphite powder (never oil or grease) annually.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

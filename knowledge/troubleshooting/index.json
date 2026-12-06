@@ -1,0 +1,147 @@
+{
+  "collection": "troubleshooting",
+  "record_count": 13,
+  "records": [
+    {
+      "record_id": "trb-starting-problems",
+      "title": "Engine hard to start or fails to crank",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-starting-problems.json"
+    },
+    {
+      "record_id": "trb-engine-performance-misfire",
+      "title": "Poor pickup, hesitation, or engine misfire",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-engine-performance-misfire.json"
+    },
+    {
+      "record_id": "trb-unusual-sounds-vibration",
+      "title": "Metallic rattle, tapping, or abnormal vibration",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-unusual-sounds-vibration.json"
+    },
+    {
+      "record_id": "trb-fuel-delivery",
+      "title": "Fuel starvation, stalling, or uneven fuel supply",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-fuel-delivery.json"
+    },
+    {
+      "record_id": "trb-electrical-lighting",
+      "title": "Dim, flickering, or non-working lights and indicators",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-electrical-lighting.json"
+    },
+    {
+      "record_id": "trb-battery-charging",
+      "title": "Battery drains repeatedly or charging system fault",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-battery-charging.json"
+    },
+    {
+      "record_id": "trb-motorcycle-transmission",
+      "title": "Clutch slip, stiff lever, or difficult gear shifting",
+      "vehicle_types": [
+        "motorcycle"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-motorcycle-transmission.json"
+    },
+    {
+      "record_id": "trb-scooter-cvt",
+      "title": "Scooter CVT shudder, belt slip, or variator rattle",
+      "vehicle_types": [
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-scooter-cvt.json"
+    },
+    {
+      "record_id": "trb-braking-issues",
+      "title": "Brake squeal, grinding, or extended lever/pedal travel",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-braking-issues.json"
+    },
+    {
+      "record_id": "trb-overheating",
+      "title": "Excessive engine heat or thermal warning",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-overheating.json"
+    },
+    {
+      "record_id": "trb-oil-coolant-leakage",
+      "title": "Engine oil or fluid seepage/leakage",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-oil-coolant-leakage.json"
+    },
+    {
+      "record_id": "trb-suspension-steering",
+      "title": "Harsh ride, fork dive, or steering stiffness/notchiness",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-suspension-steering.json"
+    },
+    {
+      "record_id": "trb-tyres-wheels",
+      "title": "Tyre vibration, uneven wear, or wheel wobble",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "professional",
+      "verification_status": "enginium_catalogue",
+      "file": "records/trb-tyres-wheels.json"
+    }
+  ]
+}

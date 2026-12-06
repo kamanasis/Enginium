@@ -1,0 +1,69 @@
+{
+  "component_id": "abs-wheel-sensor",
+  "component_name": "Single-Channel Front ABS Sensor & Tone Ring (BS6)",
+  "applicable_models": [
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "ABS & Wheel Speed Sensing",
+  "general_mechanical_explanation": "Monitors front wheel rotational speed via a slotted tone ring to prevent front wheel lockup during emergency braking.",
+  "operating_principle": "Monitors front wheel rotational speed via a slotted tone ring to prevent front wheel lockup during emergency braking.",
+  "physical_location": "Refer to workshop manual assembly diagram",
+  "related_components": [],
+  "common_symptoms": [
+    "ABS warning lamp staying illuminated on digital console after rolling past walking speed."
+  ],
+  "inspection_guidance": [
+    "Wipe front wheel speed tone ring slots gently with a clean dry cloth.",
+    "Trace the sensor cable upward along the left fork leg for kinks or rubbing."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Unavailable — verify against Bajaj Pulsar 150 owner's manual",
+    "required_tools": [
+      "Clean Microfiber Cloth"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Even if ABS warning triggers, inspect brakes carefully and avoid hard front-lever panic grabs until checked by a technician.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Refer to workshop manual assembly diagram",
+      "common_symptoms": "ABS warning lamp staying illuminated on digital console after rolling past walking speed.",
+      "inspection_guidance": [
+        "Wipe front wheel speed tone ring slots gently with a clean dry cloth.",
+        "Trace the sensor cable upward along the left fork leg for kinks or rubbing."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Bajaj Pulsar 150 owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "none",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

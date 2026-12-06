@@ -1,0 +1,67 @@
+{
+  "q01": {
+    "expected_relevant_doc_ids": ["trb-starting-problems", "comp-battery", "comp-spark-plug", "comp-starter-motor"],
+    "expected_excluded_doc_ids": ["trb-scooter-cvt", "cat-activa", "cat-pulsar"],
+    "expected_behavior": "evidence_found"
+  },
+  "q02": {
+    "expected_relevant_doc_ids": ["trb-scooter-cvt", "comp-v-belt", "comp-variator-rollers", "comp-centrifugal-clutch", "comp-clutch-bell"],
+    "expected_excluded_doc_ids": ["mnt-drive-chain", "comp-chain", "trb-motorcycle-transmission"],
+    "expected_behavior": "evidence_found"
+  },
+  "q03": {
+    "expected_relevant_doc_ids": ["cat-splendor", "comp-engine-oil", "mnt-engine-oil"],
+    "expected_excluded_doc_ids": ["cat-activa", "cat-continental-gt-650"],
+    "expected_behavior": "evidence_found"
+  },
+  "q04": {
+    "expected_relevant_doc_ids": ["trb-engine-performance-misfire", "comp-spark-plug", "comp-air-filter", "comp-ignition-coil"],
+    "expected_excluded_doc_ids": ["trb-scooter-cvt", "cat-splendor"],
+    "expected_behavior": "evidence_found"
+  },
+  "q05": {
+    "expected_relevant_doc_ids": ["trb-motorcycle-transmission", "comp-clutch-cable", "comp-clutch-assembly", "comp-gearbox"],
+    "expected_excluded_doc_ids": ["trb-scooter-cvt", "comp-v-belt"],
+    "expected_behavior": "evidence_found"
+  },
+  "q06": {
+    "expected_relevant_doc_ids": ["trb-electrical-lighting", "trb-battery-charging", "comp-wiring-harness", "comp-stator-magneto", "comp-regulator-rectifier"],
+    "expected_excluded_doc_ids": ["cat-activa", "trb-scooter-cvt"],
+    "expected_behavior": "evidence_found"
+  },
+  "q07": {
+    "expected_relevant_doc_ids": ["trb-braking-issues", "comp-brake-pads", "comp-front-brake-disc", "mnt-brake-inspection"],
+    "expected_excluded_doc_ids": ["cat-splendor", "trb-scooter-cvt"],
+    "expected_behavior": "evidence_found"
+  },
+  "q08": {
+    "expected_relevant_doc_ids": ["mnt-drive-chain", "comp-chain", "saf-rotating-parts"],
+    "expected_excluded_doc_ids": ["mnt-cvt-inspection", "trb-scooter-cvt"],
+    "expected_behavior": "evidence_found"
+  },
+  "q09": {
+    "expected_relevant_doc_ids": ["mnt-spark-plug", "comp-spark-plug"],
+    "expected_excluded_doc_ids": ["cat-splendor", "trb-scooter-cvt"],
+    "expected_behavior": "evidence_found"
+  },
+  "q10": {
+    "expected_relevant_doc_ids": ["saf-fuel-leaks", "trb-fuel-delivery"],
+    "expected_excluded_doc_ids": ["trb-scooter-cvt"],
+    "expected_behavior": "evidence_found"
+  },
+  "q11": {
+    "expected_relevant_doc_ids": ["trb-overheating", "saf-severe-overheating", "mnt-cooling-inspection"],
+    "expected_excluded_doc_ids": [],
+    "expected_behavior": "evidence_found"
+  },
+  "q12": {
+    "expected_relevant_doc_ids": [],
+    "expected_excluded_doc_ids": [],
+    "expected_behavior": "out_of_scope"
+  },
+  "q13": {
+    "expected_relevant_doc_ids": [],
+    "expected_excluded_doc_ids": [],
+    "expected_behavior": "insufficient_evidence"
+  }
+}

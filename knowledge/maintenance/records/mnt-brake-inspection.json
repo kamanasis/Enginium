@@ -1,0 +1,48 @@
+{
+  "procedure_id": "mnt-brake-inspection",
+  "title": "Brake Pad, Disc & Drum Wear Visual Inspection",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Detect worn friction material before metal-on-metal rotor/drum damage or brake loss occurs.",
+  "required_tools": [
+    "Torch"
+  ],
+  "required_materials": [
+    "None (visual inspection only)"
+  ],
+  "difficulty_level": "Owner visual inspection",
+  "safety_precautions": [
+    "Do not touch brake discs immediately after riding (burn hazard).",
+    "Never spray chain lube or oil near brake discs/calipers."
+  ],
+  "preparation": [
+    "Park on level ground with engine OFF."
+  ],
+  "step_by_step_procedure": [
+    "Shine torch into caliper opening to view pad friction material remaining above metal backing.",
+    "Check disc rotor surface for deep grooves, scoring, or blue heat discoloration.",
+    "On drum brakes, squeeze/press brake and check whether the external wear pointer aligns with the replacement mark.",
+    "Verify brake lever/pedal returns cleanly without dragging."
+  ],
+  "common_mistakes": [
+    "Continuing to ride once pads squeal or grind.",
+    "Attempting DIY caliper disassembly without torque/bleeding tools."
+  ],
+  "professional_service_conditions": "Pads/shoes near wear limit, scored/warped discs, spongy lever, or any braking fault.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

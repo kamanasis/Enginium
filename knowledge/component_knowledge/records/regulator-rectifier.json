@@ -1,0 +1,222 @@
+{
+  "component_id": "regulator-rectifier",
+  "component_name": "Voltage Regulator / Rectifier (RR Unit)",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Charging & Starting",
+  "general_mechanical_explanation": "Solid-state finned aluminum heatsink module converting alternating current (AC) from the stator to direct current (DC) and regulating charging voltage to 14.4V.",
+  "operating_principle": "Solid-state finned aluminum heatsink module converting alternating current (AC) from the stator to direct current (DC) and regulating charging voltage to 14.4V.",
+  "physical_location": "Frame-mounted finned unit under tank / side panel",
+  "related_components": [
+    "stator-magneto",
+    "battery",
+    "wiring-harness",
+    "headlight-assembly"
+  ],
+  "common_symptoms": [
+    "Blowing headlight bulbs repeatedly, boiling and overflowing battery acid, dead battery not charging.",
+    "Repeatedly discharged battery, flickering LED headlamp, MIL fault code.",
+    "Headlamp bulbs blowing frequently, battery bulging/leaking acid, or battery not charging at all.",
+    "Repeated dead battery, flickering lighting, overheated battery case.",
+    "Battery repeatedly flat, voltage instability across RPM.",
+    "Dead battery after short intervals, flickering headlamp."
+  ],
+  "inspection_guidance": [
+    "Connect digital multimeter DC Voltage probes directly to battery terminals (+ and -).",
+    "Note resting battery voltage (healthy: ~12.6V DC)."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Check regulated voltage at battery terminals every service.",
+    "required_tools": [
+      "Digital Multimeter",
+      "10mm Socket Wrench",
+      "Electrical Contact Cleaner"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Overcharging above 15.5V generates explosive hydrogen gas from lead-acid batteries and destroys digital instrument clusters.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Frame-mounted finned unit under tank / side panel",
+      "common_symptoms": "Blowing headlight bulbs repeatedly, boiling and overflowing battery acid, dead battery not charging.",
+      "inspection_guidance": [
+        "Connect digital multimeter DC Voltage probes directly to battery terminals (+ and -).",
+        "Note resting battery voltage (healthy: ~12.6V DC)."
+      ],
+      "maintenance_interval_catalogue": "Check regulated voltage at battery terminals every service.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Frame-mounted finned unit under tank / side panel",
+      "common_symptoms": "Repeatedly discharged battery, flickering LED headlamp, MIL fault code.",
+      "inspection_guidance": [
+        "Visually inspect the charging coupler and battery posts behind the front service cover.",
+        "Have charging output tested by an authorized technician if battery drains repeatedly."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Frame-mounted finned unit under tank / side panel",
+      "common_symptoms": "Headlamp bulbs blowing frequently, battery bulging/leaking acid, or battery not charging at all.",
+      "inspection_guidance": [
+        "Locate RR unit with aluminium cooling fins mounted under the fuel tank / right side panel.",
+        "Disconnect the multi-pin electrical coupler."
+      ],
+      "maintenance_interval_catalogue": "Test output voltage with multimeter across battery terminals at 4,000 RPM (must stay 14.0 - 14.6V).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Frame-mounted finned unit under tank / side panel",
+      "common_symptoms": "Repeated dead battery, flickering lighting, overheated battery case.",
+      "inspection_guidance": [
+        "Inspect RR wiring coupler for heat discoloration or corrosion.",
+        "Verify charging stability across battery terminals with a multimeter at steady idle/moderate revs."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Frame-mounted finned unit under tank / side panel",
+      "common_symptoms": "Battery repeatedly flat, voltage instability across RPM.",
+      "inspection_guidance": [
+        "Check RR plug housing for melted pins or corrosion and verify cooling airflow path."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Frame-mounted finned unit under tank / side panel",
+      "common_symptoms": "Dead battery after short intervals, flickering headlamp.",
+      "inspection_guidance": [
+        "Inspect RR connector plug visually for heat discoloration."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

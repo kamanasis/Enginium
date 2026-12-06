@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enginium Component Knowledge Record",
+  "type": "object",
+  "required": [
+    "component_id", "component_name", "applicable_models", "vehicle_types",
+    "system", "category", "general_mechanical_explanation", "vehicle_specific_facts",
+    "manufacturer_specific_specifications", "operating_principle", "physical_location",
+    "related_components", "common_symptoms", "inspection_guidance",
+    "maintenance_requirements", "safety_considerations", "safety_classification",
+    "source_references", "verification_status"
+  ],
+  "properties": {
+    "component_id": { "type": "string", "minLength": 1 },
+    "vehicle_types": { "type": "array", "items": { "type": "string", "enum": ["motorcycle", "scooter"] }, "minItems": 1 },
+    "safety_classification": { "type": "string", "enum": ["beginner", "intermediate", "professional", "critical_stop"] },
+    "verification_status": { "type": "string", "enum": ["verified", "enginium_catalogue", "pending_verification"] },
+    "source_references": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+  }
+}

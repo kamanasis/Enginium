@@ -1,0 +1,51 @@
+{
+  "procedure_id": "mnt-vehicle-storage",
+  "title": "Short- & Long-Term Two-Wheeler Storage Preparation",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Prevent battery sulfation, fuel gumming, tyre flat-spotting, and corrosion during parked storage.",
+  "required_tools": [
+    "Tyre pump",
+    "10mm wrench (if disconnecting battery)",
+    "Breathable bike cover"
+  ],
+  "required_materials": [
+    "Fresh fuel / stabilizer (per manual)",
+    "Chain lube (motorcycles)"
+  ],
+  "difficulty_level": "Basic maintenance",
+  "safety_precautions": [
+    "Never run the engine inside a closed garage (carbon monoxide hazard).",
+    "Keep fuel away from heaters or sparks."
+  ],
+  "preparation": [
+    "Wash and dry vehicle thoroughly before storage."
+  ],
+  "step_by_step_procedure": [
+    "Change engine oil if storage exceeds 1-2 months to remove acidic combustion byproducts.",
+    "Follow owner manual fuel-storage advice (carburetted bikes may require draining float bowl; EFI tanks are typically kept full with stabilizer).",
+    "Inflate tyres to recommended pressure and park on center stand if available.",
+    "Disconnect battery negative terminal (or attach smart maintainer) for storage > 2 weeks.",
+    "Cover with breathable cover indoors."
+  ],
+  "common_mistakes": [
+    "Starting the engine for 2 minutes every week without riding (creates moisture condensation in oil and exhaust)."
+  ],
+  "professional_service_conditions": "Recommissioning after 6+ months with stale fuel or seized brakes.",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

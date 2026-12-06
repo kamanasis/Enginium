@@ -1,0 +1,76 @@
+{
+  "component_id": "cdi-bcu",
+  "component_name": "Digital Microprocessor CDI / Body Control Unit (BCU)",
+  "applicable_models": [
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Ignition & Engine Management",
+  "general_mechanical_explanation": "Microprocessor controls digital twin-spark ignition mapping, auto-turn-off indicators, and electrical interlocks.",
+  "operating_principle": "Microprocessor controls digital twin-spark ignition mapping, auto-turn-off indicators, and electrical interlocks.",
+  "physical_location": "Protected electronics bay under seat / side panel",
+  "related_components": [
+    "ignition-coil",
+    "stator-magneto",
+    "spark-plug",
+    "wiring-harness"
+  ],
+  "common_symptoms": [
+    "No spark at both plugs despite good stator and coils; indicators not blinking; engine dying at exactly 4,000 RPM."
+  ],
+  "inspection_guidance": [
+    "Remove rider and pillion seats to access under-seat electronics tray.",
+    "Locate black sealed microprocessor CDI / BCU module."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect multi-pin waterproof coupler annually.",
+    "required_tools": [
+      "#2 Philips Screwdriver",
+      "Electrical Contact Cleaner Spray"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never jump-start a Pulsar directly from a running car alternator! The voltage spikes destroy the digital CDI unit.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Protected electronics bay under seat / side panel",
+      "common_symptoms": "No spark at both plugs despite good stator and coils; indicators not blinking; engine dying at exactly 4,000 RPM.",
+      "inspection_guidance": [
+        "Remove rider and pillion seats to access under-seat electronics tray.",
+        "Locate black sealed microprocessor CDI / BCU module."
+      ],
+      "maintenance_interval_catalogue": "Inspect multi-pin waterproof coupler annually.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,51 @@
+{
+  "procedure_id": "mnt-pre-ride-inspection",
+  "title": "Pre-Ride Visual & Safety Inspection",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Verify critical safety items (tyres, brakes, lights, fluids, controls) before riding.",
+  "required_tools": [
+    "Tyre pressure gauge (optional)",
+    "Torch"
+  ],
+  "required_materials": [
+    "None"
+  ],
+  "difficulty_level": "Owner visual inspection",
+  "safety_precautions": [
+    "Park on level ground with engine OFF.",
+    "Never ride if brakes feel soft, fuel leaks, or steering binds."
+  ],
+  "preparation": [
+    "Place vehicle on center stand or stable side stand on firm level ground."
+  ],
+  "step_by_step_procedure": [
+    "Check both tyres visually for pressure, cuts, or embedded nails.",
+    "Test front and rear brake levers/pedals for firm feel and proper return.",
+    "Turn key ON and test headlight, brake light, indicators, and horn.",
+    "Check throttle grip snaps back smoothly when released.",
+    "Look under vehicle for oil, fuel, or brake fluid drips.",
+    "On chain-drive motorcycles, glance at drive chain for severe sag or dryness."
+  ],
+  "common_mistakes": [
+    "Checking brake lights without testing both front lever and rear pedal switches.",
+    "Ignoring a slow tyre puncture before highway riding."
+  ],
+  "professional_service_conditions": "Any brake sponginess, active fluid leak, or steering binding.",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-diagnosis-rules"
+  ],
+  "verification_status": "enginium_catalogue"
+}

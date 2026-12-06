@@ -1,0 +1,107 @@
+{
+  "component_id": "rear-wheel",
+  "component_name": "10-Inch Rear Wheel Rim & 90/100-10 Tubeless Tyre",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "scooter",
+    "motorcycle"
+  ],
+  "system": "Rolling Stock & Hub Bearings",
+  "category": "Wheels & Tyres",
+  "subcategory": "Wheels & Tyres",
+  "general_mechanical_explanation": "Supports 65% of vehicle and pillion weight while transmitting engine torque to tarmac.",
+  "operating_principle": "Supports 65% of vehicle and pillion weight while transmitting engine torque to tarmac.",
+  "physical_location": "Rear swingarm / final-drive axle",
+  "related_components": [
+    "front-wheel",
+    "wheel-bearings",
+    "final-gearbox",
+    "rear-drum-brake",
+    "cush-drive",
+    "chain"
+  ],
+  "common_symptoms": [
+    "Rear tyre fish-tailing in corners, harsh bumpy ride, frequent punctures.",
+    "Rear end sliding out in wet corners, heavy sluggish handling when tyre pressure drops."
+  ],
+  "inspection_guidance": [
+    "Remove exhaust muffler to expose rear wheel hub.",
+    "Hold rear brake lever firmly, loosen central 24mm rear axle locknut."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Check cold pressure weekly (29 psi solo, 36 psi pillion); replace tyre at 20,000 - 25,000 km.",
+    "required_tools": [
+      "24mm Socket & Breaker Bar",
+      "14mm Socket",
+      "Tyre Pressure Gauge"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Never ride with less than 29 psi. Low rear tyre pressure causes rim bending and overheating tyre blowout.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Rear swingarm / final-drive axle",
+      "common_symptoms": "Rear tyre fish-tailing in corners, harsh bumpy ride, frequent punctures.",
+      "inspection_guidance": [
+        "Remove exhaust muffler to expose rear wheel hub.",
+        "Hold rear brake lever firmly, loosen central 24mm rear axle locknut."
+      ],
+      "maintenance_interval_catalogue": "Check cold pressure weekly (29 psi solo, 36 psi pillion); replace tyre at 20,000 - 25,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Rear swingarm / final-drive axle",
+      "common_symptoms": "Rear end sliding out in wet corners, heavy sluggish handling when tyre pressure drops.",
+      "inspection_guidance": [
+        "Place bike on center stand.",
+        "Loosen rear brake linkage wingnut and disconnect brake torque link arm."
+      ],
+      "maintenance_interval_catalogue": "Check pressure weekly (32 psi solo, 38 psi pillion); replace tyre at 20,000 - 25,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Cold Rear Pressure": "29 psi (Solo) / 36 psi (Pillion)"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Cold Rear Pressure": "32 psi (Solo) / 38 psi (Pillion)"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

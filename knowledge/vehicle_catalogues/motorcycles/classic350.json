@@ -1,0 +1,2170 @@
+{
+  "export_metadata": {
+    "export_version": "1.0.0",
+    "export_date": "2026-11-30",
+    "source_files": [
+      "frontend/src/data/vehicles.js",
+      "frontend/src/data/catalogueSchema.js",
+      "frontend/src/data/bikeParts.js"
+    ],
+    "source_schema_version": "phase-2-catalogue-schema",
+    "blueprint_model_id": "placeholder-bike-v3",
+    "provenance_type": "enginium_catalogue",
+    "source_references": [
+      "src-enginium-vehicles-catalogue",
+      "src-enginium-catalogue-schema",
+      "src-enginium-3d-parts-registry"
+    ]
+  },
+  "vehicle": {
+    "id": "classic350",
+    "name": "Royal Enfield Classic 350",
+    "make": "Royal Enfield",
+    "model": "Classic 350",
+    "type": "Motorcycle",
+    "engine": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+    "power": "20.2 BHP @ 6100 rpm",
+    "specs": {
+      "oilType": "15W-50 API SL (Semi Synthetic)",
+      "oilCapacity": "1.9 Litres",
+      "sparkPlugGap": "0.8 mm",
+      "tirePressureFront": "22 psi",
+      "tirePressureRear": "32 psi"
+    }
+  },
+  "parts": [
+    {
+      "id": "spark-plug",
+      "name": "Spark Plug (Bosch/NGK)",
+      "category": "Engine & Internals",
+      "icon": "Zap",
+      "image": "/images/parts/spark-plug.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Ignites the compressed fuel-air mixture in the 349cc J-Series combustion chamber.",
+      "failures": "Soot build-up, carbon coating, incorrect gap.",
+      "symptoms": "Starting lag, cold engine stalling, irregular heavy thumping.",
+      "interval": "Clean every 3,000 km, replace at 10,000 km.",
+      "cost": "₹180 - ₹250",
+      "difficulty": "Basic DIY",
+      "safety": "The Classic 350 cylinder head retains intense heat. Wait at least 1 hour after riding before touching.",
+      "diySteps": [
+        "Locate spark plug on the cylinder head and pull off the rubber HT boot.",
+        "Unscrew with a 16mm deep box spanner.",
+        "Clean carbon deposits with a brass wire brush and check gap (0.8 mm).",
+        "Thread by hand first before tightening firmly."
+      ],
+      "tools": [
+        "16mm Deep Box Spanner",
+        "Wire Brush",
+        "0.8mm Feeler Gauge"
+      ],
+      "subcategory": "Combustion Ignition Interface",
+      "description": "Ignites the compressed fuel-air mixture in the 349cc J-Series combustion chamber.",
+      "purpose": "Ignites the compressed fuel-air mixture in the 349cc J-Series combustion chamber.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head combustion chamber port",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "spark-plug",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Electrode Gap": "0.8 mm"
+      },
+      "inspectionSteps": [
+        "Locate spark plug on the cylinder head and pull off the rubber HT boot.",
+        "Unscrew with a 16mm deep box spanner."
+      ],
+      "requiredTools": [
+        "16mm Deep Box Spanner",
+        "Wire Brush",
+        "0.8mm Feeler Gauge"
+      ],
+      "safetyWarnings": "The Classic 350 cylinder head retains intense heat. Wait at least 1 hour after riding before touching.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Clean every 3,000 km, replace at 10,000 km.",
+      "estimatedCost": "₹180 - ₹250",
+      "relatedParts": [
+        "ignition-coil",
+        "air-filter",
+        "throttle-body",
+        "battery"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "engine-oil",
+      "name": "Engine Oil & Oil Filter",
+      "category": "Cooling & Lubrication",
+      "icon": "Droplet",
+      "image": "/images/parts/engine-oil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Lubricates the piston, counterbalance shaft, and wet clutch inside the J-Series sump.",
+      "failures": "Viscosity loss, filter clogging, sludge buildup.",
+      "symptoms": "Excessive engine heat, loud metallic tappet ticking, notchy gear shifts.",
+      "interval": "Replace oil & paper filter every 10,000 km.",
+      "cost": "₹1,200 - ₹1,500",
+      "difficulty": "Yellow",
+      "safety": "Hot engine oil causes severe burns; wear insulated gloves.",
+      "diySteps": [
+        "Warm engine for 3–5 minutes and park on center stand.",
+        "Drain sump oil into pan via lower drain bolt and strainer plate.",
+        "Replace paper cartridge oil filter behind the right cover bolts.",
+        "Refill with 1.9L of 15W-50 semi-synthetic oil and verify level in sight glass."
+      ],
+      "tools": [
+        "17mm Socket",
+        "8mm Allen Key",
+        "Drain Pan",
+        "Funnel"
+      ],
+      "subcategory": "Engine Lubrication",
+      "description": "Lubricates the piston, counterbalance shaft, and wet clutch inside the J-Series sump.",
+      "purpose": "Lubricates the piston, counterbalance shaft, and wet clutch inside the J-Series sump.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Engine crankcase sump & oil filter housing",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Oil Grade": "15W-50 API SL (Semi Synthetic)",
+        "Service Capacity": "1.9 Litres"
+      },
+      "inspectionSteps": [
+        "Warm engine for 3–5 minutes and park on center stand.",
+        "Drain sump oil into pan via lower drain bolt and strainer plate."
+      ],
+      "requiredTools": [
+        "17mm Socket",
+        "8mm Allen Key",
+        "Drain Pan",
+        "Funnel"
+      ],
+      "safetyWarnings": "Hot engine oil causes severe burns; wear insulated gloves.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Replace oil & paper filter every 10,000 km.",
+      "estimatedCost": "₹1,200 - ₹1,500",
+      "relatedParts": [
+        "piston-rings",
+        "clutch-assembly",
+        "valves-tappets"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cylinder-block",
+      "name": "J-Series 349cc Finned Cylinder Block",
+      "category": "Engine & Internals",
+      "icon": "Cpu",
+      "image": "/images/parts/cylinder-block.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Houses the long-stroke 349cc J-Series piston and sheds combustion heat through deep radial cooling fins.",
+      "failures": "Fin damage, base gasket weep, cylinder scoring.",
+      "symptoms": "Oil misting around cylinder base, compression loss, blue exhaust smoke.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Do not pressure-wash hot cooling fins; rapid thermal shock can distort alloy castings.",
+      "diySteps": [
+        "Inspect cooling fins and cylinder base gasket while engine is clean and dead cold.",
+        "Brush mud out from between cooling fins using a soft nylon brush.",
+        "Consult an authorized workshop if oil weeping persists around the base joint."
+      ],
+      "tools": [
+        "Nylon Fin Brush"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "Houses the long-stroke 349cc J-Series piston and sheds combustion heat through deep radial cooling fins.",
+      "purpose": "Houses the long-stroke 349cc J-Series piston and sheds combustion heat through deep radial cooling fins.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Center engine block above crankcase",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "cylinder-block",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect cooling fins and cylinder base gasket while engine is clean and dead cold.",
+        "Brush mud out from between cooling fins using a soft nylon brush."
+      ],
+      "requiredTools": [
+        "Nylon Fin Brush"
+      ],
+      "safetyWarnings": "Do not pressure-wash hot cooling fins; rapid thermal shock can distort alloy castings.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "piston-rings",
+        "valves-tappets",
+        "spark-plug",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "valves-tappets",
+      "name": "SOHC Valves & Rocker Assemblies",
+      "category": "Engine & Internals",
+      "icon": "Settings",
+      "image": "/images/parts/valves-tappets.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Meters fresh intake air-fuel charge and exhaust scavenging on the 349cc J-Series SOHC head.",
+      "failures": "Clearance drift, carbon buildup on valve seats.",
+      "symptoms": "Loud top-end ticking, hard hot starts, unstable idle.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Valve clearance checks require a completely cold engine and factory service manual tolerances.",
+      "diySteps": [
+        "Listen for abnormal top-end metallic clatter when the engine reaches normal temperature.",
+        "Schedule a cold valve-clearance inspection with an authorized technician at manual intervals."
+      ],
+      "tools": [
+        "Feeler Gauge Set (Service Manual Spec Required)"
+      ],
+      "subcategory": "Valvetrain & Timing",
+      "description": "Meters fresh intake air-fuel charge and exhaust scavenging on the 349cc J-Series SOHC head.",
+      "purpose": "Meters fresh intake air-fuel charge and exhaust scavenging on the 349cc J-Series SOHC head.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Upper cylinder head under rocker cover",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "valves-tappets",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Listen for abnormal top-end metallic clatter when the engine reaches normal temperature.",
+        "Schedule a cold valve-clearance inspection with an authorized technician at manual intervals."
+      ],
+      "requiredTools": [
+        "Feeler Gauge Set (Service Manual Spec Required)"
+      ],
+      "safetyWarnings": "Valve clearance checks require a completely cold engine and factory service manual tolerances.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "camshaft-timing",
+        "cylinder-block",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "fuel-tank",
+      "name": "Teardrop Steel Fuel Tank",
+      "category": "Fuel & Intake",
+      "icon": "Fuel",
+      "image": "/images/parts/fuel-tank.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Classic teardrop fuel reservoir housing the EFI fuel pump assembly.",
+      "failures": "Internal rust near filler neck, blocked breather drain, worn mounting dampers.",
+      "symptoms": "Fuel starvation on incline, tank vibration buzz at cruising RPM.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Keep sparks and open flames away whenever inspecting the filler neck or fuel lines.",
+      "diySteps": [
+        "Keep the water drain channel around the fuel filler neck clear of debris.",
+        "Check rubber mounting pads and tank fastener tightness before long rides."
+      ],
+      "tools": [
+        "Shop Rags",
+        "Basic Metric Sockets"
+      ],
+      "subcategory": "Fuel Storage & Supply",
+      "description": "Classic teardrop fuel reservoir housing the EFI fuel pump assembly.",
+      "purpose": "Classic teardrop fuel reservoir housing the EFI fuel pump assembly.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Upper main backbone above engine",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "fuel-tank",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Keep the water drain channel around the fuel filler neck clear of debris.",
+        "Check rubber mounting pads and tank fastener tightness before long rides."
+      ],
+      "requiredTools": [
+        "Shop Rags",
+        "Basic Metric Sockets"
+      ],
+      "safetyWarnings": "Keep sparks and open flames away whenever inspecting the filler neck or fuel lines.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "fuel-pump",
+        "throttle-body"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "exhaust-muffler",
+      "name": "Swept Header & Peashooter Silencer",
+      "category": "Exhaust System",
+      "icon": "Flame",
+      "image": "/images/parts/exhaust-muffler.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Routes exhaust gases from the 349cc cylinder port through the catalytic converter and signature peashooter silencer.",
+      "failures": "Header flange leak, loose heat shield fasteners, surface corrosion.",
+      "symptoms": "Deceleration popping, metallic buzz near footpeg, hissing exhaust leak.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Allow the exhaust header and silencer to cool completely before touching.",
+      "diySteps": [
+        "Check cylinder head exhaust collar and silencer clamp joints for black soot streaks.",
+        "Verify heat shield fasteners sit snug without missing washers."
+      ],
+      "tools": [
+        "Basic Metric Socket & Allen Key Set"
+      ],
+      "subcategory": "Header & Muffler",
+      "description": "Routes exhaust gases from the 349cc cylinder port through the catalytic converter and signature peashooter silencer.",
+      "purpose": "Routes exhaust gases from the 349cc cylinder port through the catalytic converter and signature peashooter silencer.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Cylinder head exhaust port along lower side frame",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check cylinder head exhaust collar and silencer clamp joints for black soot streaks.",
+        "Verify heat shield fasteners sit snug without missing washers."
+      ],
+      "requiredTools": [
+        "Basic Metric Socket & Allen Key Set"
+      ],
+      "safetyWarnings": "Allow the exhaust header and silencer to cool completely before touching.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "catalytic-converter",
+        "oxygen-sensor",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "air-filter",
+      "name": "Pleated Air Filter Element",
+      "category": "Fuel & Intake",
+      "icon": "Wind",
+      "image": "/images/parts/air-filter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Filters intake air behind the side utility cover before the EFI throttle body.",
+      "failures": "Dust choking, moisture saturation.",
+      "symptoms": "Drop in fuel economy, flat throttle response at highway speeds.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Do not wash dry OEM paper filter elements with petrol or water.",
+      "diySteps": [
+        "Open the side utility cover and inspect the airbox lid fasteners.",
+        "Check the filter element for heavy dust buildup or oil contamination and wipe the housing clean."
+      ],
+      "tools": [
+        "Phillips Screwdriver",
+        "Ignition Key"
+      ],
+      "subcategory": "Air Filtration",
+      "description": "Filters intake air behind the side utility cover before the EFI throttle body.",
+      "purpose": "Filters intake air behind the side utility cover before the EFI throttle body.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Airbox housing behind side utility panel",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "air-filter",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Open the side utility cover and inspect the airbox lid fasteners.",
+        "Check the filter element for heavy dust buildup or oil contamination and wipe the housing clean."
+      ],
+      "requiredTools": [
+        "Phillips Screwdriver",
+        "Ignition Key"
+      ],
+      "safetyWarnings": "Do not wash dry OEM paper filter elements with petrol or water.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "throttle-body",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "chain",
+      "name": "O-Ring Final Drive Chain & Sprockets",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/chain.jpg",
+      "imageCredit": "Wikimedia Commons / Ralf Roletschek",
+      "function": "Transfers power from the 5-speed gearbox to the rear wheel sprocket.",
+      "failures": "Dry O-rings, uneven tight spots, hooked rear sprocket teeth.",
+      "symptoms": "Snatchy throttle response, loud chain slap over bumps.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Keep fingers clear of rear sprocket; never spin wheel with engine in gear.",
+      "diySteps": [
+        "Support the Classic 350 upright in neutral.",
+        "Clean with an O-ring safe chain cleaner and wipe dry before applying chain lube.",
+        "Check chain slack and rear axle adjuster marks against the owner's manual."
+      ],
+      "tools": [
+        "Chain Brush",
+        "O-Ring Safe Chain Lube",
+        "Axle Wrench Set"
+      ],
+      "subcategory": "Final Chain Drive",
+      "description": "Transfers power from the 5-speed gearbox to the rear wheel sprocket.",
+      "purpose": "Transfers power from the 5-speed gearbox to the rear wheel sprocket.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left side running between front and rear sprockets",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "chain",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Support the Classic 350 upright in neutral.",
+        "Clean with an O-ring safe chain cleaner and wipe dry before applying chain lube."
+      ],
+      "requiredTools": [
+        "Chain Brush",
+        "O-Ring Safe Chain Lube",
+        "Axle Wrench Set"
+      ],
+      "safetyWarnings": "Keep fingers clear of rear sprocket; never spin wheel with engine in gear.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "gearbox",
+        "swingarm",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "clutch-assembly",
+      "name": "Wet Multi-Plate Clutch Assembly",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/clutch-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Couples engine torque smoothly through the 5-speed wet-sump gearbox.",
+      "failures": "Worn friction plates, fatigued springs, stretched clutch cable.",
+      "symptoms": "Engine RPM rising without matching acceleration, hard neutral selection.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Check clutch cable routing and lever free-play before suspecting internal plate wear.",
+      "diySteps": [
+        "Inspect the clutch lever pivot and cable sleeve for fraying or binding.",
+        "Confirm smooth clutch engagement and verify cable free-play against the owner's manual."
+      ],
+      "tools": [
+        "Cable Luber",
+        "Basic Open Wrenches"
+      ],
+      "subcategory": "Clutch System",
+      "description": "Couples engine torque smoothly through the 5-speed wet-sump gearbox.",
+      "purpose": "Couples engine torque smoothly through the 5-speed wet-sump gearbox.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Right crankcase clutch cover housing",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "clutch-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect the clutch lever pivot and cable sleeve for fraying or binding.",
+        "Confirm smooth clutch engagement and verify cable free-play against the owner's manual."
+      ],
+      "requiredTools": [
+        "Cable Luber",
+        "Basic Open Wrenches"
+      ],
+      "safetyWarnings": "Check clutch cable routing and lever free-play before suspecting internal plate wear.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-cable",
+        "gearbox",
+        "engine-oil",
+        "chain"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "front-brake-disc",
+      "name": "Disc Rotor & ABS Wheel-Speed Ring",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/front-brake-disc.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dissipates braking heat while providing wheel-speed reference pulses for ABS.",
+      "failures": "Warped rotor, fouled ABS tone sensor, moisture-contaminated brake fluid.",
+      "symptoms": "Pulsing brake lever, illuminated ABS warning lamp.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Brake components are safety-critical; keep pads and rotors strictly free of oil and chain lube.",
+      "diySteps": [
+        "Check brake fluid reservoir window level with bars centered.",
+        "Wipe ABS speed sensor wheel clean of metallic grit and road grime."
+      ],
+      "tools": [
+        "Brake Cleaner",
+        "Shop Rag"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "Dissipates braking heat while providing wheel-speed reference pulses for ABS.",
+      "purpose": "Dissipates braking heat while providing wheel-speed reference pulses for ABS.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front wheel hub & lower fork caliper bracket",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "front-brake-disc",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check brake fluid reservoir window level with bars centered.",
+        "Wipe ABS speed sensor wheel clean of metallic grit and road grime."
+      ],
+      "requiredTools": [
+        "Brake Cleaner",
+        "Shop Rag"
+      ],
+      "safetyWarnings": "Brake components are safety-critical; keep pads and rotors strictly free of oil and chain lube.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "brake-pads",
+        "front-tyre",
+        "telescopic-forks"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "brake-pads",
+      "name": "Hydraulic Caliper & Brake Pads",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/brake-pads.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Applies hydraulic clamping force across the brake rotors for controlled stopping.",
+      "failures": "Worn friction material, sticking caliper slider pins.",
+      "symptoms": "Metallic grinding sound when slowing, sluggish caliper release.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Pump the brake lever firmly until solid before riding after any caliper service.",
+      "diySteps": [
+        "Look inside the caliper bridge with a torch to inspect remaining pad material.",
+        "Inspect brake hose routing and banjo fittings for seepage."
+      ],
+      "tools": [
+        "Torch",
+        "Brake Cleaner"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "Applies hydraulic clamping force across the brake rotors for controlled stopping.",
+      "purpose": "Applies hydraulic clamping force across the brake rotors for controlled stopping.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front/rear hydraulic brake caliper body",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "brake-pads",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Look inside the caliper bridge with a torch to inspect remaining pad material.",
+        "Inspect brake hose routing and banjo fittings for seepage."
+      ],
+      "requiredTools": [
+        "Torch",
+        "Brake Cleaner"
+      ],
+      "safetyWarnings": "Pump the brake lever firmly until solid before riding after any caliper service.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-brake-disc",
+        "rear-brake-disc"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "telescopic-forks",
+      "name": "Telescopic Front Forks & Gaiters",
+      "category": "Suspension & Steering",
+      "icon": "Shield",
+      "image": "/images/parts/telescopic-forks.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Front hydraulic dampers with protective classic rubber fork gaiters.",
+      "failures": "Worn fork oil seal, pitted stanchion chrome, oxidized fork oil.",
+      "symptoms": "Oil rings running down fork legs, excessive front dive under braking.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Leaking fork oil dripping onto front brake parts causes sudden brake loss.",
+      "diySteps": [
+        "Check lower fork legs and rubber gaiter ends for oil film or grime streaks.",
+        "Inspect rubber boots for dry rot cracks."
+      ],
+      "tools": [
+        "Clean Microfiber Cloth"
+      ],
+      "subcategory": "Front Suspension",
+      "description": "Front hydraulic dampers with protective classic rubber fork gaiters.",
+      "purpose": "Front hydraulic dampers with protective classic rubber fork gaiters.",
+      "system": "Damping & Steering Geometry",
+      "location": "Front steering triple clamps to front axle",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "telescopic-forks",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check lower fork legs and rubber gaiter ends for oil film or grime streaks.",
+        "Inspect rubber boots for dry rot cracks."
+      ],
+      "requiredTools": [
+        "Clean Microfiber Cloth"
+      ],
+      "safetyWarnings": "Leaking fork oil dripping onto front brake parts causes sudden brake loss.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "steering-bearings",
+        "front-tyre",
+        "front-brake-disc",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-shock-absorbers",
+      "name": "Twin Preload-Adjustable Rear Shocks",
+      "category": "Suspension & Steering",
+      "icon": "Shield",
+      "image": "/images/parts/rear-shock-absorbers.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual rear coil-over spring shocks supporting solo or pillion touring loads.",
+      "failures": "Leaking damper seal, uneven left/right preload settings.",
+      "symptoms": "Bouncy rear rebound over bumps, harsh bottoming with pillion.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Always match left and right shock preload notches symmetrically.",
+      "diySteps": [
+        "Verify both left and right preload collars are set to the same notch.",
+        "Inspect the damper shafts for oil leaks or dust-seal damage."
+      ],
+      "tools": [
+        "OE C-Spanner Tool"
+      ],
+      "subcategory": "Rear Suspension & Swingarm",
+      "description": "Dual rear coil-over spring shocks supporting solo or pillion touring loads.",
+      "purpose": "Dual rear coil-over spring shocks supporting solo or pillion touring loads.",
+      "system": "Damping & Steering Geometry",
+      "location": "Twin dampers between swingarm and rear sub-frame",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "rear-shock-absorbers",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Verify both left and right preload collars are set to the same notch.",
+        "Inspect the damper shafts for oil leaks or dust-seal damage."
+      ],
+      "requiredTools": [
+        "OE C-Spanner Tool"
+      ],
+      "safetyWarnings": "Always match left and right shock preload notches symmetrically.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "swingarm",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "front-tyre",
+      "name": "Front Wheel & Tyre Assembly",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/front-tyre.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Provides steering stability, directional grip, and road impact absorption.",
+      "failures": "Loose wire spokes (on spoked trims), puncture, uneven tread wear.",
+      "symptoms": "Handlebar wobble at cruising speed, uneven steering feedback.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Verify exact tyre size and tube/tubeless type printed on sidewall before repair.",
+      "diySteps": [
+        "Check cold front tyre pressure (22 psi reference) and inspect tread depth.",
+        "Check wire spokes on spoked trims for loose fasteners."
+      ],
+      "tools": [
+        "Tyre Pressure Gauge"
+      ],
+      "subcategory": "Wheels & Tyres",
+      "description": "Provides steering stability, directional grip, and road impact absorption.",
+      "purpose": "Provides steering stability, directional grip, and road impact absorption.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Front axle between telescopic fork lowers",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "front-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Front Pressure": "22 psi"
+      },
+      "inspectionSteps": [
+        "Check cold front tyre pressure (22 psi reference) and inspect tread depth.",
+        "Check wire spokes on spoked trims for loose fasteners."
+      ],
+      "requiredTools": [
+        "Tyre Pressure Gauge"
+      ],
+      "safetyWarnings": "Verify exact tyre size and tube/tubeless type printed on sidewall before repair.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "rear-tyre",
+        "wheel-bearings",
+        "front-brake-disc",
+        "telescopic-forks"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "headlight-assembly",
+      "name": "Casquette Nacelle Headlamp & Pilot Lamps",
+      "category": "Electrical & Ignition",
+      "icon": "Zap",
+      "image": "/images/parts/headlight-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Signature headlamp nacelle housing main beam optics and pilot position lamps.",
+      "failures": "Blown filament, loose earth ground, moisture inside housing.",
+      "symptoms": "High/low beam failure, flickering beam over rough roads.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Avoid touching halogen bulb glass with bare fingers during bulb replacement.",
+      "diySteps": [
+        "Confirm low beam, high beam, and pilot lamps switch cleanly.",
+        "Check headlamp bezel and nacelle fasteners for vibration looseness."
+      ],
+      "tools": [
+        "Phillips Screwdriver"
+      ],
+      "subcategory": "Lighting",
+      "description": "Signature headlamp nacelle housing main beam optics and pilot position lamps.",
+      "purpose": "Signature headlamp nacelle housing main beam optics and pilot position lamps.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Front fork stays / nacelle or front cowl",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "headlight-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Confirm low beam, high beam, and pilot lamps switch cleanly.",
+        "Check headlamp bezel and nacelle fasteners for vibration looseness."
+      ],
+      "requiredTools": [
+        "Phillips Screwdriver"
+      ],
+      "safetyWarnings": "Avoid touching halogen bulb glass with bare fingers during bulb replacement.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "wiring-harness",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "battery",
+      "name": "12V Battery & Side Utility Wiring",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/battery.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Powers the electric starter motor, EFI fuel pump, ABS unit, and lighting.",
+      "failures": "Sulfated cells, loose terminal bolts, corroded connectors.",
+      "symptoms": "Starter solenoid clicking, ABS lamp flickering during cranking.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Always disconnect the negative (-) terminal before the positive (+) terminal.",
+      "diySteps": [
+        "Inspect battery terminals behind the utility panel for tightness and white corrosion.",
+        "Verify terminal protective boots sit securely over positive posts."
+      ],
+      "tools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Powers the electric starter motor, EFI fuel pump, ABS unit, and lighting.",
+      "purpose": "Powers the electric starter motor, EFI fuel pump, ABS unit, and lighting.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Battery tray behind side panel or under-seat/front bay",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "battery",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect battery terminals behind the utility panel for tightness and white corrosion.",
+        "Verify terminal protective boots sit securely over positive posts."
+      ],
+      "requiredTools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Always disconnect the negative (-) terminal before the positive (+) terminal.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stator-magneto",
+        "regulator-rectifier",
+        "starter-motor",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "main-chassis",
+      "name": "Twin-Downtube Cradle Chassis & Valanced Fenders",
+      "category": "Frame & Body",
+      "icon": "Shield",
+      "image": "/images/parts/main-chassis.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Twin-downtube spine frame supporting powertrain, valanced metal fenders, and center stand.",
+      "failures": "Loose fender stay bolts, fatigued center stand return spring.",
+      "symptoms": "Metallic buzz from mudguard stays or footpeg brackets.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never ride with cracked frame mounts or loose shock mounting bolts.",
+      "diySteps": [
+        "Visually check mudguard stays, footpeg mounts, and center stand pivot lubrication.",
+        "Touch up stone chips under lower frame tubes to inhibit corrosion."
+      ],
+      "tools": [
+        "Basic Metric Wrenches"
+      ],
+      "subcategory": "Chassis & Bodywork",
+      "description": "Twin-downtube spine frame supporting powertrain, valanced metal fenders, and center stand.",
+      "purpose": "Twin-downtube spine frame supporting powertrain, valanced metal fenders, and center stand.",
+      "system": "Chassis & Bodywork",
+      "location": "Central structural frame connecting headstock to sub-frame",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "main-chassis",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Visually check mudguard stays, footpeg mounts, and center stand pivot lubrication.",
+        "Touch up stone chips under lower frame tubes to inhibit corrosion."
+      ],
+      "requiredTools": [
+        "Basic Metric Wrenches"
+      ],
+      "safetyWarnings": "Never ride with cracked frame mounts or loose shock mounting bolts.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stands-footpegs",
+        "swingarm",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "piston-rings",
+      "name": "349cc J-Series Piston & Ring Set",
+      "category": "Engine & Internals",
+      "subcategory": "J-Series Top End",
+      "icon": "Cpu",
+      "image": "/images/parts/piston-rings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Compression and oil-control piston ring assembly sealing the 349cc J-Series combustion chamber.",
+      "failures": "Ring end-gap wear, carbon-stuck oil scraper ring, skirt scuffing.",
+      "symptoms": "Blue exhaust smoke on startup or acceleration, rising oil consumption, low compression.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Top-end overhaul requires clean dust-free assembly and manufacturer ring orientation tolerances.",
+      "diySteps": [
+        "Monitor crankcase oil consumption between checks and note any blue exhaust haze.",
+        "Have an authorized technician check cylinder compression if power drops noticeably."
+      ],
+      "tools": [
+        "Compression Tester (Workshop)"
+      ],
+      "description": "Compression and oil-control piston ring assembly sealing the 349cc J-Series combustion chamber.",
+      "purpose": "Compression and oil-control piston ring assembly sealing the 349cc J-Series combustion chamber.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Inside cylinder barrel bore",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Monitor crankcase oil consumption between checks and note any blue exhaust haze.",
+        "Have an authorized technician check cylinder compression if power drops noticeably."
+      ],
+      "requiredTools": [
+        "Compression Tester (Workshop)"
+      ],
+      "safetyWarnings": "Top-end overhaul requires clean dust-free assembly and manufacturer ring orientation tolerances.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "cylinder-block",
+        "valves-tappets",
+        "engine-oil",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "camshaft-timing",
+      "name": "SOHC Camshaft, Timing Chain & Tensioner",
+      "category": "Engine & Internals",
+      "subcategory": "Valvetrain & Timing",
+      "icon": "Settings",
+      "image": "/images/parts/camshaft-timing.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Single overhead camshaft driven by a silent timing chain and automatic tensioner (distinct from older pushrod UCE models).",
+      "failures": "Tensioner spring fatigue, stretched cam chain links, cam lobe pitting.",
+      "symptoms": "Persistent metallic timing-chain rattle that scales with engine RPM.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never rotate the crankshaft with a loose timing tensioner without re-verifying TDC cam timing marks.",
+      "diySteps": [
+        "Listen carefully near the cylinder barrel timing side at warm idle for rhythmic chain slap.",
+        "Schedule cam chain tensioner inspection with a qualified mechanic if rattling persists."
+      ],
+      "tools": [
+        "Metric Sockets",
+        "Service Manual Required"
+      ],
+      "description": "Single overhead camshaft driven by a silent timing chain and automatic tensioner (distinct from older pushrod UCE models).",
+      "purpose": "Single overhead camshaft driven by a silent timing chain and automatic tensioner (distinct from older pushrod UCE models).",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head top end and timing side cavity",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "camshaft-timing",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Listen carefully near the cylinder barrel timing side at warm idle for rhythmic chain slap.",
+        "Schedule cam chain tensioner inspection with a qualified mechanic if rattling persists."
+      ],
+      "requiredTools": [
+        "Metric Sockets",
+        "Service Manual Required"
+      ],
+      "safetyWarnings": "Never rotate the crankshaft with a loose timing tensioner without re-verifying TDC cam timing marks.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "valves-tappets",
+        "crankshaft",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "crankshaft",
+      "name": "Forged Crankshaft & Primary Balancer Shaft",
+      "category": "Engine & Internals",
+      "subcategory": "J-Series Bottom End",
+      "icon": "Activity",
+      "image": "/images/parts/crankshaft.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Counterbalanced crankshaft pairing with an internal primary balancer shaft to quell single-cylinder J-Series vibrations.",
+      "failures": "Big-end bearing wear, main bearing rumble, sheared woodruff key.",
+      "symptoms": "Deep bottom-end rumble under load, sudden harsh handlebar/footpeg vibration.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Bottom-end service requires full crankcase splitting and press tooling by a qualified technician.",
+      "diySteps": [
+        "Note any unusual low-frequency knocking under hard acceleration and inspect sump drain oil for metallic glitter."
+      ],
+      "tools": [
+        "Drain Pan",
+        "Qualified Workshop Tooling"
+      ],
+      "description": "Counterbalanced crankshaft pairing with an internal primary balancer shaft to quell single-cylinder J-Series vibrations.",
+      "purpose": "Counterbalanced crankshaft pairing with an internal primary balancer shaft to quell single-cylinder J-Series vibrations.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Lower crankcase split assembly",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "crankshaft",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Note any unusual low-frequency knocking under hard acceleration and inspect sump drain oil for metallic glitter."
+      ],
+      "requiredTools": [
+        "Drain Pan",
+        "Qualified Workshop Tooling"
+      ],
+      "safetyWarnings": "Bottom-end service requires full crankcase splitting and press tooling by a qualified technician.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "piston-rings",
+        "camshaft-timing",
+        "gearbox",
+        "clutch-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "throttle-body",
+      "name": "Electronic Fuel Injection (EFI) Throttle Body",
+      "category": "Fuel & Intake",
+      "subcategory": "Closed-Loop EFI",
+      "icon": "Fuel",
+      "image": null,
+      "function": "Electronically controlled air butterfly, TPS sensor, and solenoid injector metering fuel for the 349cc J-Series engine.",
+      "failures": "Carbon buildup around butterfly throat, dirty idle stepper passage, loose intake boot.",
+      "symptoms": "Erratic idle hunting, stalling when pulling in the clutch, flat throttle response.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Do not force the throttle butterfly plate or spray harsh solvents directly into TPS electronic sensors.",
+      "diySteps": [
+        "Inspect intake rubber manifold boots for cracks or loose clamps.",
+        "Verify throttle cables operate smoothly without binding near the steering head."
+      ],
+      "tools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "description": "Electronically controlled air butterfly, TPS sensor, and solenoid injector metering fuel for the 349cc J-Series engine.",
+      "purpose": "Electronically controlled air butterfly, TPS sensor, and solenoid injector metering fuel for the 349cc J-Series engine.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Intake manifold downstream of airbox",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "carburetor",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect intake rubber manifold boots for cracks or loose clamps.",
+        "Verify throttle cables operate smoothly without binding near the steering head."
+      ],
+      "requiredTools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "safetyWarnings": "Do not force the throttle butterfly plate or spray harsh solvents directly into TPS electronic sensors.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "air-filter",
+        "fuel-pump",
+        "ecu-module",
+        "oxygen-sensor"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "fuel-pump",
+      "name": "Submerged In-Tank EFI Fuel Pump",
+      "category": "Fuel & Intake",
+      "subcategory": "Fuel Storage & Supply",
+      "icon": "Fuel",
+      "image": null,
+      "function": "Electric fuel pump assembly inside the fuel tank feeding pressurized petrol to the EFI injector.",
+      "failures": "Clogged suction strainer from tank sediment, pump overheating when run dry repeatedly.",
+      "symptoms": "No priming hum when turning ignition ON, fuel starvation on long climbs.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Depressurize the fuel line safely and keep all sparks and flames away before servicing tank fittings.",
+      "diySteps": [
+        "Listen briefly for the electric pump priming hum when turning the ignition switch ON.",
+        "Avoid running the tank chronically near empty so the submerged pump stays cooled."
+      ],
+      "tools": [
+        "Clean Shop Rags",
+        "Safety Glasses"
+      ],
+      "description": "Electric fuel pump assembly inside the fuel tank feeding pressurized petrol to the EFI injector.",
+      "purpose": "Electric fuel pump assembly inside the fuel tank feeding pressurized petrol to the EFI injector.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Submerged inside fuel tank lower assembly",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "fuel-cock",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Listen briefly for the electric pump priming hum when turning the ignition switch ON.",
+        "Avoid running the tank chronically near empty so the submerged pump stays cooled."
+      ],
+      "requiredTools": [
+        "Clean Shop Rags",
+        "Safety Glasses"
+      ],
+      "safetyWarnings": "Depressurize the fuel line safely and keep all sparks and flames away before servicing tank fittings.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "fuel-tank",
+        "throttle-body",
+        "ecu-module",
+        "battery"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "oxygen-sensor",
+      "name": "Closed-Loop Exhaust Oxygen (Lambda) Sensor",
+      "category": "Exhaust System",
+      "subcategory": "Emissions & Lambda Control",
+      "icon": "Cpu",
+      "image": null,
+      "function": "Monitors exhaust oxygen levels so the ECU trims air-fuel injection cleanly across altitudes and temperatures.",
+      "failures": "Soot fouling, damaged lead wiring near lower header, thermal shock.",
+      "symptoms": "MIL engine warning lamp glowing, poor fuel economy, sooty exhaust tip.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Never clean an O2 sensor element with carb cleaner or wire brushes; wait until the exhaust is cold.",
+      "diySteps": [
+        "Trace the O2 sensor lead along the front frame downtube for melted sheath or loose coupler pins.",
+        "Inspect MIL status at ignition key-on."
+      ],
+      "tools": [
+        "Flashlight"
+      ],
+      "description": "Monitors exhaust oxygen levels so the ECU trims air-fuel injection cleanly across altitudes and temperatures.",
+      "purpose": "Monitors exhaust oxygen levels so the ECU trims air-fuel injection cleanly across altitudes and temperatures.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Threaded bung on exhaust header pipe",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Trace the O2 sensor lead along the front frame downtube for melted sheath or loose coupler pins.",
+        "Inspect MIL status at ignition key-on."
+      ],
+      "requiredTools": [
+        "Flashlight"
+      ],
+      "safetyWarnings": "Never clean an O2 sensor element with carb cleaner or wire brushes; wait until the exhaust is cold.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "exhaust-muffler",
+        "catalytic-converter",
+        "throttle-body",
+        "ecu-module"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "catalytic-converter",
+      "name": "Exhaust Catalytic Converter Assembly",
+      "category": "Exhaust System",
+      "subcategory": "Emissions & Lambda Control",
+      "icon": "Flame",
+      "image": "/images/parts/catalytic-converter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Honeycomb exhaust catalyst reducing regulated emissions inside the J-Series exhaust assembly.",
+      "failures": "Internal substrate rattle, soot restriction from prolonged misfire.",
+      "symptoms": "Metallic buzz inside lower mid-pipe, muffled top-end power.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Use only unleaded fuel and fix engine misfires promptly to avoid overheating the catalyst core.",
+      "diySteps": [
+        "Tap the cold exhaust mid-pipe gently by hand to listen for loose internal baffle/substrate rattle.",
+        "Check exhaust mounting hanger brackets for cracks."
+      ],
+      "tools": [
+        "Gloves"
+      ],
+      "description": "Honeycomb exhaust catalyst reducing regulated emissions inside the J-Series exhaust assembly.",
+      "purpose": "Honeycomb exhaust catalyst reducing regulated emissions inside the J-Series exhaust assembly.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Mid-pipe header chamber ahead of silencer",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Tap the cold exhaust mid-pipe gently by hand to listen for loose internal baffle/substrate rattle.",
+        "Check exhaust mounting hanger brackets for cracks."
+      ],
+      "requiredTools": [
+        "Gloves"
+      ],
+      "safetyWarnings": "Use only unleaded fuel and fix engine misfires promptly to avoid overheating the catalyst core.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "exhaust-muffler",
+        "oxygen-sensor"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "gearbox",
+      "name": "5-Speed Constant-Mesh Gearbox",
+      "category": "Clutch & Transmission",
+      "subcategory": "Gearbox & Reduction",
+      "icon": "Settings",
+      "image": "/images/parts/gearbox.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Integrated 5-speed constant-mesh transmission built into the J-Series unit-construction crankcase.",
+      "failures": "Bent selector fork, worn shift dogs, false neutrals due to poor clutch adjustment.",
+      "symptoms": "Gear popping out under load, stubborn neutral selection at stops.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Always rule out clutch cable adjustment and low/aged engine oil before diagnosing internal gearbox wear.",
+      "diySteps": [
+        "Check gear shift lever pinch bolt tightness on the spline shaft.",
+        "Keep fresh 15W-50 JASO-rated oil at the sight-glass mark for crisp gear shifting."
+      ],
+      "tools": [
+        "Basic Metric Wrenches"
+      ],
+      "description": "Integrated 5-speed constant-mesh transmission built into the J-Series unit-construction crankcase.",
+      "purpose": "Integrated 5-speed constant-mesh transmission built into the J-Series unit-construction crankcase.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear crankcase transmission cavity",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "gearbox",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check gear shift lever pinch bolt tightness on the spline shaft.",
+        "Keep fresh 15W-50 JASO-rated oil at the sight-glass mark for crisp gear shifting."
+      ],
+      "requiredTools": [
+        "Basic Metric Wrenches"
+      ],
+      "safetyWarnings": "Always rule out clutch cable adjustment and low/aged engine oil before diagnosing internal gearbox wear.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "chain",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "clutch-cable",
+      "name": "Clutch Control Cable & Perch Adjuster",
+      "category": "Clutch & Transmission",
+      "subcategory": "Clutch System",
+      "icon": "RefreshCw",
+      "image": "/images/parts/clutch-cable.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Transmits left-hand clutch lever pull smoothly to the crankcase clutch release arm.",
+      "failures": "Frayed inner strands at lever barrel, corroded outer sleeve, zero free-play.",
+      "symptoms": "Heavy stiff clutch pull, clutch dragging in 1st gear, creaking lever motion.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Replace any cable with broken wire strands immediately; maintain lever free-play per manual.",
+      "diySteps": [
+        "Pull back the rubber perch boot and inspect the inner wire around the lever barrel.",
+        "Turn the handlebar knurled adjuster gently to maintain clean free-play."
+      ],
+      "tools": [
+        "Open Wrenches",
+        "Cable Luber"
+      ],
+      "description": "Transmits left-hand clutch lever pull smoothly to the crankcase clutch release arm.",
+      "purpose": "Transmits left-hand clutch lever pull smoothly to the crankcase clutch release arm.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left handlebar perch routed to crankcase release arm",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "clutch-cable",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Pull back the rubber perch boot and inspect the inner wire around the lever barrel.",
+        "Turn the handlebar knurled adjuster gently to maintain clean free-play."
+      ],
+      "requiredTools": [
+        "Open Wrenches",
+        "Cable Luber"
+      ],
+      "safetyWarnings": "Replace any cable with broken wire strands immediately; maintain lever free-play per manual.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "switchgear-throttle",
+        "gearbox"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-brake-disc",
+      "name": "Rear Brake Assembly (Dual-Channel Disc / Single-Channel Drum)",
+      "category": "Braking System",
+      "subcategory": "ABS & Rear Braking",
+      "vehicleCompatibility": "Dual-Channel ABS trims fit a rear hydraulic disc and ABS tone ring; Single-Channel ABS trims (Redditch/Signals depending on variant) fit a rear drum brake",
+      "icon": "Disc",
+      "image": null,
+      "function": "Slows the rear wheel proportionally via hydraulic rear disc caliper (Dual-Channel ABS) or mechanical drum assembly (Single-Channel trim).",
+      "failures": "Worn pads/shoes, contaminated brake fluid, dirty rear ABS wheel-speed ring.",
+      "symptoms": "Reduced rear stopping power, squealing brake pedal, illuminated ABS indicator.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Rear braking systems are safety-critical; inspect fluid/linkage cleanly and consult a qualified mechanic before caliper/drum overhaul.",
+      "diySteps": [
+        "Inspect rear brake fluid reservoir window (on disc models) or backing-plate wear arrow (on drum models).",
+        "Keep chain lube spray completely away from rear disc/caliper surfaces."
+      ],
+      "tools": [
+        "Brake Cleaner (Disc trims)",
+        "Flashlight"
+      ],
+      "description": "Slows the rear wheel proportionally via hydraulic rear disc caliper (Dual-Channel ABS) or mechanical drum assembly (Single-Channel trim).",
+      "purpose": "Slows the rear wheel proportionally via hydraulic rear disc caliper (Dual-Channel ABS) or mechanical drum assembly (Single-Channel trim).",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Rear wheel hub & swingarm caliper carrier",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect rear brake fluid reservoir window (on disc models) or backing-plate wear arrow (on drum models).",
+        "Keep chain lube spray completely away from rear disc/caliper surfaces."
+      ],
+      "requiredTools": [
+        "Brake Cleaner (Disc trims)",
+        "Flashlight"
+      ],
+      "safetyWarnings": "Rear braking systems are safety-critical; inspect fluid/linkage cleanly and consult a qualified mechanic before caliper/drum overhaul.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "brake-pads",
+        "rear-tyre",
+        "swingarm"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-tyre",
+      "name": "Rear Wheel & Tyre Assembly (32 psi Reference)",
+      "category": "Wheels & Tyres",
+      "subcategory": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/rear-tyre.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Transmits torque and supports solo/pillion touring load (spoked tube-type or alloy tubeless depending on Classic 350 variant).",
+      "failures": "Squared-off center tread, loose wire spokes (spoked trims), low inflation pressure.",
+      "symptoms": "Wandering rear feel in corners, punctures, vibration.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Match replacement tubes/valves strictly to your variant rim type (spoked tube-type vs cast alloy tubeless).",
+      "diySteps": [
+        "Check cold rear tyre pressure (32 psi reference in vehicle profile) weekly with a reliable gauge.",
+        "Inspect tread wear indicators and embedded nails/stones across the carcass."
+      ],
+      "tools": [
+        "Tyre Pressure Gauge"
+      ],
+      "description": "Transmits torque and supports solo/pillion touring load (spoked tube-type or alloy tubeless depending on Classic 350 variant).",
+      "purpose": "Transmits torque and supports solo/pillion touring load (spoked tube-type or alloy tubeless depending on Classic 350 variant).",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Rear swingarm / final-drive axle",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "rear-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Rear Pressure": "32 psi"
+      },
+      "inspectionSteps": [
+        "Check cold rear tyre pressure (32 psi reference in vehicle profile) weekly with a reliable gauge.",
+        "Inspect tread wear indicators and embedded nails/stones across the carcass."
+      ],
+      "requiredTools": [
+        "Tyre Pressure Gauge"
+      ],
+      "safetyWarnings": "Match replacement tubes/valves strictly to your variant rim type (spoked tube-type vs cast alloy tubeless).",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-tyre",
+        "wheel-bearings",
+        "chain",
+        "rear-brake-disc"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "wheel-bearings",
+      "name": "Sealed Front & Rear Wheel Bearings",
+      "category": "Wheels & Tyres",
+      "subcategory": "Hub Bearings",
+      "icon": "CircleDot",
+      "image": "/images/parts/wheel-bearings.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Sealed deep-groove ball bearings carrying radial and lateral wheel loads smoothly on front and rear axles.",
+      "failures": "Monsoon water contamination past hub dust seals, rough pitted bearing races.",
+      "symptoms": "Hum or grinding from hubs while coasting, perceptible side-to-side wheel play.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Avoid blasting high-pressure water directly at axle hub dust seals; replace worn bearings promptly.",
+      "diySteps": [
+        "Support each wheel clear of the ground and rock at 12 and 6 o'clock to check for hub play.",
+        "Spin wheel freely in neutral and listen for gritty bearing noise."
+      ],
+      "tools": [
+        "Center Stand / Support"
+      ],
+      "description": "Sealed deep-groove ball bearings carrying radial and lateral wheel loads smoothly on front and rear axles.",
+      "purpose": "Sealed deep-groove ball bearings carrying radial and lateral wheel loads smoothly on front and rear axles.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Pressed inside front and rear wheel hub bores",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Support each wheel clear of the ground and rock at 12 and 6 o'clock to check for hub play.",
+        "Spin wheel freely in neutral and listen for gritty bearing noise."
+      ],
+      "requiredTools": [
+        "Center Stand / Support"
+      ],
+      "safetyWarnings": "Avoid blasting high-pressure water directly at axle hub dust seals; replace worn bearings promptly.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-tyre",
+        "rear-tyre",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "swingarm",
+      "name": "Box-Section Swingarm & Pivot Assembly",
+      "category": "Suspension & Steering",
+      "subcategory": "Rear Suspension & Swingarm",
+      "icon": "Shield",
+      "image": "/images/parts/swingarm.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Pivoting rear steel swingarm carrying rear wheel, axle chain adjusters, and twin shock mounts.",
+      "failures": "Dry pivot bushes, seized axle adjusters, worn chain slider buffer.",
+      "symptoms": "Rear-end vague tracking in corners, clunking over sharp bumps.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Ensure both axle chain adjusters sit identically before torquing the rear axle nut per manual.",
+      "diySteps": [
+        "Check the rubber chain slider pad mounted at the front of the swingarm for wear.",
+        "Check lateral swingarm play while rear wheel is raised."
+      ],
+      "tools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "description": "Pivoting rear steel swingarm carrying rear wheel, axle chain adjusters, and twin shock mounts.",
+      "purpose": "Pivoting rear steel swingarm carrying rear wheel, axle chain adjusters, and twin shock mounts.",
+      "system": "Damping & Steering Geometry",
+      "location": "Pivots behind engine crankcase to rear axle",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "swingarm",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check the rubber chain slider pad mounted at the front of the swingarm for wear.",
+        "Check lateral swingarm play while rear wheel is raised."
+      ],
+      "requiredTools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "safetyWarnings": "Ensure both axle chain adjusters sit identically before torquing the rear axle nut per manual.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "rear-shock-absorbers",
+        "chain",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "steering-bearings",
+      "name": "Steering Head Stem Bearings",
+      "category": "Suspension & Steering",
+      "subcategory": "Steering Head",
+      "icon": "CircleDot",
+      "image": "/images/parts/steering-bearings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Upper and lower headstock bearings guiding smooth handlebar steering lock-to-lock.",
+      "failures": "Brinelled center notch from pothole impacts, dry bearing grease, loose stem nut.",
+      "symptoms": "Clunk under front braking, bike resisting gentle lean transitions around straight-ahead.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Improper steering stem torque causes binding or high-speed wobble; have a qualified technician service stem races.",
+      "diySteps": [
+        "Raise front wheel clear of ground and sweep bars gently from lock to lock feeling for a center detent.",
+        "Hold front brake and rock forks fore/aft to feel for headstock knock."
+      ],
+      "tools": [
+        "Front Lift / Support"
+      ],
+      "description": "Upper and lower headstock bearings guiding smooth handlebar steering lock-to-lock.",
+      "purpose": "Upper and lower headstock bearings guiding smooth handlebar steering lock-to-lock.",
+      "system": "Damping & Steering Geometry",
+      "location": "Frame headstock steering stem column",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Raise front wheel clear of ground and sweep bars gently from lock to lock feeling for a center detent.",
+        "Hold front brake and rock forks fore/aft to feel for headstock knock."
+      ],
+      "requiredTools": [
+        "Front Lift / Support"
+      ],
+      "safetyWarnings": "Improper steering stem torque causes binding or high-speed wobble; have a qualified technician service stem races.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "telescopic-forks",
+        "switchgear-throttle",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "stator-magneto",
+      "name": "AC Magneto Stator & Crank Position Sensor",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "Zap",
+      "image": "/images/parts/stator-magneto.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Generates AC electrical power for the charging circuit and provides crank timing pulses to the ECU.",
+      "failures": "Burnt stator windings, cracked insulation grommet leaking crankcase oil.",
+      "symptoms": "Battery discharging despite riding, erratic ignition cutout when hot.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Inspect generator cover oil seals and wiring grommets cleanly; stator replacement requires rotor puller tools.",
+      "diySteps": [
+        "Check the wiring grommet exiting the left crankcase cover for oil seepage or chafing."
+      ],
+      "tools": [
+        "Multimeter"
+      ],
+      "description": "Generates AC electrical power for the charging circuit and provides crank timing pulses to the ECU.",
+      "purpose": "Generates AC electrical power for the charging circuit and provides crank timing pulses to the ECU.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Left crankcase generator cover around flywheel",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "stator-magneto",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check the wiring grommet exiting the left crankcase cover for oil seepage or chafing."
+      ],
+      "requiredTools": [
+        "Multimeter"
+      ],
+      "safetyWarnings": "Inspect generator cover oil seals and wiring grommets cleanly; stator replacement requires rotor puller tools.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "regulator-rectifier",
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "regulator-rectifier",
+      "name": "Voltage Regulator / Rectifier (RR Unit)",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/regulator-rectifier.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Rectifies alternator AC output to regulated DC to charge the 12V battery and supply EFI/ABS loads.",
+      "failures": "Thermal diode failure, melted connector plug pins.",
+      "symptoms": "Repeated dead battery, flickering lighting, overheated battery case.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Ensure RR cooling fins remain unobstructed and never reverse battery polarity.",
+      "diySteps": [
+        "Inspect RR wiring coupler for heat discoloration or corrosion.",
+        "Verify charging stability across battery terminals with a multimeter at steady idle/moderate revs."
+      ],
+      "tools": [
+        "Multimeter"
+      ],
+      "description": "Rectifies alternator AC output to regulated DC to charge the 12V battery and supply EFI/ABS loads.",
+      "purpose": "Rectifies alternator AC output to regulated DC to charge the 12V battery and supply EFI/ABS loads.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Frame-mounted finned unit under tank / side panel",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect RR wiring coupler for heat discoloration or corrosion.",
+        "Verify charging stability across battery terminals with a multimeter at steady idle/moderate revs."
+      ],
+      "requiredTools": [
+        "Multimeter"
+      ],
+      "safetyWarnings": "Ensure RR cooling fins remain unobstructed and never reverse battery polarity.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stator-magneto",
+        "battery",
+        "wiring-harness",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "starter-motor",
+      "name": "12V Electric Starter Motor & Solenoid",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "Zap",
+      "image": "/images/parts/starter-motor.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "High-torque DC starter motor turning the 349cc J-Series crankshaft via sprag clutch.",
+      "failures": "Worn carbon brushes, corroded relay terminal, sprag clutch slip.",
+      "symptoms": "Single click from relay without cranking, sluggish starter spin.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Disconnect the battery negative terminal before loosening the heavy starter motor power cable.",
+      "diySteps": [
+        "Check that the rubber boot over the starter motor terminal lug is clean and tight.",
+        "Rule out weak battery voltage before condemning the starter motor."
+      ],
+      "tools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "description": "High-torque DC starter motor turning the 349cc J-Series crankshaft via sprag clutch.",
+      "purpose": "High-torque DC starter motor turning the 349cc J-Series crankshaft via sprag clutch.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted against upper/rear crankcase starter drive",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "starter-motor",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check that the rubber boot over the starter motor terminal lug is clean and tight.",
+        "Rule out weak battery voltage before condemning the starter motor."
+      ],
+      "requiredTools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Disconnect the battery negative terminal before loosening the heavy starter motor power cable.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "ignition-coil",
+      "name": "High-Tension Ignition Coil",
+      "category": "Electrical & Ignition",
+      "subcategory": "Ignition & Engine Management",
+      "icon": "Zap",
+      "image": "/images/parts/ignition-coil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Steps up ECU-triggered primary voltage to fire the spark plug cleanly.",
+      "failures": "Cracked HT insulation, damp spark plug cap, loose primary spade terminal.",
+      "symptoms": "Misfire in wet weather, sudden stalling when hot, weak spark.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Keep fingers and loose wiring well clear of high-voltage HT leads while cranking.",
+      "diySteps": [
+        "Inspect the HT lead and rubber boot for hair-line cracks or mud buildup.",
+        "Verify primary coil connectors beneath the tank edge sit snugly."
+      ],
+      "tools": [
+        "Clean Cloth"
+      ],
+      "description": "Steps up ECU-triggered primary voltage to fire the spark plug cleanly.",
+      "purpose": "Steps up ECU-triggered primary voltage to fire the spark plug cleanly.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted under fuel tank backbone above spark plug",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "ignition-coil",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect the HT lead and rubber boot for hair-line cracks or mud buildup.",
+        "Verify primary coil connectors beneath the tank edge sit snugly."
+      ],
+      "requiredTools": [
+        "Clean Cloth"
+      ],
+      "safetyWarnings": "Keep fingers and loose wiring well clear of high-voltage HT leads while cranking.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "spark-plug",
+        "ecu-module",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "ecu-module",
+      "name": "Engine Control Unit (ECU / EMS)",
+      "category": "Electrical & Ignition",
+      "subcategory": "Ignition & Engine Management",
+      "icon": "Cpu",
+      "image": "/images/parts/cdi-unit.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Processes throttle position, engine temperature, and O2 sensor data to control fuel injection and spark timing on J-Series models.",
+      "failures": "Corroded multi-pin harness plug, voltage spike damage from jump-starts.",
+      "symptoms": "Illuminated MIL check-engine light, fuel pump refusing to prime, no spark.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Do not pierce harness wires or jump-start from high-output external rigs without protecting the 12V ECU.",
+      "diySteps": [
+        "Verify battery voltage health and main fuses cleanly if MIL illuminates.",
+        "Have diagnostic fault codes read via OBD port by a qualified workshop."
+      ],
+      "tools": [
+        "Diagnostic Reader (Workshop)"
+      ],
+      "description": "Processes throttle position, engine temperature, and O2 sensor data to control fuel injection and spark timing on J-Series models.",
+      "purpose": "Processes throttle position, engine temperature, and O2 sensor data to control fuel injection and spark timing on J-Series models.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Weather-sealed engine control bay near battery/throttle body",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Verify battery voltage health and main fuses cleanly if MIL illuminates.",
+        "Have diagnostic fault codes read via OBD port by a qualified workshop."
+      ],
+      "requiredTools": [
+        "Diagnostic Reader (Workshop)"
+      ],
+      "safetyWarnings": "Do not pierce harness wires or jump-start from high-output external rigs without protecting the 12V ECU.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "throttle-body",
+        "oxygen-sensor",
+        "fuel-pump",
+        "ignition-coil"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "wiring-harness",
+      "name": "Main Wiring Loom & Side-Panel Fuse Box",
+      "category": "Electrical & Ignition",
+      "subcategory": "Wiring & Protection",
+      "icon": "Cpu",
+      "image": "/images/parts/wiring-harness.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Routes fused power and sensor signals throughout the chassis via sealed multi-pin connectors and relays.",
+      "failures": "Headstock wire pinching, blown blade fuse, damp relay contacts.",
+      "symptoms": "Intermittent lights or cutouts when turning handlebars, dead circuits.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Never bypass a blown blade fuse with wire or install a higher amperage rating.",
+      "diySteps": [
+        "Open the side panel to inspect fuse holders and spare fuses.",
+        "Check main wiring loom sleeve routing around the steering head for pinch marks."
+      ],
+      "tools": [
+        "Spare Blade Fuses",
+        "Flashlight"
+      ],
+      "description": "Routes fused power and sensor signals throughout the chassis via sealed multi-pin connectors and relays.",
+      "purpose": "Routes fused power and sensor signals throughout the chassis via sealed multi-pin connectors and relays.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Routed along main frame spine, headstock, and tail",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "wiring-harness",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Open the side panel to inspect fuse holders and spare fuses.",
+        "Check main wiring loom sleeve routing around the steering head for pinch marks."
+      ],
+      "requiredTools": [
+        "Spare Blade Fuses",
+        "Flashlight"
+      ],
+      "safetyWarnings": "Never bypass a blown blade fuse with wire or install a higher amperage rating.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "ecu-module",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "instrument-cluster",
+      "name": "Digi-Analog Speedometer Console & Tripper",
+      "category": "Controls & Accessories",
+      "subcategory": "Instrumentation",
+      "icon": "Gauge",
+      "image": "/images/parts/instrument-cluster.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Retro analog speedometer dial integrated with digital fuel/odometer LCD and optional Tripper navigation pod.",
+      "failures": "Frayed front wheel speed cable, dim LCD backlight, moisture fogging.",
+      "symptoms": "Speed readout dropping to zero, warning indicators failing self-check.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Always ensure ABS, oil-pressure, and MIL indicator lamps function during key-on check.",
+      "diySteps": [
+        "Observe telltale lamp self-test on every key turn.",
+        "Keep bezel seals clean without blasting high-pressure water directly onto the console glass."
+      ],
+      "tools": [
+        "Microfiber Cloth"
+      ],
+      "description": "Retro analog speedometer dial integrated with digital fuel/odometer LCD and optional Tripper navigation pod.",
+      "purpose": "Retro analog speedometer dial integrated with digital fuel/odometer LCD and optional Tripper navigation pod.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Upper triple clamp / cockpit cowl above headlamp",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "instrument-cluster",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Observe telltale lamp self-test on every key turn.",
+        "Keep bezel seals clean without blasting high-pressure water directly onto the console glass."
+      ],
+      "requiredTools": [
+        "Microfiber Cloth"
+      ],
+      "safetyWarnings": "Always ensure ABS, oil-pressure, and MIL indicator lamps function during key-on check.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "wiring-harness",
+        "battery",
+        "front-tyre",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "switchgear-throttle",
+      "name": "Rotary Handlebar Switchgear & Dual Throttle Cables",
+      "category": "Controls & Accessories",
+      "subcategory": "Handlebar Controls",
+      "icon": "Settings",
+      "image": "/images/parts/switchgear-throttle.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Classic rotary engine-kill/starter and lighting switch cubes paired with dual push-pull throttle cables.",
+      "failures": "Sticky throttle return, oxidized rotary switch contacts from monsoon rain.",
+      "symptoms": "Sluggish grip snap-back, intermittent starter button or turn indicator action.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Throttle grip must snap shut smoothly at both full left and full right steering lock.",
+      "diySteps": [
+        "Test throttle grip return across full steering lock before riding.",
+        "Inspect dual cable boots near the twist grip."
+      ],
+      "tools": [
+        "Contact Cleaner",
+        "Metric Spanners"
+      ],
+      "description": "Classic rotary engine-kill/starter and lighting switch cubes paired with dual push-pull throttle cables.",
+      "purpose": "Classic rotary engine-kill/starter and lighting switch cubes paired with dual push-pull throttle cables.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Left and right handlebar grips & control pods",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "switchgear-throttle",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Test throttle grip return across full steering lock before riding.",
+        "Inspect dual cable boots near the twist grip."
+      ],
+      "requiredTools": [
+        "Contact Cleaner",
+        "Metric Spanners"
+      ],
+      "safetyWarnings": "Throttle grip must snap shut smoothly at both full left and full right steering lock.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-cable",
+        "throttle-body",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "stands-footpegs",
+      "name": "Center Stand, Side Stand & Cutoff Sensor",
+      "category": "Frame & Body",
+      "subcategory": "Stands & Rider Mounts",
+      "icon": "Shield",
+      "image": "/images/parts/stands-footpegs.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supports parked Classic 350 and integrates a side-stand safety inhibitor preventing riding with the stand down.",
+      "failures": "Dirty side-stand plunger switch, fatigued return spring, dry center-stand pivot.",
+      "symptoms": "Engine stalling on 1st-gear selection, heavy center stand lifting.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Wear eye protection if inspecting or servicing high-tension stand return springs.",
+      "diySteps": [
+        "Spray contact cleaner on the side-stand safety switch plunger if grime sticks.",
+        "Clean and lightly grease stand pivot joints."
+      ],
+      "tools": [
+        "Contact Cleaner",
+        "Chassis Grease"
+      ],
+      "description": "Supports parked Classic 350 and integrates a side-stand safety inhibitor preventing riding with the stand down.",
+      "purpose": "Supports parked Classic 350 and integrates a side-stand safety inhibitor preventing riding with the stand down.",
+      "system": "Chassis & Bodywork",
+      "location": "Lower central frame crossmember & rider brackets",
+      "vehicleCompatibility": "Royal Enfield Classic 350 (2021+ J-Series 349cc SOHC EFI platform; single-channel rear drum vs dual-channel rear disc ABS depends on variant)",
+      "meshId": "main-chassis",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Spray contact cleaner on the side-stand safety switch plunger if grime sticks.",
+        "Clean and lightly grease stand pivot joints."
+      ],
+      "requiredTools": [
+        "Contact Cleaner",
+        "Chassis Grease"
+      ],
+      "safetyWarnings": "Wear eye protection if inspecting or servicing high-tension stand return springs.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "main-chassis"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    }
+  ]
+}

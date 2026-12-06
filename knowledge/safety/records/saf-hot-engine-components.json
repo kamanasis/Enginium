@@ -1,0 +1,26 @@
+{
+  "hazard_id": "saf-hot-engine-components",
+  "hazard_description": "Severe thermal burn hazard from exhaust headers, catalytic converter, muffler, and cylinder fins.",
+  "observable_warning_signs": [
+    "Recently ridden engine",
+    "Heat shimmer from exhaust header"
+  ],
+  "immediate_safe_actions": [
+    "Wait at least 30 minutes after shutting off the engine before touching exhaust, spark plug, or crankcase."
+  ],
+  "actions_to_avoid": [
+    "Do NOT touch the muffler, catalytic converter, or brake discs immediately after a ride."
+  ],
+  "riding_unsafe": false,
+  "professional_assistance_requirements": "Seek medical care for severe burns.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "verified"
+}

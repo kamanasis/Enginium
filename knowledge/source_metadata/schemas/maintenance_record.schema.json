@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enginium Maintenance Record",
+  "type": "object",
+  "required": [
+    "procedure_id", "title", "applicable_vehicle_types", "applicable_vehicle_models",
+    "purpose", "required_tools", "required_materials", "difficulty_level",
+    "safety_precautions", "preparation", "step_by_step_procedure", "common_mistakes",
+    "professional_service_conditions", "safety_classification", "source_references", "verification_status"
+  ],
+  "properties": {
+    "procedure_id": { "type": "string", "minLength": 1 },
+    "applicable_vehicle_types": { "type": "array", "items": { "type": "string", "enum": ["motorcycle", "scooter"] }, "minItems": 1 },
+    "safety_classification": { "type": "string", "enum": ["beginner", "intermediate", "professional", "critical_stop"] },
+    "verification_status": { "type": "string", "enum": ["verified", "enginium_catalogue", "pending_verification"] },
+    "source_references": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+  }
+}

@@ -1,0 +1,2660 @@
+{
+  "export_metadata": {
+    "export_version": "1.0.0",
+    "export_date": "2026-11-30",
+    "source_files": [
+      "frontend/src/data/vehicles.js",
+      "frontend/src/data/catalogueSchema.js",
+      "frontend/src/data/bikeParts.js"
+    ],
+    "source_schema_version": "phase-2-catalogue-schema",
+    "blueprint_model_id": "placeholder-bike-v3",
+    "provenance_type": "enginium_catalogue",
+    "source_references": [
+      "src-enginium-vehicles-catalogue",
+      "src-enginium-catalogue-schema",
+      "src-enginium-3d-parts-registry"
+    ]
+  },
+  "vehicle": {
+    "id": "pulsar",
+    "name": "Bajaj Pulsar 150",
+    "make": "Bajaj",
+    "model": "Pulsar 150",
+    "type": "Motorcycle",
+    "engine": "149.5cc, DTS-i Twin Spark, Air-cooled",
+    "power": "14 PS @ 8500 rpm",
+    "specs": {
+      "oilType": "20W-50 MA2",
+      "oilCapacity": "1.15 Litres",
+      "sparkPlugGap": "0.7 - 0.8 mm",
+      "tirePressureFront": "28 psi",
+      "tirePressureRear": "32 psi (Solo) / 38 psi (Pillion)"
+    }
+  },
+  "parts": [
+    {
+      "id": "spark-plug",
+      "name": "Twin Spark Plugs (DTS-i System)",
+      "category": "Engine & Internals",
+      "icon": "Zap",
+      "image": "/images/parts/spark-plug.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual spark plugs (Left: Champion RG4HC, Right: PRG6HCC) fire simultaneously to achieve rapid complete flame combustion.",
+      "failures": "Unequal electrode erosion between plugs, carbon fouling on rich idling, wide gap causing misfire.",
+      "symptoms": "Engine knocking/pinging under acceleration, noticeable vibration at 4,000 - 6,000 RPM, cold start lag.",
+      "interval": "Inspect & clean every 5,000 km, replace BOTH plugs simultaneously every 10,000 km.",
+      "cost": "₹280 - ₹360 (Pair)",
+      "difficulty": "Basic DIY",
+      "safety": "Always replace both spark plugs together. Never run plugs with mismatched heat ranges or electrode gaps.",
+      "diySteps": [
+        "Locate Spark Plug 1 on left cylinder head and Spark Plug 2 on right cylinder head.",
+        "Pull off both thick rubber HT lead spark plug caps by hand.",
+        "Use 16mm spark plug box spanner to unscrew both plugs counter-clockwise.",
+        "Inspect electrode colour: both should show light tan/grey deposits equally.",
+        "Clean with brass wire brush and check electrode gap (0.7 - 0.8 mm) using feeler gauge.",
+        "Thread both plugs clockwise by hand first, then torque to 14 Nm (1/8th turn past hand-tight).",
+        "Reconnect both plug caps firmly until positive snap is felt."
+      ],
+      "tools": [
+        "16mm Spark Plug Spanner",
+        "0.75mm Feeler Gauge",
+        "Brass Wire Brush"
+      ],
+      "subcategory": "Combustion Ignition Interface",
+      "description": "Dual spark plugs (Left: Champion RG4HC, Right: PRG6HCC) fire simultaneously to achieve rapid complete flame combustion.",
+      "purpose": "Dual spark plugs (Left: Champion RG4HC, Right: PRG6HCC) fire simultaneously to achieve rapid complete flame combustion.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head combustion chamber port",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "spark-plug",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Electrode Gap": "0.7 - 0.8 mm",
+        "Configuration": "Twin-Spark (DTS-i)"
+      },
+      "inspectionSteps": [
+        "Locate Spark Plug 1 on left cylinder head and Spark Plug 2 on right cylinder head.",
+        "Pull off both thick rubber HT lead spark plug caps by hand."
+      ],
+      "requiredTools": [
+        "16mm Spark Plug Spanner",
+        "0.75mm Feeler Gauge",
+        "Brass Wire Brush"
+      ],
+      "safetyWarnings": "Always replace both spark plugs together. Never run plugs with mismatched heat ranges or electrode gaps.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect & clean every 5,000 km, replace BOTH plugs simultaneously every 10,000 km.",
+      "estimatedCost": "₹280 - ₹360 (Pair)",
+      "relatedParts": [
+        "ignition-coil",
+        "air-filter",
+        "carburetor-fi",
+        "battery"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "engine-oil",
+      "name": "Engine Oil 20W-50 (JASO MA2)",
+      "category": "Cooling & Lubrication",
+      "icon": "Droplet",
+      "image": "/images/parts/engine-oil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Lubricates high-revving 150cc engine components, wet multi-plate clutch pack, and 5-speed gearbox.",
+      "failures": "Shear degradation of high-viscosity oil, clutch slippage from wrong additive oil, metallic particulate accumulation.",
+      "symptoms": "Stiff gear shifts, false neutrals, clutch slipping under acceleration, loud valvetrain clatter when hot.",
+      "interval": "Inspect level weekly; replace oil and filter every 5,000 km (Capacity: 1.15 L).",
+      "cost": "₹450 - ₹580",
+      "difficulty": "Basic DIY",
+      "safety": "Always use JASO MA2 motorcycle oil for wet clutches. Never use passenger car engine oils containing friction modifiers.",
+      "diySteps": [
+        "Warm motorcycle for 3 minutes, switch OFF, and balance on level center stand.",
+        "Position oil drain pan under crankcase drain bolt.",
+        "Remove the 18mm bottom crankcase drain bolt and allow 1.15 litres of hot oil to drain.",
+        "Clean magnetic drain plug tip (remove metal shaving fur).",
+        "Replace drain bolt crush washer and torque to 27 Nm.",
+        "Pour in exactly 1,150 ml of fresh 20W-50 JASO MA2 oil through right clutch cover filler port.",
+        "Check sight glass window: oil level should sit midway between lower and upper embossed lines."
+      ],
+      "tools": [
+        "18mm Ring Spanner",
+        "Oil Drain Pan",
+        "Clean Funnel",
+        "Shop Towel"
+      ],
+      "subcategory": "Engine Lubrication",
+      "description": "Lubricates high-revving 150cc engine components, wet multi-plate clutch pack, and 5-speed gearbox.",
+      "purpose": "Lubricates high-revving 150cc engine components, wet multi-plate clutch pack, and 5-speed gearbox.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Engine crankcase sump & oil filter housing",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Oil Grade": "20W-50 MA2",
+        "Service Capacity": "1.15 Litres"
+      },
+      "inspectionSteps": [
+        "Warm motorcycle for 3 minutes, switch OFF, and balance on level center stand.",
+        "Position oil drain pan under crankcase drain bolt."
+      ],
+      "requiredTools": [
+        "18mm Ring Spanner",
+        "Oil Drain Pan",
+        "Clean Funnel",
+        "Shop Towel"
+      ],
+      "safetyWarnings": "Always use JASO MA2 motorcycle oil for wet clutches. Never use passenger car engine oils containing friction modifiers.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect level weekly; replace oil and filter every 5,000 km (Capacity: 1.15 L).",
+      "estimatedCost": "₹450 - ₹580",
+      "relatedParts": [
+        "oil-filter",
+        "piston-rings",
+        "clutch-assembly",
+        "valves-tappets"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "oil-filter",
+      "name": "Paper Cartridge Engine Oil Filter",
+      "category": "Cooling & Lubrication",
+      "icon": "Droplet",
+      "image": "/images/parts/engine-oil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Pleated paper filter element traps sub-micron metallic wear particles from circulating through crankshaft journals.",
+      "failures": "Filter clogging causing bypass valve opening, collapsed pleats, degraded rubber O-ring seal.",
+      "symptoms": "Dirty black oil immediately after oil change, reduced oil pressure to cylinder head camshaft.",
+      "interval": "Replace at every engine oil change (every 5,000 km).",
+      "cost": "₹65 - ₹95",
+      "difficulty": "Basic DIY",
+      "safety": "Ensure the small inner rubber grommet and spring are placed correctly behind the filter element before closing cover.",
+      "diySteps": [
+        "With engine oil drained, locate the circular oil filter chamber on the right clutch crankcase cover.",
+        "Remove the 3x 8mm flange bolts holding the oil filter cover.",
+        "Remove cover and pull out old cylindrical paper filter element.",
+        "Inspect inner cavity and clean any sludge residue with lint-free rag.",
+        "Ensure small backing spring is inside housing.",
+        "Coat rubber grommet of new filter with fresh oil, slide filter in with open rubber grommet facing inward.",
+        "Install new rubber O-ring on cover, refit cover, and torque the 3 bolts evenly to 10 Nm."
+      ],
+      "tools": [
+        "8mm T-Spanner / Socket",
+        "New Oil Filter Element",
+        "New Cover O-Ring",
+        "Clean Cloth"
+      ],
+      "subcategory": "Engine Lubrication",
+      "description": "Pleated paper filter element traps sub-micron metallic wear particles from circulating through crankshaft journals.",
+      "purpose": "Pleated paper filter element traps sub-micron metallic wear particles from circulating through crankshaft journals.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Engine crankcase right filter cover / spin-on mount",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "With engine oil drained, locate the circular oil filter chamber on the right clutch crankcase cover.",
+        "Remove the 3x 8mm flange bolts holding the oil filter cover."
+      ],
+      "requiredTools": [
+        "8mm T-Spanner / Socket",
+        "New Oil Filter Element",
+        "New Cover O-Ring",
+        "Clean Cloth"
+      ],
+      "safetyWarnings": "Ensure the small inner rubber grommet and spring are placed correctly behind the filter element before closing cover.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Replace at every engine oil change (every 5,000 km).",
+      "estimatedCost": "₹65 - ₹95",
+      "relatedParts": [
+        "engine-oil"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "piston-rings",
+      "name": "57mm Piston & Molybdenum-Coated Ring Set",
+      "category": "Engine & Internals",
+      "icon": "Cpu",
+      "image": "/images/parts/piston-rings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "149.5cc lightweight aluminium alloy piston with low-friction molybdenum skirt coating transfers combustion power.",
+      "failures": "Scuffed piston skirts from low oil, stuck compression rings, oil scraper ring clogging, wrist pin wear.",
+      "symptoms": "Heavy white/blue exhaust smoke, drastic compression drop below 8.5 bar, piston slap knock at idle.",
+      "interval": "Inspect during top-end overhaul (typ. 45,000 - 55,000 km).",
+      "cost": "₹850 - ₹1,250",
+      "difficulty": "Advanced DIY",
+      "safety": "Stagger top ring, second ring, and oil ring gaps 120 degrees apart. Lubricate thoroughly with 20W-50 oil before assembly.",
+      "diySteps": [
+        "Remove fuel tank, carburetor, exhaust pipe, and cylinder head.",
+        "Slide cylinder block upward off the 4 long crankcase cylinder studs.",
+        "Remove piston pin circlip using circlip pliers, press out wrist pin, and remove piston.",
+        "Clean carbon buildup on piston crown with soft brass scraper.",
+        "Install new ring pack: oil expander + side rails, 2nd ring ('TOP2' marking upward), top chrome ring ('TOP1' upward).",
+        "Stagger ring gaps, oil piston, compress rings gently, and slide cylinder barrel downward over piston."
+      ],
+      "tools": [
+        "Piston Ring Compressor",
+        "Circlip Pliers",
+        "Feeler Gauge",
+        "Torque Wrench"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "149.5cc lightweight aluminium alloy piston with low-friction molybdenum skirt coating transfers combustion power.",
+      "purpose": "149.5cc lightweight aluminium alloy piston with low-friction molybdenum skirt coating transfers combustion power.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Inside cylinder barrel bore",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove fuel tank, carburetor, exhaust pipe, and cylinder head.",
+        "Slide cylinder block upward off the 4 long crankcase cylinder studs."
+      ],
+      "requiredTools": [
+        "Piston Ring Compressor",
+        "Circlip Pliers",
+        "Feeler Gauge",
+        "Torque Wrench"
+      ],
+      "safetyWarnings": "Stagger top ring, second ring, and oil ring gaps 120 degrees apart. Lubricate thoroughly with 20W-50 oil before assembly.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect during top-end overhaul (typ. 45,000 - 55,000 km).",
+      "estimatedCost": "₹850 - ₹1,250",
+      "relatedParts": [
+        "cylinder-block",
+        "valves-tappets",
+        "engine-oil",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cylinder-block",
+      "name": "Aluminium Cylinder Block with Cast-Iron Liner",
+      "category": "Engine & Internals",
+      "icon": "Shield",
+      "image": "/images/parts/cylinder-block.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Aluminium cooling finned block with cast-iron 57.0mm internal bore guides reciprocating piston travel.",
+      "failures": "Bore scoring from grit ingestion, top ridge wear, cylinder base gasket weeping oil.",
+      "symptoms": "Low engine compression, blow-by gases puffing from crankcase breather tube, chronic oil loss.",
+      "interval": "Inspect during top-end servicing; bore tolerance limit: 57.08 mm.",
+      "cost": "₹1,850 - ₹2,600",
+      "difficulty": "Advanced DIY",
+      "safety": "Always scrape old gasket residue completely clean without gouging the aluminium deck surfaces.",
+      "diySteps": [
+        "Strip top-end engine assemblies.",
+        "Slide cylinder block off studs, inspect bore cross-hatch hone marks with flashlight.",
+        "Check bore taper and out-of-round with cylinder bore gauge at 3 depths.",
+        "Fit new dowel pins and genuine base gasket on crankcase.",
+        "Carefully compress piston rings and lower cylinder block into place.",
+        "Torque 4 cylinder head nuts diagonally in progressive stages to 32 Nm."
+      ],
+      "tools": [
+        "Cylinder Bore Gauge",
+        "12mm Deep Socket",
+        "Torque Wrench",
+        "Gasket Scraper"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "Aluminium cooling finned block with cast-iron 57.0mm internal bore guides reciprocating piston travel.",
+      "purpose": "Aluminium cooling finned block with cast-iron 57.0mm internal bore guides reciprocating piston travel.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Center engine block above crankcase",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "cylinder-block",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Strip top-end engine assemblies.",
+        "Slide cylinder block off studs, inspect bore cross-hatch hone marks with flashlight."
+      ],
+      "requiredTools": [
+        "Cylinder Bore Gauge",
+        "12mm Deep Socket",
+        "Torque Wrench",
+        "Gasket Scraper"
+      ],
+      "safetyWarnings": "Always scrape old gasket residue completely clean without gouging the aluminium deck surfaces.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect during top-end servicing; bore tolerance limit: 57.08 mm.",
+      "estimatedCost": "₹1,850 - ₹2,600",
+      "relatedParts": [
+        "piston-rings",
+        "valves-tappets",
+        "spark-plug",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "valves-tappets",
+      "name": "2-Valve Cylinder Head & Rocker Tappet Clearances",
+      "category": "Engine & Internals",
+      "icon": "Settings",
+      "image": "/images/parts/valves-tappets.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Controls intake charge and exhaust evacuation. Tappet adjusting screws maintain valve clearance.",
+      "failures": "Tight tappets causing burnt valves and hard starting; loose tappets causing metallic ticking clatter.",
+      "symptoms": "Loud ticking clatter from cylinder head at idle, difficulty starting when cold, loss of top-end power.",
+      "interval": "Inspect and adjust every 5,000 km (Intake: 0.05 mm, Exhaust: 0.10 mm when cold).",
+      "cost": "₹450 - ₹700 (Valve set)",
+      "difficulty": "Moderate DIY",
+      "safety": "Engine MUST be cold (under 35°C). Always align 'T' mark on magneto rotor to TDC compression stroke before checking.",
+      "diySteps": [
+        "Remove fuel tank and two circular chrome tappet inspection covers (or top valve cover).",
+        "Remove left magneto inspection plug and rotate crank counter-clockwise until 'T' mark aligns with case notch.",
+        "Verify both rocker arms have slight free wiggle (TDC compression).",
+        "Slide 0.05mm feeler gauge between intake valve stem and adjuster screw; it should slide with slight drag.",
+        "Slide 0.10mm feeler gauge between exhaust valve stem and adjuster screw.",
+        "If out of spec, loosen 9mm locknut, adjust center screw with tappet tool, hold and re-tighten nut to 12 Nm.",
+        "Reinstall tappet covers with fresh O-rings."
+      ],
+      "tools": [
+        "9mm Tappet Spanner",
+        "Feeler Gauge (0.05mm & 0.10mm)",
+        "Tappet Adjuster Key",
+        "17mm Socket"
+      ],
+      "subcategory": "Valvetrain & Timing",
+      "description": "Controls intake charge and exhaust evacuation. Tappet adjusting screws maintain valve clearance.",
+      "purpose": "Controls intake charge and exhaust evacuation. Tappet adjusting screws maintain valve clearance.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Upper cylinder head under rocker cover",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "valves-tappets",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove fuel tank and two circular chrome tappet inspection covers (or top valve cover).",
+        "Remove left magneto inspection plug and rotate crank counter-clockwise until 'T' mark aligns with case notch."
+      ],
+      "requiredTools": [
+        "9mm Tappet Spanner",
+        "Feeler Gauge (0.05mm & 0.10mm)",
+        "Tappet Adjuster Key",
+        "17mm Socket"
+      ],
+      "safetyWarnings": "Engine MUST be cold (under 35°C). Always align 'T' mark on magneto rotor to TDC compression stroke before checking.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect and adjust every 5,000 km (Intake: 0.05 mm, Exhaust: 0.10 mm when cold).",
+      "estimatedCost": "₹450 - ₹700 (Valve set)",
+      "relatedParts": [
+        "camshaft-timing",
+        "cylinder-block",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "camshaft-timing",
+      "name": "Camshaft, Silent Cam Chain & Auto Tensioner",
+      "category": "Engine & Internals",
+      "icon": "Settings",
+      "image": "/images/parts/camshaft-timing.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Transfers crank rotation to overhead camshaft at 1:2 ratio; auto ratchet tensioner removes timing chain slack.",
+      "failures": "Timing chain elongation, worn nylon chain guide damping strips, jammed ratchet tensioner spring.",
+      "symptoms": "Loud rhythmic rattling noise from left side of cylinder block, sluggish high-RPM acceleration.",
+      "interval": "Inspect tensioner extension every 10,000 km; replace timing chain every 30,000 - 35,000 km.",
+      "cost": "₹420 (Chain) / ₹350 (Tensioner)",
+      "difficulty": "Advanced DIY",
+      "safety": "Never release the timing chain tensioner until the cam sprocket timing marks are verified 100% aligned.",
+      "diySteps": [
+        "Rotate engine to TDC compression stroke ('T' mark aligned on rotor).",
+        "Remove cam chain tensioner on rear of cylinder block (2x 8mm bolts).",
+        "Inspect tensioner teeth: if fully extended to the last tooth, chain is worn out.",
+        "Inspect cam sprocket alignment marks (horizontal lines flush with head surface).",
+        "Replace worn timing chain and nylon guide dampers.",
+        "Reset auto-tensioner using small flathead screwdriver, bolt onto cylinder, and release internal spring."
+      ],
+      "tools": [
+        "8mm T-Spanner",
+        "Flathead Screwdriver",
+        "Magneto Puller",
+        "Torque Wrench"
+      ],
+      "subcategory": "Valvetrain & Timing",
+      "description": "Transfers crank rotation to overhead camshaft at 1:2 ratio; auto ratchet tensioner removes timing chain slack.",
+      "purpose": "Transfers crank rotation to overhead camshaft at 1:2 ratio; auto ratchet tensioner removes timing chain slack.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head top end and timing side cavity",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "camshaft-timing",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Rotate engine to TDC compression stroke ('T' mark aligned on rotor).",
+        "Remove cam chain tensioner on rear of cylinder block (2x 8mm bolts)."
+      ],
+      "requiredTools": [
+        "8mm T-Spanner",
+        "Flathead Screwdriver",
+        "Magneto Puller",
+        "Torque Wrench"
+      ],
+      "safetyWarnings": "Never release the timing chain tensioner until the cam sprocket timing marks are verified 100% aligned.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect tensioner extension every 10,000 km; replace timing chain every 30,000 - 35,000 km.",
+      "estimatedCost": "₹420 (Chain) / ₹350 (Tensioner)",
+      "relatedParts": [
+        "valves-tappets",
+        "crankshaft",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "crankshaft",
+      "name": "Heavy-Flywheel Crankshaft & Connecting Rod",
+      "category": "Engine & Internals",
+      "icon": "Settings",
+      "image": "/images/parts/crankshaft.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Forged steel crankshaft with heavy inertial flywheels converts piston combustion thrust into rotating torque.",
+      "failures": "Big-end needle roller bearing play, crankpin ovality, sheared magneto woodruff key.",
+      "symptoms": "Deep heavy mechanical knocking noise from crankcase that increases with engine RPM under load.",
+      "interval": "Inspect big-end radial play during major engine overhaul (typ. 60,000+ km).",
+      "cost": "₹2,600 - ₹3,600",
+      "difficulty": "Advanced DIY",
+      "safety": "Radial play in the connecting rod big-end bearing must be ZERO (service limit: 0.05 mm).",
+      "diySteps": [
+        "Full engine crankcase split required.",
+        "Remove both crankcase halves, lift crankshaft assembly out.",
+        "Check connecting rod: side-to-side clearance is normal (0.1 - 0.4 mm), but vertical up-down play must be zero.",
+        "Inspect main ball bearing journals on both sides.",
+        "Replace big-end pin and needle roller bearing cage using 20-ton hydraulic press, true crank on lathe V-blocks."
+      ],
+      "tools": [
+        "Crankcase Splitter Tool",
+        "Hydraulic Press",
+        "Dial Indicator & V-Blocks",
+        "Feeler Gauge"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "Forged steel crankshaft with heavy inertial flywheels converts piston combustion thrust into rotating torque.",
+      "purpose": "Forged steel crankshaft with heavy inertial flywheels converts piston combustion thrust into rotating torque.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Lower crankcase split assembly",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "crankshaft",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Full engine crankcase split required.",
+        "Remove both crankcase halves, lift crankshaft assembly out."
+      ],
+      "requiredTools": [
+        "Crankcase Splitter Tool",
+        "Hydraulic Press",
+        "Dial Indicator & V-Blocks",
+        "Feeler Gauge"
+      ],
+      "safetyWarnings": "Radial play in the connecting rod big-end bearing must be ZERO (service limit: 0.05 mm).",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect big-end radial play during major engine overhaul (typ. 60,000+ km).",
+      "estimatedCost": "₹2,600 - ₹3,600",
+      "relatedParts": [
+        "piston-rings",
+        "camshaft-timing",
+        "gearbox",
+        "clutch-assembly"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "clutch-assembly",
+      "name": "Wet Multi-Plate 5-Plate Clutch Basket",
+      "category": "Clutch & Transmission",
+      "icon": "Disc",
+      "image": "/images/parts/clutch-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "5 friction plates interleaved with 4 steel plates in oil bath engage engine power smoothly to 5-speed gearbox.",
+      "failures": "Burnt/glazed friction plate cork linings, notched clutch basket fingers, weak clutch pressure springs.",
+      "symptoms": "Clutch slipping in 3rd/4th gear (engine revs shoot up without bike accelerating), hard gear shifts, clutch drag.",
+      "interval": "Inspect free play every 1,000 km; replace friction plates every 20,000 - 25,000 km.",
+      "cost": "₹550 - ₹850 (Plates set)",
+      "difficulty": "Moderate DIY",
+      "safety": "Soak new friction plates in fresh 20W-50 engine oil for at least 30 minutes before installation.",
+      "diySteps": [
+        "Drain engine oil and remove right clutch crankcase cover (8mm bolts).",
+        "Remove 4x clutch spring retainer bolts (10mm) in criss-cross pattern.",
+        "Remove pressure plate, 4 coil springs, and pull out friction and steel plates.",
+        "Inspect clutch basket aluminium fingers for notched grooves where plates catch.",
+        "Soak new friction plates in fresh 20W-50 oil.",
+        "Assemble alternating: Friction plate, Steel plate, Friction, Steel... into clutch hub.",
+        "Reinstall pressure plate, torque the 4 spring bolts evenly to 10 Nm."
+      ],
+      "tools": [
+        "8mm & 10mm T-Spanners",
+        "Clutch Holding Tool",
+        "Torque Wrench",
+        "Oil Drain Pan"
+      ],
+      "subcategory": "Clutch System",
+      "description": "5 friction plates interleaved with 4 steel plates in oil bath engage engine power smoothly to 5-speed gearbox.",
+      "purpose": "5 friction plates interleaved with 4 steel plates in oil bath engage engine power smoothly to 5-speed gearbox.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Right crankcase clutch cover housing",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "clutch-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Drain engine oil and remove right clutch crankcase cover (8mm bolts).",
+        "Remove 4x clutch spring retainer bolts (10mm) in criss-cross pattern."
+      ],
+      "requiredTools": [
+        "8mm & 10mm T-Spanners",
+        "Clutch Holding Tool",
+        "Torque Wrench",
+        "Oil Drain Pan"
+      ],
+      "safetyWarnings": "Soak new friction plates in fresh 20W-50 engine oil for at least 30 minutes before installation.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect free play every 1,000 km; replace friction plates every 20,000 - 25,000 km.",
+      "estimatedCost": "₹550 - ₹850 (Plates set)",
+      "relatedParts": [
+        "clutch-cable",
+        "gearbox",
+        "engine-oil",
+        "chain"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "clutch-cable",
+      "name": "Teflon-Lined Heavy-Duty Clutch Cable",
+      "category": "Clutch & Transmission",
+      "icon": "HelpCircle",
+      "image": "/images/parts/clutch-cable.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Transfers handlebar clutch lever pull to the right-side clutch release actuator lever on the crankcase.",
+      "failures": "Wire strand fraying inside upper nipple barrel, snapped cable, internal corrosion binding.",
+      "symptoms": "Heavy clutch lever pull, motorcycle creeping forward when in gear with lever held, sudden snap.",
+      "interval": "Lubricate with cable oiler every 3,000 km; replace if frayed.",
+      "cost": "₹120 - ₹170",
+      "difficulty": "Basic DIY",
+      "safety": "Maintain 10-15mm free play at the clutch lever ball end. Zero free play burns clutch plates rapidly.",
+      "diySteps": [
+        "Slacken the upper cable adjuster screw at the handlebar clutch lever perch.",
+        "Align slot in adjuster screw and perch, pull cable out, and disconnect barrel nipple.",
+        "Unhook lower cable nipple from clutch release arm on right crankcase.",
+        "Pull old cable through frame routing loops, observing exact routing path.",
+        "Install new OEM cable, attach lower arm first, then upper lever perch.",
+        "Adjust lower cable locknuts (12mm) and upper thumb adjuster until lever has 10-15mm free play."
+      ],
+      "tools": [
+        "12mm Open-End Spanners",
+        "Pliers",
+        "Cable Lube Tool"
+      ],
+      "subcategory": "Clutch System",
+      "description": "Transfers handlebar clutch lever pull to the right-side clutch release actuator lever on the crankcase.",
+      "purpose": "Transfers handlebar clutch lever pull to the right-side clutch release actuator lever on the crankcase.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left handlebar perch routed to crankcase release arm",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "clutch-cable",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Slacken the upper cable adjuster screw at the handlebar clutch lever perch.",
+        "Align slot in adjuster screw and perch, pull cable out, and disconnect barrel nipple."
+      ],
+      "requiredTools": [
+        "12mm Open-End Spanners",
+        "Pliers",
+        "Cable Lube Tool"
+      ],
+      "safetyWarnings": "Maintain 10-15mm free play at the clutch lever ball end. Zero free play burns clutch plates rapidly.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Lubricate with cable oiler every 3,000 km; replace if frayed.",
+      "estimatedCost": "₹120 - ₹170",
+      "relatedParts": [
+        "clutch-assembly",
+        "switchgear-throttle",
+        "gearbox"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "gearbox",
+      "name": "5-Speed Constant Mesh Transmission Gearbox",
+      "category": "Clutch & Transmission",
+      "icon": "Settings",
+      "image": "/images/parts/gearbox.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Input and output transmission shafts with sliding dog gears provide 5 forward gear ratios (1-Down, 4-Up).",
+      "failures": "Worn gear engagement dogs, bent shift selector fork, worn shift drum detent star spring.",
+      "symptoms": "Gear slipping out into neutral under acceleration, false neutrals between 2nd and 3rd, hard clunky shifting.",
+      "interval": "Inspect during bottom-end overhaul; keep engine oil fresh to protect gear tooth faces.",
+      "cost": "₹1,800 - ₹2,800",
+      "difficulty": "Advanced DIY",
+      "safety": "Always verify shift drum detent roller spring and shift pawl return spring are intact if gears pop out.",
+      "diySteps": [
+        "Split crankcase halves.",
+        "Inspect shift drum cam grooves for rough wear edges.",
+        "Inspect the 3 shift selector forks for thickness and straightness (replace if bent > 0.05 mm).",
+        "Inspect dog teeth on 2nd, 3rd, and 4th gear pinions for rounded engagement edges.",
+        "Assemble transmission shafts, shift forks, and drum into left crankcase, test shift action by hand before closing."
+      ],
+      "tools": [
+        "Crankcase Splitter",
+        "Feeler Gauge",
+        "Dial Caliper",
+        "Circlip Pliers"
+      ],
+      "subcategory": "Gearbox & Reduction",
+      "description": "Input and output transmission shafts with sliding dog gears provide 5 forward gear ratios (1-Down, 4-Up).",
+      "purpose": "Input and output transmission shafts with sliding dog gears provide 5 forward gear ratios (1-Down, 4-Up).",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear crankcase transmission cavity",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "gearbox",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Split crankcase halves.",
+        "Inspect shift drum cam grooves for rough wear edges."
+      ],
+      "requiredTools": [
+        "Crankcase Splitter",
+        "Feeler Gauge",
+        "Dial Caliper",
+        "Circlip Pliers"
+      ],
+      "safetyWarnings": "Always verify shift drum detent roller spring and shift pawl return spring are intact if gears pop out.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect during bottom-end overhaul; keep engine oil fresh to protect gear tooth faces.",
+      "estimatedCost": "₹1,800 - ₹2,800",
+      "relatedParts": [
+        "clutch-assembly",
+        "chain",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "chain",
+      "name": "428-Pitch Heavy Duty O-Ring Drive Chain & Sprockets",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/chain.jpg",
+      "imageCredit": "Wikimedia Commons / Ralf Roletschek",
+      "function": "Industrial steel roller chain (428H, 124 links) transfers engine gearbox torque to the rear wheel sprocket (15T front / 44T rear).",
+      "failures": "Chain link seizure, o-ring rubber degradation from harsh petrol wash, hooked/shark-fin sprocket teeth.",
+      "symptoms": "Loud whirring/slapping noise against swingarm, chain jumping off sprockets, jerky throttle snatch on/off.",
+      "interval": "Clean & lube every 500 km; adjust slack (25 - 30 mm) every 1,000 km; replace set at ~20,000 km.",
+      "cost": "₹1,400 - ₹1,850 (Full Kit)",
+      "difficulty": "Moderate DIY",
+      "safety": "NEVER use petrol to clean O-ring chains. Use kerosene or dedicated chain cleaner. Keep fingers clear of spinning wheel!",
+      "diySteps": [
+        "Put bike on center stand in neutral.",
+        "Clean chain with kerosene and grunge brush, dry with rag, inspect for stiff links.",
+        "Loosen rear axle nut (22mm) and adjusters locknuts (12mm) on both swingarm sides.",
+        "Turn adjuster bolts equally until middle of chain slack measures 25 - 30 mm.",
+        "Verify wheel alignment index notches match on both swingarm sides.",
+        "Torque 22mm rear axle nut to 88 Nm and tighten adjuster locknuts.",
+        "Spray dedicated O-ring safe chain lube on inner link rollers while rotating wheel by hand."
+      ],
+      "tools": [
+        "22mm Axle Ring Spanner",
+        "12mm & 10mm Spanners",
+        "Chain Grunge Brush",
+        "Kerosene",
+        "Chain Lube"
+      ],
+      "subcategory": "Final Chain Drive",
+      "description": "Industrial steel roller chain (428H, 124 links) transfers engine gearbox torque to the rear wheel sprocket (15T front / 44T rear).",
+      "purpose": "Industrial steel roller chain (428H, 124 links) transfers engine gearbox torque to the rear wheel sprocket (15T front / 44T rear).",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left side running between front and rear sprockets",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "chain",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Put bike on center stand in neutral.",
+        "Clean chain with kerosene and grunge brush, dry with rag, inspect for stiff links."
+      ],
+      "requiredTools": [
+        "22mm Axle Ring Spanner",
+        "12mm & 10mm Spanners",
+        "Chain Grunge Brush",
+        "Kerosene",
+        "Chain Lube"
+      ],
+      "safetyWarnings": "NEVER use petrol to clean O-ring chains. Use kerosene or dedicated chain cleaner. Keep fingers clear of spinning wheel!",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Clean & lube every 500 km; adjust slack (25 - 30 mm) every 1,000 km; replace set at ~20,000 km.",
+      "estimatedCost": "₹1,400 - ₹1,850 (Full Kit)",
+      "relatedParts": [
+        "cush-drive",
+        "clutch-assembly",
+        "gearbox",
+        "swingarm"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cush-drive",
+      "name": "Rear Wheel Rubber Cush Drive Dampers (6-Vane)",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/cush-drive.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Six vulcanized rubber damper blocks absorb drivetrain shock between rear sprocket carrier and wheel hub.",
+      "failures": "Rubber hardening, crumbling, excessive play allowing sprocket to rotate independently of wheel.",
+      "symptoms": "Hard clunking thud in drivetrain when releasing clutch in 1st gear, jerky low-speed throttle transitions.",
+      "interval": "Inspect every 10,000 km; replace rubber set when rotational play exceeds 3mm.",
+      "cost": "₹160 - ₹240 (Set of 6)",
+      "difficulty": "Basic DIY",
+      "safety": "Worn cush drive rubbers transfer harsh impact shocks directly to gearbox shafts, causing gear dog wear.",
+      "diySteps": [
+        "Remove rear wheel assembly from swingarm.",
+        "Pull the rear sprocket carrier drum straight out of the wheel hub.",
+        "Extract the 6 rubber wedge damper blocks from the hub pockets.",
+        "Clean hub pockets of road grime and rubber dust.",
+        "Press new resilient OEM rubber blocks into pockets.",
+        "Apply light coat of talcum powder or soapy water to ease sprocket carrier insertion.",
+        "Press sprocket carrier firmly into place and reinstall rear wheel."
+      ],
+      "tools": [
+        "22mm & 17mm Spanners",
+        "Clean Rag",
+        "Rubber Cush Drive Set"
+      ],
+      "subcategory": "Final Chain Drive",
+      "description": "Six vulcanized rubber damper blocks absorb drivetrain shock between rear sprocket carrier and wheel hub.",
+      "purpose": "Six vulcanized rubber damper blocks absorb drivetrain shock between rear sprocket carrier and wheel hub.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear wheel hub beneath sprocket carrier",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove rear wheel assembly from swingarm.",
+        "Pull the rear sprocket carrier drum straight out of the wheel hub."
+      ],
+      "requiredTools": [
+        "22mm & 17mm Spanners",
+        "Clean Rag",
+        "Rubber Cush Drive Set"
+      ],
+      "safetyWarnings": "Worn cush drive rubbers transfer harsh impact shocks directly to gearbox shafts, causing gear dog wear.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect every 10,000 km; replace rubber set when rotational play exceeds 3mm.",
+      "estimatedCost": "₹160 - ₹240 (Set of 6)",
+      "relatedParts": [
+        "chain",
+        "rear-wheel",
+        "gearbox"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "carburetor-fi",
+      "name": "Mikuni CV Carburetor (BS4) / Throttle Body (BS6)",
+      "category": "Fuel & Intake",
+      "vehicleCompatibility": "BS4 models use a 26mm Mikuni CV carburetor with manual fuel petcock; BS6 models use Electronic Fuel Injection (EFI) without carburetor jets or manual fuel cock",
+      "icon": "Fuel",
+      "image": "/images/parts/carburetor.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Vacuum diaphragm constant velocity carburetor with TPS sensor (BS4) or electronic fuel injector (BS6).",
+      "failures": "Pilot jet clogging with ethanol varnish, torn rubber vacuum slide diaphragm, float valve needle leak.",
+      "symptoms": "Engine refusing to idle without choke, fuel overflow dripping from drain tube, bogging on hard throttle snap.",
+      "interval": "Clean jets and float bowl every 10,000 km; verify idle speed (1,400 ± 100 RPM).",
+      "cost": "₹350 (Service kit) / ₹2,600 (Unit)",
+      "difficulty": "Moderate DIY",
+      "safety": "Fuel is highly inflammable. Drain float bowl completely into container before loosening carburetor bands.",
+      "diySteps": [
+        "Turn fuel petcock OFF, loosen float bowl drain screw (flathead) to empty fuel.",
+        "Loosen intake manifold clamp and airbox rubber boot clamp.",
+        "Disconnect throttle cable and TPS sensor wire.",
+        "Remove carburetor body, remove 4x float bowl screws.",
+        "Unscrew brass pilot jet (#17.5) and main jet (#115) using precision flat screwdriver.",
+        "Spray carburetor cleaner spray through jet orifices (verify clear light through pinholes).",
+        "Inspect black rubber vacuum diaphragm for pinhole tears.",
+        "Reassemble with fresh bowl O-ring, mount on bike, set fuel-air screw (2.5 turns out)."
+      ],
+      "tools": [
+        "Carburetor Cleaner Spray",
+        "#1 & #2 Philips Screwdrivers",
+        "Precision Flathead Screwdriver"
+      ],
+      "subcategory": "Fuel Metering",
+      "description": "Vacuum diaphragm constant velocity carburetor with TPS sensor (BS4) or electronic fuel injector (BS6).",
+      "purpose": "Vacuum diaphragm constant velocity carburetor with TPS sensor (BS4) or electronic fuel injector (BS6).",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Intake tract between airbox and cylinder head",
+      "meshId": "carburetor",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Turn fuel petcock OFF, loosen float bowl drain screw (flathead) to empty fuel.",
+        "Loosen intake manifold clamp and airbox rubber boot clamp."
+      ],
+      "requiredTools": [
+        "Carburetor Cleaner Spray",
+        "#1 & #2 Philips Screwdrivers",
+        "Precision Flathead Screwdriver"
+      ],
+      "safetyWarnings": "Fuel is highly inflammable. Drain float bowl completely into container before loosening carburetor bands.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Clean jets and float bowl every 10,000 km; verify idle speed (1,400 ± 100 RPM).",
+      "estimatedCost": "₹350 (Service kit) / ₹2,600 (Unit)",
+      "relatedParts": [
+        "air-filter",
+        "fuel-cock",
+        "fuel-tank",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "air-filter",
+      "name": "Dual-Stage Polyurethane Foam & Paper Air Filter",
+      "category": "Fuel & Intake",
+      "icon": "Wind",
+      "image": "/images/parts/air-filter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Pre-filter washable oiled foam element combined with high-surface paper element purifies intake air.",
+      "failures": "Foam disintegrating into engine, dirt saturation choking airflow, oily blow-back saturation.",
+      "symptoms": "Engine running overly rich, black exhaust smoke under acceleration, fuel mileage dropping under 38 kmpl.",
+      "interval": "Clean foam element every 2,500 km; replace paper filter every 10,000 km.",
+      "cost": "₹190 - ₹280",
+      "difficulty": "Basic DIY",
+      "safety": "Never operate motorcycle without air filter. Road grit will destroy piston rings and cylinder bore within 50 km.",
+      "diySteps": [
+        "Remove right side frame cover using ignition key lock and Philips screw.",
+        "Remove the 4x screws holding the air cleaner housing cover.",
+        "Pull out the air filter element assembly.",
+        "Wash outer polyurethane foam sleeve in warm soapy water or kerosene, dry thoroughly.",
+        "Saturate foam with clean 20W-50 oil, squeeze out excess oil firmly (do NOT wring or twist).",
+        "Tap inner paper element to dislodge loose dust, or replace with new filter.",
+        "Wipe clean airbox interior, reinstall filter element, and secure cover."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "Kerosene / Detergent",
+        "Clean Rag",
+        "Engine Oil"
+      ],
+      "subcategory": "Air Filtration",
+      "description": "Pre-filter washable oiled foam element combined with high-surface paper element purifies intake air.",
+      "purpose": "Pre-filter washable oiled foam element combined with high-surface paper element purifies intake air.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Airbox housing behind side utility panel",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "air-filter",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove right side frame cover using ignition key lock and Philips screw.",
+        "Remove the 4x screws holding the air cleaner housing cover."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "Kerosene / Detergent",
+        "Clean Rag",
+        "Engine Oil"
+      ],
+      "safetyWarnings": "Never operate motorcycle without air filter. Road grit will destroy piston rings and cylinder bore within 50 km.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Clean foam element every 2,500 km; replace paper filter every 10,000 km.",
+      "estimatedCost": "₹190 - ₹280",
+      "relatedParts": [
+        "carburetor-fi",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "fuel-cock",
+      "name": "Manual Fuel Petcock with Sediment Strainer Bowl",
+      "category": "Fuel & Intake",
+      "vehicleCompatibility": "Bajaj Pulsar 150 BS4 carbureted models only (BS6 fuel-injected variants use an in-tank EFI fuel pump instead)",
+      "icon": "Fuel",
+      "image": "/images/parts/fuel-cock.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "3-position fuel valve (ON, RES, OFF) with internal nylon filter mesh prevents fuel tank rust from entering carburetor.",
+      "failures": "Internal neoprene 4-hole gasket breakdown, stripped plastic lever knob, clogged reserve inlet tube.",
+      "symptoms": "Fuel dripping from petcock lever seam, engine starving on 'RES' mode even with 2.5L fuel remaining.",
+      "interval": "Clean sediment bowl every 5,000 km; replace internal gasket if leaking.",
+      "cost": "₹160 - ₹240",
+      "difficulty": "Basic DIY",
+      "safety": "Drain fuel below petcock level before unscrewing. Work outdoors away from pilot flames or smoking.",
+      "diySteps": [
+        "Turn fuel cock to 'OFF' position.",
+        "Use 10mm spanner to unscrew the bottom sediment bowl cup.",
+        "Dump out accumulated water droplets, rust silt, and dirt flakes.",
+        "Clean internal brass mesh filter with fresh petrol.",
+        "Inspect small rubber O-ring gasket inside sediment cup rim.",
+        "Screw sediment bowl back on, tighten gently (do not crack aluminium threads), turn to ON and check for leaks."
+      ],
+      "tools": [
+        "10mm Open Spanner",
+        "Small Catch Basin",
+        "Clean Rag"
+      ],
+      "subcategory": "Fuel Storage & Supply",
+      "description": "3-position fuel valve (ON, RES, OFF) with internal nylon filter mesh prevents fuel tank rust from entering carburetor.",
+      "purpose": "3-position fuel valve (ON, RES, OFF) with internal nylon filter mesh prevents fuel tank rust from entering carburetor.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Lower left edge of fuel tank petcock boss",
+      "meshId": "fuel-cock",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Turn fuel cock to 'OFF' position.",
+        "Use 10mm spanner to unscrew the bottom sediment bowl cup."
+      ],
+      "requiredTools": [
+        "10mm Open Spanner",
+        "Small Catch Basin",
+        "Clean Rag"
+      ],
+      "safetyWarnings": "Drain fuel below petcock level before unscrewing. Work outdoors away from pilot flames or smoking.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Clean sediment bowl every 5,000 km; replace internal gasket if leaking.",
+      "estimatedCost": "₹160 - ₹240",
+      "relatedParts": [
+        "fuel-tank",
+        "carburetor-fi"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "fuel-tank",
+      "name": "15-Litre Sculpted Steel Fuel Tank & Aircraft Cap",
+      "category": "Fuel & Intake",
+      "icon": "Fuel",
+      "image": "/images/parts/fuel-tank.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Holds 15.0 litres (including 2.5L reserve) with iconic muscular Pulsar tank shroud styling.",
+      "failures": "Internal rust seam perforation from ethanol water separation, clogged tank cap breather vent causing vacuum.",
+      "symptoms": "Bike stalling after 5 km riding with gasping sound when cap opened, water rust in fuel bowl.",
+      "interval": "Clean tank vent hole every 5,000 km; inspect for internal rust annually.",
+      "cost": "₹3,800 - ₹5,200",
+      "difficulty": "Moderate DIY",
+      "safety": "If tank vent is blocked, negative vacuum prevents fuel flow to engine. Keep overflow drain tube clear.",
+      "diySteps": [
+        "Open aircraft-style flush fuel filler cap.",
+        "Inspect rubber sealing gasket under cap flange.",
+        "Use compressed air or a thin nylon wire to clear the water drain hole located around the filler neck.",
+        "Inspect fuel overflow hose running down under frame behind engine.",
+        "If internal rust exists, remove tank, flush with cleaning solvent and gravel, dry completely before reinstalling."
+      ],
+      "tools": [
+        "Thin Nylon Wire",
+        "Philips Screwdriver",
+        "10mm & 12mm Sockets"
+      ],
+      "subcategory": "Fuel Storage & Supply",
+      "description": "Holds 15.0 litres (including 2.5L reserve) with iconic muscular Pulsar tank shroud styling.",
+      "purpose": "Holds 15.0 litres (including 2.5L reserve) with iconic muscular Pulsar tank shroud styling.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Upper main backbone above engine",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "fuel-tank",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Open aircraft-style flush fuel filler cap.",
+        "Inspect rubber sealing gasket under cap flange."
+      ],
+      "requiredTools": [
+        "Thin Nylon Wire",
+        "Philips Screwdriver",
+        "10mm & 12mm Sockets"
+      ],
+      "safetyWarnings": "If tank vent is blocked, negative vacuum prevents fuel flow to engine. Keep overflow drain tube clear.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Clean tank vent hole every 5,000 km; inspect for internal rust annually.",
+      "estimatedCost": "₹3,800 - ₹5,200",
+      "relatedParts": [
+        "fuel-cock",
+        "carburetor-fi"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "exhaust-muffler",
+      "name": "Matte Black Exhaust with ExhausTEC Resonator",
+      "category": "Exhaust System",
+      "icon": "Wind",
+      "image": "/images/parts/exhaust-muffler.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "ExhausTEC (Torque Expansion Chamber) boosts low-end pulling torque by controlling exhaust pulse resonance.",
+      "failures": "Exhaust header copper gasket blowout, rust at bottom drain weep hole, loose heat shield rattle.",
+      "symptoms": "Loud puttering leak noise at cylinder head exhaust flange, metallic buzzing vibration at 4,500 RPM.",
+      "interval": "Inspect mounting bolts every 5,000 km; replace exhaust port gasket whenever header is unbolted.",
+      "cost": "₹2,200 - ₹3,400",
+      "difficulty": "Basic DIY",
+      "safety": "Exhaust system gets blistering hot. Always allow 45 minutes of cooling before touching exhaust bolts.",
+      "diySteps": [
+        "Remove 2x 10mm nuts at cylinder head exhaust manifold flange.",
+        "Remove the 2x 14mm main exhaust mounting bolts on the pillion footrest bracket.",
+        "Carefully detach exhaust muffler assembly.",
+        "Pry out old crushed copper ring gasket from cylinder exhaust port.",
+        "Fit new copper ring gasket, align header flange, finger-tighten 10mm nuts.",
+        "Fit rear 14mm mounting bolts, torque header nuts to 15 Nm, then torque rear chassis bolts to 40 Nm."
+      ],
+      "tools": [
+        "10mm & 14mm Sockets & Ratchet",
+        "New Copper Exhaust Gasket",
+        "Wire Brush"
+      ],
+      "subcategory": "Header & Muffler",
+      "description": "ExhausTEC (Torque Expansion Chamber) boosts low-end pulling torque by controlling exhaust pulse resonance.",
+      "purpose": "ExhausTEC (Torque Expansion Chamber) boosts low-end pulling torque by controlling exhaust pulse resonance.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Cylinder head exhaust port along lower side frame",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove 2x 10mm nuts at cylinder head exhaust manifold flange.",
+        "Remove the 2x 14mm main exhaust mounting bolts on the pillion footrest bracket."
+      ],
+      "requiredTools": [
+        "10mm & 14mm Sockets & Ratchet",
+        "New Copper Exhaust Gasket",
+        "Wire Brush"
+      ],
+      "safetyWarnings": "Exhaust system gets blistering hot. Always allow 45 minutes of cooling before touching exhaust bolts.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect mounting bolts every 5,000 km; replace exhaust port gasket whenever header is unbolted.",
+      "estimatedCost": "₹2,200 - ₹3,400",
+      "relatedParts": [
+        "catalytic-converter",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "catalytic-converter",
+      "name": "Catalytic Converter Chamber & Heated O2 Sensor",
+      "category": "Exhaust System",
+      "icon": "Cpu",
+      "image": "/images/parts/catalytic-converter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Precious metal honeycomb substrate oxidises unburnt hydrocarbons and carbon monoxide into clean emissions.",
+      "failures": "Substrate melting from unburnt fuel backfires, ceramic core rattling loose, carbon soot blinding.",
+      "symptoms": "Rattling noise inside exhaust expansion box, rotten egg sulphur odour, power drop at high speed.",
+      "interval": "Inspect exhaust emissions during PUC testing every 6 months.",
+      "cost": "₹2,400 - ₹3,600",
+      "difficulty": "Advanced DIY",
+      "safety": "Never bump-start a fuel-injected bike repeatedly. Raw fuel entering a hot catalytic converter burns the core.",
+      "diySteps": [
+        "Inspect under-belly catalytic converter chamber for physical dent damage or blue heat discolouration.",
+        "Check 4-wire oxygen sensor harness connection.",
+        "Ensure heat shield bolts are snug (10 Nm) with anti-vibration rubber dampers intact.",
+        "If internal honeycomb is shattered, exhaust unit requires replacement to pass legal emission norms."
+      ],
+      "tools": [
+        "10mm Socket",
+        "17mm O2 Sensor Spanner",
+        "Multimeter"
+      ],
+      "subcategory": "Emissions & Lambda Control",
+      "description": "Precious metal honeycomb substrate oxidises unburnt hydrocarbons and carbon monoxide into clean emissions.",
+      "purpose": "Precious metal honeycomb substrate oxidises unburnt hydrocarbons and carbon monoxide into clean emissions.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Mid-pipe header chamber ahead of silencer",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect under-belly catalytic converter chamber for physical dent damage or blue heat discolouration.",
+        "Check 4-wire oxygen sensor harness connection."
+      ],
+      "requiredTools": [
+        "10mm Socket",
+        "17mm O2 Sensor Spanner",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Never bump-start a fuel-injected bike repeatedly. Raw fuel entering a hot catalytic converter burns the core.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect exhaust emissions during PUC testing every 6 months.",
+      "estimatedCost": "₹2,400 - ₹3,600",
+      "relatedParts": [
+        "exhaust-muffler"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "front-brake-disc",
+      "name": "260mm Ventilated Petal Front Disc Rotor & ByBre Caliper",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/front-brake-disc.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "260mm stainless steel ventilated petal disc clamped by ByBre twin-piston floating hydraulic caliper.",
+      "failures": "Rotor warping from rapid thermal shock (cold water splash after hard braking), rotor scoring below 3.5mm thickness.",
+      "symptoms": "Pulsing sensation through front brake lever during high-speed stops, metallic grinding noise, shudder.",
+      "interval": "Inspect thickness every 5,000 km (minimum service limit: 3.5 mm).",
+      "cost": "₹850 - ₹1,250 (Rotor)",
+      "difficulty": "Basic DIY",
+      "safety": "Never spray tyre polish or chain lube near the brake rotor. Wipe rotor only with pure isopropyl alcohol or brake cleaner.",
+      "diySteps": [
+        "Check disc thickness using micrometer caliper at 4 points around braking band.",
+        "Inspect disc face for circular grooves deeper than 0.5 mm.",
+        "Clean surface thoroughly with brake cleaner spray.",
+        "To replace disc: remove front wheel, unbolt 6x 6mm Allen rotor bolts (use heat gun if threadlocker is stubborn).",
+        "Mount new rotor, apply blue medium threadlocker to bolts, torque in star pattern to 22 Nm."
+      ],
+      "tools": [
+        "Micrometer Caliper",
+        "6mm Allen Key",
+        "Blue Threadlocker",
+        "Brake Cleaner Spray"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "260mm stainless steel ventilated petal disc clamped by ByBre twin-piston floating hydraulic caliper.",
+      "purpose": "260mm stainless steel ventilated petal disc clamped by ByBre twin-piston floating hydraulic caliper.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front wheel hub & lower fork caliper bracket",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "front-brake-disc",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check disc thickness using micrometer caliper at 4 points around braking band.",
+        "Inspect disc face for circular grooves deeper than 0.5 mm."
+      ],
+      "requiredTools": [
+        "Micrometer Caliper",
+        "6mm Allen Key",
+        "Blue Threadlocker",
+        "Brake Cleaner Spray"
+      ],
+      "safetyWarnings": "Never spray tyre polish or chain lube near the brake rotor. Wipe rotor only with pure isopropyl alcohol or brake cleaner.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect thickness every 5,000 km (minimum service limit: 3.5 mm).",
+      "estimatedCost": "₹850 - ₹1,250 (Rotor)",
+      "relatedParts": [
+        "brake-pads",
+        "front-telescopic-forks"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "brake-pads",
+      "name": "Sintered Front Brake Pads & DOT 4 Fluid Reservoir",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/brake-pads.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual friction pads squeeze rotor under hydraulic fluid pressure generated by handlebar master cylinder.",
+      "failures": "Pads worn down to steel backing plate, fluid moisture contamination (DOT 4 dark amber/black).",
+      "symptoms": "Spongy front brake lever feel, screeching metal-on-metal noise, brake fluid level dropping in sight window.",
+      "interval": "Inspect pad thickness every 2,500 km (replace if under 1.5 mm); flush DOT 4 fluid every 2 years.",
+      "cost": "₹220 - ₹380 (Pads) / ₹120 (Fluid)",
+      "difficulty": "Basic DIY",
+      "safety": "Brake fluid ruins painted surfaces immediately! Wash any spill with lots of water instantly. Bleed all air bubbles.",
+      "diySteps": [
+        "Remove the 2x 8mm pad retaining pin caps on ByBre caliper.",
+        "Unscrew the 2x 5mm Allen pad pins and slide them out.",
+        "Drop out the old worn brake pads and stainless steel anti-rattle spring clip.",
+        "Push caliper dual pistons back into their bores using flat wooden tool.",
+        "Insert new OEM sintered brake pads with friction material facing inward.",
+        "Slide clean greased pad pins through pads, tighten Allen pins to 15 Nm.",
+        "Pump front brake lever 5 times until firm hydraulic pressure is restored before riding!"
+      ],
+      "tools": [
+        "5mm Allen Key",
+        "8mm Ring Spanner",
+        "Brake Bleed Kit",
+        "DOT 4 Brake Fluid"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "Dual friction pads squeeze rotor under hydraulic fluid pressure generated by handlebar master cylinder.",
+      "purpose": "Dual friction pads squeeze rotor under hydraulic fluid pressure generated by handlebar master cylinder.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front/rear hydraulic brake caliper body",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "brake-pads",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove the 2x 8mm pad retaining pin caps on ByBre caliper.",
+        "Unscrew the 2x 5mm Allen pad pins and slide them out."
+      ],
+      "requiredTools": [
+        "5mm Allen Key",
+        "8mm Ring Spanner",
+        "Brake Bleed Kit",
+        "DOT 4 Brake Fluid"
+      ],
+      "safetyWarnings": "Brake fluid ruins painted surfaces immediately! Wash any spill with lots of water instantly. Bleed all air bubbles.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect pad thickness every 2,500 km (replace if under 1.5 mm); flush DOT 4 fluid every 2 years.",
+      "estimatedCost": "₹220 - ₹380 (Pads) / ₹120 (Fluid)",
+      "relatedParts": [
+        "front-brake-disc"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "rear-brake-drum",
+      "name": "130mm Mechanical Expanding Rear Drum Brake",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/rear-brake-drum.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "130mm cast-iron wheel hub drum with dual internal expanding bonded shoes activated via foot pedal rod.",
+      "failures": "Shoe lining wear down to aluminium base, glazed drum track, return spring fatigue.",
+      "symptoms": "Deep rear brake pedal travel, weak rear lockup capability, loud squeaking when braking.",
+      "interval": "Inspect every 5,000 km; replace shoes when wear indicator arrow aligns with limit notch.",
+      "cost": "₹220 - ₹320",
+      "difficulty": "Basic DIY",
+      "safety": "Never use compressed air to blow brake dust! Wear a mask and use aerosol brake cleaner.",
+      "diySteps": [
+        "Loosen rear brake adjusting wingnut on rear brake rod.",
+        "Remove rear wheel assembly from motorcycle.",
+        "Lift out the circular rear brake backing plate.",
+        "Fold the 2 brake shoes inward to unhook the dual tension springs.",
+        "Clean drum hub cavity with brake cleaner spray and scuff drum with 120-grit emery paper.",
+        "Apply tiny smear of high-temp grease on brake cam and anchor pin.",
+        "Hook new springs onto fresh shoes, fold onto backing plate, refit wheel, torque 22mm axle to 88 Nm.",
+        "Adjust wingnut until rear pedal has 20-30mm free play."
+      ],
+      "tools": [
+        "22mm & 17mm Spanners",
+        "120-Grit Sandpaper",
+        "Brake Cleaner",
+        "High-Temp Grease"
+      ],
+      "subcategory": "Drum & Mechanical Linkage",
+      "description": "130mm cast-iron wheel hub drum with dual internal expanding bonded shoes activated via foot pedal rod.",
+      "purpose": "130mm cast-iron wheel hub drum with dual internal expanding bonded shoes activated via foot pedal rod.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Rear wheel hub backing plate",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Loosen rear brake adjusting wingnut on rear brake rod.",
+        "Remove rear wheel assembly from motorcycle."
+      ],
+      "requiredTools": [
+        "22mm & 17mm Spanners",
+        "120-Grit Sandpaper",
+        "Brake Cleaner",
+        "High-Temp Grease"
+      ],
+      "safetyWarnings": "Never use compressed air to blow brake dust! Wear a mask and use aerosol brake cleaner.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect every 5,000 km; replace shoes when wear indicator arrow aligns with limit notch.",
+      "estimatedCost": "₹220 - ₹320",
+      "relatedParts": [
+        "brake-rod-linkage",
+        "rear-wheel"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "brake-rod-linkage",
+      "name": "Rear Brake Foot Pedal, Actuator Rod & Spring",
+      "category": "Braking System",
+      "icon": "HelpCircle",
+      "image": "/images/parts/brake-cable-rod.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Solid steel tension rod transfers rider foot pedal force to the rear drum brake operating cam lever.",
+      "failures": "Bent actuator rod from road debris, rusted pivot joint, stripped wingnut thread, broken return spring.",
+      "symptoms": "Brake pedal sticking down and not returning, rear brake dragging and overheating, brake light staying ON.",
+      "interval": "Lubricate pedal pivot pin every 5,000 km; check split pin integrity.",
+      "cost": "₹140 - ₹210",
+      "difficulty": "Basic DIY",
+      "safety": "Always ensure the safety split pin (cotter pin) is fitted through the brake rod clevis pin to prevent disconnect.",
+      "diySteps": [
+        "Inspect brake rod running along right side of swingarm.",
+        "Check the coil return spring connected between brake pedal and chassis.",
+        "Spray pivot joint with penetrating oil and apply grease to pedal pivot shaft.",
+        "Inspect rear brake light switch spring connected to pedal; adjust switch plastic nut so light illuminates with 10mm pedal depression.",
+        "Verify rear wingnut rotates smoothly on rod threads."
+      ],
+      "tools": [
+        "Pliers",
+        "10mm Open Spanner",
+        "Multipurpose Grease",
+        "Clean Rag"
+      ],
+      "subcategory": "Drum & Mechanical Linkage",
+      "description": "Solid steel tension rod transfers rider foot pedal force to the rear drum brake operating cam lever.",
+      "purpose": "Solid steel tension rod transfers rider foot pedal force to the rear drum brake operating cam lever.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Right footpeg brake pedal linked to rear hub lever arm",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect brake rod running along right side of swingarm.",
+        "Check the coil return spring connected between brake pedal and chassis."
+      ],
+      "requiredTools": [
+        "Pliers",
+        "10mm Open Spanner",
+        "Multipurpose Grease",
+        "Clean Rag"
+      ],
+      "safetyWarnings": "Always ensure the safety split pin (cotter pin) is fitted through the brake rod clevis pin to prevent disconnect.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Lubricate pedal pivot pin every 5,000 km; check split pin integrity.",
+      "estimatedCost": "₹140 - ₹210",
+      "relatedParts": [
+        "rear-brake-drum",
+        "stands-footpegs"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "front-telescopic-forks",
+      "name": "31mm Heavy-Duty Telescopic Front Forks (135mm Travel)",
+      "category": "Suspension & Steering",
+      "icon": "Settings",
+      "image": "/images/parts/telescopic-forks.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual hydraulic telescopic front stanchions with internal damping rods absorb high-speed road impacts.",
+      "failures": "Fork oil seal rupture from dried insect/dirt abrasion on chrome legs, pitted stanchions, depleted fork oil.",
+      "symptoms": "Oil rings and drips down fork lowers onto brake caliper, front end bottoming out with metal clunk over speed breakers.",
+      "interval": "Inspect chrome tubes weekly; replace fork oil (145 ml per leg, 10W / 20W oil) every 15,000 km.",
+      "cost": "₹280 (Seals) / ₹2,400 (Fork assembly)",
+      "difficulty": "Moderate DIY",
+      "safety": "Keep chrome stanchions polished and clean. Even a tiny stone nick in the chrome will slice a new oil seal immediately.",
+      "diySteps": [
+        "Jack motorcycle under engine crankcase until front wheel is off ground.",
+        "Remove front wheel, mudguard, and brake caliper.",
+        "Loosen upper and lower triple tree pinch bolts (12mm & 14mm).",
+        "Slide fork leg downward out of the clamps.",
+        "Unscrew top fork cap bolt (caution: internal spring is under compression).",
+        "Pour out old dark fork oil into measuring cup.",
+        "Pry out old oil seal, press in new 31mm dual-lip fork oil seal.",
+        "Pour in exactly 145 ml of 10W/20W fork oil per leg, pump leg 10 times to bleed, reinstall."
+      ],
+      "tools": [
+        "12mm & 14mm Sockets",
+        "Allen Key",
+        "Measuring Cylinder",
+        "Fork Oil (10W)",
+        "Seal Driver"
+      ],
+      "subcategory": "Front Suspension",
+      "description": "Dual hydraulic telescopic front stanchions with internal damping rods absorb high-speed road impacts.",
+      "purpose": "Dual hydraulic telescopic front stanchions with internal damping rods absorb high-speed road impacts.",
+      "system": "Damping & Steering Geometry",
+      "location": "Front steering triple clamps to front axle",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "telescopic-forks",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Jack motorcycle under engine crankcase until front wheel is off ground.",
+        "Remove front wheel, mudguard, and brake caliper."
+      ],
+      "requiredTools": [
+        "12mm & 14mm Sockets",
+        "Allen Key",
+        "Measuring Cylinder",
+        "Fork Oil (10W)",
+        "Seal Driver"
+      ],
+      "safetyWarnings": "Keep chrome stanchions polished and clean. Even a tiny stone nick in the chrome will slice a new oil seal immediately.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect chrome tubes weekly; replace fork oil (145 ml per leg, 10W / 20W oil) every 15,000 km.",
+      "estimatedCost": "₹280 (Seals) / ₹2,400 (Fork assembly)",
+      "relatedParts": [
+        "steering-bearings",
+        "front-wheel",
+        "front-brake-disc"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "rear-nitrox-shocks",
+      "name": "Twin Nitrox Gas-Charged Rear Shock Absorbers",
+      "category": "Suspension & Steering",
+      "icon": "Settings",
+      "image": "/images/parts/rear-shock-absorbers.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Twin hydraulic dampers with external gold nitrogen gas reservoirs prevent oil foaming during aggressive riding.",
+      "failures": "Damper shaft seal weeping oil, nitrogen gas pressure loss, cracked lower rubber eyelet bushing.",
+      "symptoms": "Pulsing rear pogo-stick bounce after bumps, cornering wallow, bottoming out with pillion.",
+      "interval": "Inspect for oil misting every 5,000 km; adjust 5-step preload for rider weight.",
+      "cost": "₹1,800 - ₹2,600 (Pair)",
+      "difficulty": "Basic DIY",
+      "safety": "Always set the preload step equally on both left and right shocks. Unequal preload twists the swingarm.",
+      "diySteps": [
+        "Place bike on center stand so rear suspension is completely unloaded.",
+        "Inspect gold nitrogen piggyback canisters for physical stone damage.",
+        "To adjust preload: use C-hook pin spanner on lower notched collar (1=Softest, 3=Standard, 5=Heavy Pillion).",
+        "To replace: remove upper 14mm acorn nut and lower 12mm bolt on swingarm.",
+        "Slide off shock absorber, inspect rubber mounting eyelet bushes.",
+        "Mount new Nitrox shock and torque upper nut to 35 Nm and lower bolt to 30 Nm."
+      ],
+      "tools": [
+        "C-Hook Preload Pin Spanner",
+        "14mm & 12mm Sockets & Ratchet"
+      ],
+      "subcategory": "Rear Suspension & Swingarm",
+      "description": "Twin hydraulic dampers with external gold nitrogen gas reservoirs prevent oil foaming during aggressive riding.",
+      "purpose": "Twin hydraulic dampers with external gold nitrogen gas reservoirs prevent oil foaming during aggressive riding.",
+      "system": "Damping & Steering Geometry",
+      "location": "Twin gas-charged dampers at swingarm & sub-frame",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "rear-shock-absorbers",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Place bike on center stand so rear suspension is completely unloaded.",
+        "Inspect gold nitrogen piggyback canisters for physical stone damage."
+      ],
+      "requiredTools": [
+        "C-Hook Preload Pin Spanner",
+        "14mm & 12mm Sockets & Ratchet"
+      ],
+      "safetyWarnings": "Always set the preload step equally on both left and right shocks. Unequal preload twists the swingarm.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect for oil misting every 5,000 km; adjust 5-step preload for rider weight.",
+      "estimatedCost": "₹1,800 - ₹2,600 (Pair)",
+      "relatedParts": [
+        "swingarm",
+        "rear-wheel",
+        "cush-drive"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "steering-bearings",
+      "name": "Tapered Roller / Ball & Cone Steering Head Bearings",
+      "category": "Suspension & Steering",
+      "icon": "CircleDot",
+      "image": "/images/parts/steering-bearings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual bearing races in frame headstock allow smooth, precise handlebar steering under braking and turning loads.",
+      "failures": "Ball denting ('brinelling') in center track, dry rusted grease, loose stem nut causing play.",
+      "symptoms": "Handlebar resisting micro-turns or 'locking' in straight-ahead notch, loud shuddering click under hard front braking.",
+      "interval": "Inspect steering free play every 5,000 km; repack with lithium grease every 15,000 km.",
+      "cost": "₹320 - ₹450",
+      "difficulty": "Advanced DIY",
+      "safety": "Never overtighten steering stem nut. Front end must fall gently to lock-stop under its own weight when nudged.",
+      "diySteps": [
+        "Jack bike up with front wheel off ground.",
+        "Remove handlebars, headlamp assembly, front wheel, and fork legs.",
+        "Loosen central 30mm steering stem top nut.",
+        "Unthread slotted bearing adjuster ring and lower triple tree down from frame headstock.",
+        "Catch ball bearings, wipe old dried grease from upper and lower bearing cups.",
+        "Inspect hardened steel cups for dent ridges.",
+        "Pack cups with waterproof high-pressure grease, install new balls or tapered roller set.",
+        "Reassemble, tighten adjuster ring until zero play exists with silky smooth sweep."
+      ],
+      "tools": [
+        "30mm Socket",
+        "C-Spanner",
+        "High-Pressure Wheel Bearing Grease",
+        "Brass Drift"
+      ],
+      "subcategory": "Steering Head",
+      "description": "Dual bearing races in frame headstock allow smooth, precise handlebar steering under braking and turning loads.",
+      "purpose": "Dual bearing races in frame headstock allow smooth, precise handlebar steering under braking and turning loads.",
+      "system": "Damping & Steering Geometry",
+      "location": "Frame headstock steering stem column",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Jack bike up with front wheel off ground.",
+        "Remove handlebars, headlamp assembly, front wheel, and fork legs."
+      ],
+      "requiredTools": [
+        "30mm Socket",
+        "C-Spanner",
+        "High-Pressure Wheel Bearing Grease",
+        "Brass Drift"
+      ],
+      "safetyWarnings": "Never overtighten steering stem nut. Front end must fall gently to lock-stop under its own weight when nudged.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect steering free play every 5,000 km; repack with lithium grease every 15,000 km.",
+      "estimatedCost": "₹320 - ₹450",
+      "relatedParts": [
+        "front-telescopic-forks",
+        "switchgear-throttle",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "swingarm",
+      "name": "Box-Section Steel Swingarm & Bronze Pivot Bushes",
+      "category": "Suspension & Steering",
+      "icon": "Shield",
+      "image": "/images/parts/swingarm.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Rigid rectangular box-section steel swingarm articulates rear axle travel around chassis pivot bolt.",
+      "failures": "Worn pivot bushes creating lateral wheel play, bent swingarm from crash, chain adjuster bolt seizure.",
+      "symptoms": "Motorcycle feeling unstable / loose in high-speed highway corners, rear wheel misaligning with front.",
+      "interval": "Inspect swingarm lateral play every 10,000 km; lubricate pivot shaft every 20,000 km.",
+      "cost": "₹1,600 - ₹2,300",
+      "difficulty": "Moderate DIY",
+      "safety": "Inspect chain slider rubber on top of swingarm. If worn through, the steel drive chain will saw through the aluminium swingarm.",
+      "diySteps": [
+        "Place bike on center stand, remove rear wheel and chain.",
+        "Grab rear of swingarm and shake firmly sideways: there should be ZERO lateral play.",
+        "Remove rear shock lower mounting bolts.",
+        "Loosen and remove main 19mm swingarm pivot axle bolt.",
+        "Slide swingarm out of frame.",
+        "Inspect bronze / nylon pivot bushes inside swingarm tube.",
+        "Press in new pivot bushes, coat pivot shaft with heavy grease, reinstall and torque 19mm nut to 85 Nm."
+      ],
+      "tools": [
+        "19mm & 17mm Sockets",
+        "Heavy Waterproof Grease",
+        "Torque Wrench"
+      ],
+      "subcategory": "Rear Suspension & Swingarm",
+      "description": "Rigid rectangular box-section steel swingarm articulates rear axle travel around chassis pivot bolt.",
+      "purpose": "Rigid rectangular box-section steel swingarm articulates rear axle travel around chassis pivot bolt.",
+      "system": "Damping & Steering Geometry",
+      "location": "Pivots behind engine crankcase to rear axle",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "swingarm",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Place bike on center stand, remove rear wheel and chain.",
+        "Grab rear of swingarm and shake firmly sideways: there should be ZERO lateral play."
+      ],
+      "requiredTools": [
+        "19mm & 17mm Sockets",
+        "Heavy Waterproof Grease",
+        "Torque Wrench"
+      ],
+      "safetyWarnings": "Inspect chain slider rubber on top of swingarm. If worn through, the steel drive chain will saw through the aluminium swingarm.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect swingarm lateral play every 10,000 km; lubricate pivot shaft every 20,000 km.",
+      "estimatedCost": "₹1,600 - ₹2,300",
+      "relatedParts": [
+        "rear-nitrox-shocks",
+        "chain",
+        "rear-wheel"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "front-wheel",
+      "name": "17-Inch 6-Spoke Black Alloy Wheel & 80/100-17 Tyre",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/front-tyre.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Die-cast aluminium alloy 6-spoke rim fitted with tubeless directional front road tyre.",
+      "failures": "Rim bend / crack from severe pothole impact, uneven tyre cupping, tubeless bead air leak.",
+      "symptoms": "Handlebar shaking at 60 km/h, slow loss of air pressure over 3 days, vibration under braking.",
+      "interval": "Maintain cold pressure weekly (28 psi); replace tyre when tread reaches 1.5mm TWI.",
+      "cost": "₹1,650 - ₹2,100 (Tyre)",
+      "difficulty": "Basic DIY",
+      "safety": "Always maintain 28 psi cold tyre pressure. Inspect rim bead lips for cracks after hitting deep potholes.",
+      "diySteps": [
+        "Inspect tyre tread depth at wear indicator bars across center grooves.",
+        "Check rim lip for radial or lateral runout (spin wheel by hand, limit: 1.0 mm).",
+        "To remove: unbolt speedometer cable screw and ByBre caliper bolts (12mm).",
+        "Loosen 17mm front axle nut, slide axle bolt out, support wheel.",
+        "Inspect wheel bearings by rotating with finger (must feel silky smooth with zero grit).",
+        "Reinstall wheel with axle spacers in place, torque front axle nut to 59 Nm."
+      ],
+      "tools": [
+        "17mm & 14mm Spanners",
+        "12mm Socket",
+        "Tyre Pressure Gauge"
+      ],
+      "subcategory": "Wheels & Tyres",
+      "description": "Die-cast aluminium alloy 6-spoke rim fitted with tubeless directional front road tyre.",
+      "purpose": "Die-cast aluminium alloy 6-spoke rim fitted with tubeless directional front road tyre.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Front axle between telescopic fork lowers",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "front-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Front Pressure": "28 psi"
+      },
+      "inspectionSteps": [
+        "Inspect tyre tread depth at wear indicator bars across center grooves.",
+        "Check rim lip for radial or lateral runout (spin wheel by hand, limit: 1.0 mm)."
+      ],
+      "requiredTools": [
+        "17mm & 14mm Spanners",
+        "12mm Socket",
+        "Tyre Pressure Gauge"
+      ],
+      "safetyWarnings": "Always maintain 28 psi cold tyre pressure. Inspect rim bead lips for cracks after hitting deep potholes.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Maintain cold pressure weekly (28 psi); replace tyre when tread reaches 1.5mm TWI.",
+      "estimatedCost": "₹1,650 - ₹2,100 (Tyre)",
+      "relatedParts": [
+        "rear-wheel",
+        "wheel-bearings",
+        "front-brake-disc"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "rear-wheel",
+      "name": "17-Inch 6-Spoke Black Alloy Wheel & 100/90-17 Tyre",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/rear-tyre.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Wide 17-inch rear alloy rim accommodates 100/90-17 tubeless tyre for high-speed highway grip.",
+      "failures": "Punctures, center tread flat-spotting from straight-line highway riding, tubeless valve rot.",
+      "symptoms": "Rear end sliding out in wet corners, heavy sluggish handling when tyre pressure drops.",
+      "interval": "Check pressure weekly (32 psi solo, 38 psi pillion); replace tyre at 20,000 - 25,000 km.",
+      "cost": "₹2,100 - ₹2,800",
+      "difficulty": "Moderate DIY",
+      "safety": "Never ride with tyre pressure below 30 psi. Low pressure causes sidewall squirm and dangerous rim damage.",
+      "diySteps": [
+        "Place bike on center stand.",
+        "Loosen rear brake linkage wingnut and disconnect brake torque link arm.",
+        "Loosen chain adjusters, remove 22mm rear axle nut.",
+        "Push wheel forward, lift drive chain off rear sprocket.",
+        "Slide axle bolt out, remove rear wheel assembly.",
+        "Inspect tyre tread and tubeless L-shaped angled air valve.",
+        "Reinstall wheel, align chain tension notches equally on swingarm, torque 22mm axle to 88 Nm."
+      ],
+      "tools": [
+        "22mm & 17mm Ring Spanners",
+        "Tyre Pressure Gauge",
+        "Foot Pump"
+      ],
+      "subcategory": "Wheels & Tyres",
+      "description": "Wide 17-inch rear alloy rim accommodates 100/90-17 tubeless tyre for high-speed highway grip.",
+      "purpose": "Wide 17-inch rear alloy rim accommodates 100/90-17 tubeless tyre for high-speed highway grip.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Rear swingarm / final-drive axle",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "rear-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Rear Pressure": "32 psi (Solo) / 38 psi (Pillion)"
+      },
+      "inspectionSteps": [
+        "Place bike on center stand.",
+        "Loosen rear brake linkage wingnut and disconnect brake torque link arm."
+      ],
+      "requiredTools": [
+        "22mm & 17mm Ring Spanners",
+        "Tyre Pressure Gauge",
+        "Foot Pump"
+      ],
+      "safetyWarnings": "Never ride with tyre pressure below 30 psi. Low pressure causes sidewall squirm and dangerous rim damage.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Check pressure weekly (32 psi solo, 38 psi pillion); replace tyre at 20,000 - 25,000 km.",
+      "estimatedCost": "₹2,100 - ₹2,800",
+      "relatedParts": [
+        "front-wheel",
+        "wheel-bearings",
+        "cush-drive",
+        "chain"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "wheel-bearings",
+      "name": "Sealed Deep-Groove Front & Rear Wheel Bearings",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/wheel-bearings.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "High-speed rubber-sealed ball bearings (6301-2RS front, 6202-2RS / 6004-2RS rear) support axle rotation.",
+      "failures": "Water intrusion washing out grease, spalled steel ball surfaces, excessive axial play.",
+      "symptoms": "Rumbling wheel noise that increases with road speed, wheel wobbling side-to-side on axle.",
+      "interval": "Inspect during every tyre change or 10,000 km; replace immediately if gritty.",
+      "cost": "₹180 - ₹260 (Per pair)",
+      "difficulty": "Moderate DIY",
+      "safety": "Always replace wheel bearings as a matched pair on both sides of the hub. Never hammer directly on the inner race.",
+      "diySteps": [
+        "Remove wheel from motorcycle and pull out external dust seals.",
+        "Insert long brass drift from opposite side, catching edge of inner bearing race.",
+        "Tap drift around circumference evenly with hammer to drive bearing out of hub pocket.",
+        "Remove center axle spacer sleeve, drive out opposite bearing.",
+        "Clean hub bearing bore.",
+        "Press or tap new bearings into hub using socket that matches ONLY the outer race.",
+        "Ensure center spacer tube is installed before driving second bearing."
+      ],
+      "tools": [
+        "Bearing Drift / Driver Set",
+        "Hammer",
+        "High-Temp Wheel Bearing Grease",
+        "Circlip Pliers"
+      ],
+      "subcategory": "Hub Bearings",
+      "description": "High-speed rubber-sealed ball bearings (6301-2RS front, 6202-2RS / 6004-2RS rear) support axle rotation.",
+      "purpose": "High-speed rubber-sealed ball bearings (6301-2RS front, 6202-2RS / 6004-2RS rear) support axle rotation.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Pressed inside front and rear wheel hub bores",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove wheel from motorcycle and pull out external dust seals.",
+        "Insert long brass drift from opposite side, catching edge of inner bearing race."
+      ],
+      "requiredTools": [
+        "Bearing Drift / Driver Set",
+        "Hammer",
+        "High-Temp Wheel Bearing Grease",
+        "Circlip Pliers"
+      ],
+      "safetyWarnings": "Always replace wheel bearings as a matched pair on both sides of the hub. Never hammer directly on the inner race.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect during every tyre change or 10,000 km; replace immediately if gritty.",
+      "estimatedCost": "₹180 - ₹260 (Per pair)",
+      "relatedParts": [
+        "front-wheel",
+        "rear-wheel",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "battery",
+      "name": "12V 4Ah / 5Ah VRLA Maintenance-Free Battery",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/battery.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supplies current to self-starter motor, digital instrument cluster, BCU, and twin wolf-eye pilot lamps.",
+      "failures": "Sulphated lead plates from disuse, terminal oxide crusting, resting voltage dropping below 12.4V.",
+      "symptoms": "Starter relay clicking rapidly without cranking engine, digital speedometer resetting when starter button is pressed.",
+      "interval": "Check terminal tightness every 3 months; replace every 3-4 years.",
+      "cost": "₹1,350 - ₹1,750",
+      "difficulty": "Basic DIY",
+      "safety": "Always disconnect negative (-) black cable first. Connect positive (+) red cable first during installation.",
+      "diySteps": [
+        "Remove left side body panel using key lock.",
+        "Remove battery retention strap / clamp bolt (10mm).",
+        "Disconnect black negative (-) terminal bolt first.",
+        "Disconnect red positive (+) terminal bolt.",
+        "Slide battery out of tray.",
+        "Clean terminal eyelets with wire brush.",
+        "Insert new 12V 4Ah / 5Ah VRLA battery, connect (+) red first, then (-) black.",
+        "Coat terminals with petroleum jelly to prevent sulphate corrosion."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "10mm Open Spanner",
+        "Petroleum Jelly",
+        "Wire Brush"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Supplies current to self-starter motor, digital instrument cluster, BCU, and twin wolf-eye pilot lamps.",
+      "purpose": "Supplies current to self-starter motor, digital instrument cluster, BCU, and twin wolf-eye pilot lamps.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Battery tray behind side panel or under-seat/front bay",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "battery",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove left side body panel using key lock.",
+        "Remove battery retention strap / clamp bolt (10mm)."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "10mm Open Spanner",
+        "Petroleum Jelly",
+        "Wire Brush"
+      ],
+      "safetyWarnings": "Always disconnect negative (-) black cable first. Connect positive (+) red cable first during installation.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Check terminal tightness every 3 months; replace every 3-4 years.",
+      "estimatedCost": "₹1,350 - ₹1,750",
+      "relatedParts": [
+        "stator-magneto",
+        "regulator-rectifier",
+        "starter-motor",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "stator-magneto",
+      "name": "12-Pole AC Magneto Stator & Pickup Coil",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/stator-magneto.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Generates alternating current (AC) for battery charging, ignition CDI trigger, and lighting systems.",
+      "failures": "Burnout/charring of copper coil windings, open circuit in pulse trigger pickup coil.",
+      "symptoms": "Battery draining flat while riding, no spark at both spark plugs, engine cutting out when hot.",
+      "interval": "Test charging output voltage (14.2V ± 0.4V at 4000 RPM) every 10,000 km.",
+      "cost": "₹1,200 - ₹1,650",
+      "difficulty": "Advanced DIY",
+      "safety": "Always use dedicated Pulsar flywheel puller to remove magneto rotor. Never strike rotor with a hammer.",
+      "diySteps": [
+        "Drain engine oil or lean bike to right side.",
+        "Remove left engine crankcase alternator cover (8mm bolts).",
+        "Use rotor puller tool to unseat flywheel from tapered crankshaft.",
+        "Inspect stator coils mounted inside cover: copper windings should be amber, not charred black.",
+        "Measure pickup coil resistance across blue/white and black/yellow wires (180 - 240 ohms).",
+        "Replace stator stator assembly with new OEM unit, torque flywheel nut to 54 Nm."
+      ],
+      "tools": [
+        "Bajaj Flywheel Puller",
+        "Flywheel Holder",
+        "Digital Multimeter",
+        "8mm & 14mm Sockets"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Generates alternating current (AC) for battery charging, ignition CDI trigger, and lighting systems.",
+      "purpose": "Generates alternating current (AC) for battery charging, ignition CDI trigger, and lighting systems.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Left crankcase generator cover around flywheel",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "stator-magneto",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Drain engine oil or lean bike to right side.",
+        "Remove left engine crankcase alternator cover (8mm bolts)."
+      ],
+      "requiredTools": [
+        "Bajaj Flywheel Puller",
+        "Flywheel Holder",
+        "Digital Multimeter",
+        "8mm & 14mm Sockets"
+      ],
+      "safetyWarnings": "Always use dedicated Pulsar flywheel puller to remove magneto rotor. Never strike rotor with a hammer.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Test charging output voltage (14.2V ± 0.4V at 4000 RPM) every 10,000 km.",
+      "estimatedCost": "₹1,200 - ₹1,650",
+      "relatedParts": [
+        "regulator-rectifier",
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "regulator-rectifier",
+      "name": "Fin-Cooled 12V DC Voltage Regulator / Rectifier (RR Unit)",
+      "category": "Electrical & Ignition",
+      "icon": "Activity",
+      "image": "/images/parts/regulator-rectifier.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Converts three-phase AC from stator into smooth 14.4V DC to charge battery and power DC electronics.",
+      "failures": "Internal zener diode blowout, thermal overload causing over-voltage (> 16V, boiling battery acid).",
+      "symptoms": "Headlamp bulbs blowing frequently, battery bulging/leaking acid, or battery not charging at all.",
+      "interval": "Test output voltage with multimeter across battery terminals at 4,000 RPM (must stay 14.0 - 14.6V).",
+      "cost": "₹550 - ₹750",
+      "difficulty": "Basic DIY",
+      "safety": "Ensure RR unit metal cooling fins are clean of road mud. Ensure mounting bolts make clean metal ground to frame.",
+      "diySteps": [
+        "Locate RR unit with aluminium cooling fins mounted under the fuel tank / right side panel.",
+        "Disconnect the multi-pin electrical coupler.",
+        "Inspect coupler pins for heat melting or brown scorch marks.",
+        "Remove the 2x 10mm mounting bolts holding RR unit to chassis.",
+        "Clean frame mounting ground contact surface with wire brush.",
+        "Bolt on new OEM RR unit, reconnect coupler firmly, and verify charging voltage at battery with multimeter."
+      ],
+      "tools": [
+        "10mm Socket & Ratchet",
+        "Digital Multimeter",
+        "Wire Brush"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Converts three-phase AC from stator into smooth 14.4V DC to charge battery and power DC electronics.",
+      "purpose": "Converts three-phase AC from stator into smooth 14.4V DC to charge battery and power DC electronics.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Frame-mounted finned unit under tank / side panel",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Locate RR unit with aluminium cooling fins mounted under the fuel tank / right side panel.",
+        "Disconnect the multi-pin electrical coupler."
+      ],
+      "requiredTools": [
+        "10mm Socket & Ratchet",
+        "Digital Multimeter",
+        "Wire Brush"
+      ],
+      "safetyWarnings": "Ensure RR unit metal cooling fins are clean of road mud. Ensure mounting bolts make clean metal ground to frame.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Test output voltage with multimeter across battery terminals at 4,000 RPM (must stay 14.0 - 14.6V).",
+      "estimatedCost": "₹550 - ₹750",
+      "relatedParts": [
+        "stator-magneto",
+        "battery",
+        "wiring-harness",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "starter-motor",
+      "name": "12V DC Electric Starter Motor & Solenoid Relay",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/starter-motor.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "High-torque permanent magnet DC motor cranks engine crankshaft via starter clutch and idler gears.",
+      "failures": "Worn carbon brushes, commutater copper segment pitting, burned solenoid relay switch contacts.",
+      "symptoms": "Starter button produces audible 'click' from relay under seat but motor fails to spin engine.",
+      "interval": "Inspect carbon brushes (replace if worn below 5mm) every 25,000 km.",
+      "cost": "₹180 (Brushes) / ₹1,450 (Starter motor)",
+      "difficulty": "Moderate DIY",
+      "safety": "Heavy positive cable connects straight to battery. Always disconnect battery negative terminal first before unbolting starter motor.",
+      "diySteps": [
+        "Disconnect battery ground (-) cable.",
+        "Locate starter motor seated horizontally behind cylinder block on top of crankcase.",
+        "Remove protective rubber boot and 10mm nut on motor positive (+) terminal post.",
+        "Remove the 2x 8mm mounting bolts holding starter motor flange into crankcase.",
+        "Pull starter motor backward out of engine case.",
+        "Disassemble motor end-cap to inspect carbon brushes and commutator.",
+        "Replace carbon brushes and clean commutator grooves with hobby knife.",
+        "Reinstall with fresh O-ring on motor snout."
+      ],
+      "tools": [
+        "8mm & 10mm Sockets",
+        "#2 Philips Screwdriver",
+        "Wire Brush"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "High-torque permanent magnet DC motor cranks engine crankshaft via starter clutch and idler gears.",
+      "purpose": "High-torque permanent magnet DC motor cranks engine crankshaft via starter clutch and idler gears.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted against upper/rear crankcase starter drive",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "starter-motor",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Disconnect battery ground (-) cable.",
+        "Locate starter motor seated horizontally behind cylinder block on top of crankcase."
+      ],
+      "requiredTools": [
+        "8mm & 10mm Sockets",
+        "#2 Philips Screwdriver",
+        "Wire Brush"
+      ],
+      "safetyWarnings": "Heavy positive cable connects straight to battery. Always disconnect battery negative terminal first before unbolting starter motor.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Inspect carbon brushes (replace if worn below 5mm) every 25,000 km.",
+      "estimatedCost": "₹180 (Brushes) / ₹1,450 (Starter motor)",
+      "relatedParts": [
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "ignition-coil",
+      "name": "Dual High-Tension (HT) Ignition Coils (Left & Right)",
+      "category": "Electrical & Ignition",
+      "icon": "Zap",
+      "image": "/images/parts/ignition-coil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Two separate step-up transformers boost 12V primary pulse to 25,000+ volts for the dual spark plugs.",
+      "failures": "High-voltage breakdown in secondary coil, cracked HT lead rubber, internal resistance out of spec.",
+      "symptoms": "Engine cutting out in rain / monsoon puddles, high-RPM misfire, weak orange spark instead of crisp blue.",
+      "interval": "Inspect spark plug boots and HT leads for cracks every 10,000 km.",
+      "cost": "₹380 - ₹520 (Each)",
+      "difficulty": "Basic DIY",
+      "safety": "Never hold spark plug wire while cranking engine! 25,000V shock is painful and dangerous.",
+      "diySteps": [
+        "Remove fuel tank to expose frame top tube.",
+        "Locate the two ignition coils mounted to the underside of the frame backbone.",
+        "Disconnect low-voltage spade terminals on primary side.",
+        "Unscrew mounting bolts (10mm).",
+        "Inspect secondary HT cable for rubber cracks or perishing.",
+        "Test primary coil resistance (0.3 - 0.5 ohms) and secondary resistance (4.5 - 6.5 k-ohms) with multimeter.",
+        "Replace defective coil, ensure clean frame ground, and re-mount securely."
+      ],
+      "tools": [
+        "10mm Socket",
+        "Digital Multimeter",
+        "Dielectric Silicone Grease"
+      ],
+      "subcategory": "Ignition & Engine Management",
+      "description": "Two separate step-up transformers boost 12V primary pulse to 25,000+ volts for the dual spark plugs.",
+      "purpose": "Two separate step-up transformers boost 12V primary pulse to 25,000+ volts for the dual spark plugs.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted under fuel tank backbone above spark plug",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "ignition-coil",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove fuel tank to expose frame top tube.",
+        "Locate the two ignition coils mounted to the underside of the frame backbone."
+      ],
+      "requiredTools": [
+        "10mm Socket",
+        "Digital Multimeter",
+        "Dielectric Silicone Grease"
+      ],
+      "safetyWarnings": "Never hold spark plug wire while cranking engine! 25,000V shock is painful and dangerous.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect spark plug boots and HT leads for cracks every 10,000 km.",
+      "estimatedCost": "₹380 - ₹520 (Each)",
+      "relatedParts": [
+        "spark-plug",
+        "cdi-bcu",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "cdi-bcu",
+      "name": "Digital Microprocessor CDI / Body Control Unit (BCU)",
+      "category": "Electrical & Ignition",
+      "icon": "Cpu",
+      "image": "/images/parts/cdi-unit.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Microprocessor controls digital twin-spark ignition mapping, auto-turn-off indicators, and electrical interlocks.",
+      "failures": "Internal circuit board trace burnout from jump-starting with car battery, water intrusion.",
+      "symptoms": "No spark at both plugs despite good stator and coils; indicators not blinking; engine dying at exactly 4,000 RPM.",
+      "interval": "Inspect multi-pin waterproof coupler annually.",
+      "cost": "₹1,250 - ₹1,850",
+      "difficulty": "Basic DIY",
+      "safety": "Never jump-start a Pulsar directly from a running car alternator! The voltage spikes destroy the digital CDI unit.",
+      "diySteps": [
+        "Remove rider and pillion seats to access under-seat electronics tray.",
+        "Locate black sealed microprocessor CDI / BCU module.",
+        "Slide unit out of rubber vibration-damping pocket.",
+        "Disconnect the multi-pin connector latch and inspect pins for green corrosion or water.",
+        "Test replacement OEM CDI module by plugging into harness.",
+        "Verify engine starts instantly and revs cleanly past 6,000 RPM."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "Electrical Contact Cleaner Spray"
+      ],
+      "subcategory": "Ignition & Engine Management",
+      "description": "Microprocessor controls digital twin-spark ignition mapping, auto-turn-off indicators, and electrical interlocks.",
+      "purpose": "Microprocessor controls digital twin-spark ignition mapping, auto-turn-off indicators, and electrical interlocks.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Protected electronics bay under seat / side panel",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove rider and pillion seats to access under-seat electronics tray.",
+        "Locate black sealed microprocessor CDI / BCU module."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "Electrical Contact Cleaner Spray"
+      ],
+      "safetyWarnings": "Never jump-start a Pulsar directly from a running car alternator! The voltage spikes destroy the digital CDI unit.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect multi-pin waterproof coupler annually.",
+      "estimatedCost": "₹1,250 - ₹1,850",
+      "relatedParts": [
+        "ignition-coil",
+        "stator-magneto",
+        "spark-plug",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "headlight-assembly",
+      "name": "Wolf-Eyed Twin Pilot Lamps, 35W Headlamp & LED Taillamp",
+      "category": "Electrical & Ignition",
+      "icon": "Zap",
+      "image": "/images/parts/headlight-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Iconic Pulsar wolf-eye bikini fairing with twin amber/white pilot lamps, 35/35W HS1 bulb, and twin LED vertical taillamp strips.",
+      "failures": "Blown HS1 halogen bulb filaments, fractured fairing stay brackets, dead LED diodes in taillamp strip.",
+      "symptoms": "No low beam, flickering headlight, broken bikini fairing rattling over bumps.",
+      "interval": "Inspect bulb operation before every night ride; adjust beam height screw annually.",
+      "cost": "₹160 (Bulb) / ₹1,400 (Fairing)",
+      "difficulty": "Basic DIY",
+      "safety": "Never touch the quartz glass of a halogen bulb with bare fingers. Finger oils vaporise and blacken the bulb envelope.",
+      "diySteps": [
+        "Remove 4x screws holding the front bikini fairing to the headlamp bracket.",
+        "Gently tilt fairing forward, unplug main 3-prong H4/HS1 bulb connector.",
+        "Peel back waterproof rubber dust boot.",
+        "Unhook wire retaining spring clip.",
+        "Remove old 35/35W HS1 bulb, insert new bulb aligning the 3 metal tabs.",
+        "Hook spring clip, refit rubber boot tightly, plug connector, and test high/low beams.",
+        "Reassemble bikini fairing screws."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "New 12V 35/35W HS1 Halogen Bulb",
+        "Clean Tissue"
+      ],
+      "subcategory": "Lighting",
+      "description": "Iconic Pulsar wolf-eye bikini fairing with twin amber/white pilot lamps, 35/35W HS1 bulb, and twin LED vertical taillamp strips.",
+      "purpose": "Iconic Pulsar wolf-eye bikini fairing with twin amber/white pilot lamps, 35/35W HS1 bulb, and twin LED vertical taillamp strips.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Front fork stays / nacelle or front cowl",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "headlight-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove 4x screws holding the front bikini fairing to the headlamp bracket.",
+        "Gently tilt fairing forward, unplug main 3-prong H4/HS1 bulb connector."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "New 12V 35/35W HS1 Halogen Bulb",
+        "Clean Tissue"
+      ],
+      "safetyWarnings": "Never touch the quartz glass of a halogen bulb with bare fingers. Finger oils vaporise and blacken the bulb envelope.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect bulb operation before every night ride; adjust beam height screw annually.",
+      "estimatedCost": "₹160 (Bulb) / ₹1,400 (Fairing)",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "wiring-harness",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "switchgear-throttle",
+      "name": "Backlit Blue Handlebar Switchgear & Dual Throttle Cables",
+      "category": "Controls & Accessories",
+      "icon": "Activity",
+      "image": "/images/parts/switchgear-throttle.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Signature Pulsar illuminated switchgear (blue LED backlights), engine kill switch, pass switch, and push-pull throttle cables.",
+      "failures": "Sticky engine kill switch contacts, broken throttle pull cable, moisture shorting horn switch.",
+      "symptoms": "Engine suddenly cutting out when handlebars are turned, sticky throttle tube not snapping back, horn dead.",
+      "interval": "Lubricate throttle cables with light machine oil every 5,000 km.",
+      "cost": "₹450 - ₹750",
+      "difficulty": "Moderate DIY",
+      "safety": "Always verify throttle snap-back! When released from full throttle, the twist grip MUST snap closed instantly in all handlebar positions.",
+      "diySteps": [
+        "Remove 2x Philips screws holding right handlebar switchgear clamshell.",
+        "Separate clamshell halves, unhook throttle cable barrel nipple from twist-grip cam.",
+        "Inspect dual cable inner wires for fraying.",
+        "Spray cable lubricant into cable sleeve until clean lube exits at carburetor end.",
+        "Clean handlebar tube under plastic throttle sleeve with dry cloth.",
+        "Reassemble clamshell, tighten screws, and test throttle snap-back with handlebars turned fully left and right."
+      ],
+      "tools": [
+        "#2 Philips Screwdriver",
+        "Cable Lube Tool",
+        "Light Machine Oil"
+      ],
+      "subcategory": "Handlebar Controls",
+      "description": "Signature Pulsar illuminated switchgear (blue LED backlights), engine kill switch, pass switch, and push-pull throttle cables.",
+      "purpose": "Signature Pulsar illuminated switchgear (blue LED backlights), engine kill switch, pass switch, and push-pull throttle cables.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Left and right handlebar grips & control pods",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "switchgear-throttle",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove 2x Philips screws holding right handlebar switchgear clamshell.",
+        "Separate clamshell halves, unhook throttle cable barrel nipple from twist-grip cam."
+      ],
+      "requiredTools": [
+        "#2 Philips Screwdriver",
+        "Cable Lube Tool",
+        "Light Machine Oil"
+      ],
+      "safetyWarnings": "Always verify throttle snap-back! When released from full throttle, the twist grip MUST snap closed instantly in all handlebar positions.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Lubricate throttle cables with light machine oil every 5,000 km.",
+      "estimatedCost": "₹450 - ₹750",
+      "relatedParts": [
+        "clutch-cable",
+        "carburetor-fi",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "instrument-cluster",
+      "name": "Digital-Analog Hybrid Speedometer & Analog 12K Tachometer",
+      "category": "Controls & Accessories",
+      "icon": "Gauge",
+      "image": "/images/parts/instrument-cluster.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Combines large analog rev-counter dial (tachometer) with amber/orange LCD digital speed, odometer, and fuel gauge.",
+      "failures": "Sunlight UV display fading, cracked front polycarbonate glass, broken magnetic speedo cable/sensor.",
+      "symptoms": "Speedometer reading 0 km/h while riding, tachometer needle jumping erratically or stuck.",
+      "interval": "Inspect speedo drive gear and cable every 5,000 km.",
+      "cost": "₹1,800 - ₹2,800",
+      "difficulty": "Basic DIY",
+      "safety": "Ensure instrument cluster rubber vibration mounting grommets are intact to prevent road shocks from cracking LCD display.",
+      "diySteps": [
+        "Check speedometer cable threaded into front wheel hub drive gear.",
+        "Unscrew knurled cable nut at front wheel, pull inner square wire out to check for snapping.",
+        "If broken, pull inner core out, lubricate new core with grease, slide in, and tighten knurled collar.",
+        "To replace cluster: remove bikini fairing (4 screws), unplug 16-pin waterproof connector, unbolt 3x 10mm nuts behind cluster.",
+        "Mount new unit on rubber damping bushes and re-torque nuts."
+      ],
+      "tools": [
+        "Pliers",
+        "10mm Socket",
+        "#2 Philips Screwdriver",
+        "Speedo Cable Grease"
+      ],
+      "subcategory": "Instrumentation",
+      "description": "Combines large analog rev-counter dial (tachometer) with amber/orange LCD digital speed, odometer, and fuel gauge.",
+      "purpose": "Combines large analog rev-counter dial (tachometer) with amber/orange LCD digital speed, odometer, and fuel gauge.",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Upper triple clamp / cockpit cowl above headlamp",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "instrument-cluster",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check speedometer cable threaded into front wheel hub drive gear.",
+        "Unscrew knurled cable nut at front wheel, pull inner square wire out to check for snapping."
+      ],
+      "requiredTools": [
+        "Pliers",
+        "10mm Socket",
+        "#2 Philips Screwdriver",
+        "Speedo Cable Grease"
+      ],
+      "safetyWarnings": "Ensure instrument cluster rubber vibration mounting grommets are intact to prevent road shocks from cracking LCD display.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect speedo drive gear and cable every 5,000 km.",
+      "estimatedCost": "₹1,800 - ₹2,800",
+      "relatedParts": [
+        "wiring-harness",
+        "battery",
+        "front-wheel",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "wiring-harness",
+      "name": "Sealed Main Automotive Wiring Loom & Fuse Block",
+      "category": "Electrical & Ignition",
+      "icon": "Activity",
+      "image": "/images/parts/wiring-harness.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Complete multi-conductor automotive wiring harness connecting battery, BCU, lights, sensors, and ignition.",
+      "failures": "Wire chafing at steering headstock from repeated turning, blown 15A/10A blade fuses, corroded bullet connectors.",
+      "symptoms": "Intermittent headlight cutout when turning handle left, fuse blowing repeatedly, tail light dead.",
+      "interval": "Inspect wiring harness sheath around steering neck every 5,000 km.",
+      "cost": "₹30 (Fuses) / ₹1,950 (Harness)",
+      "difficulty": "Basic DIY",
+      "safety": "Never bypass a blown fuse with copper wire strand! A shorted wire can ignite fuel fumes in the battery tray.",
+      "diySteps": [
+        "Remove left side battery cover to access fuse holder.",
+        "Check the 15A main fuse and 10A sub-circuits.",
+        "If blown, inspect steering head area for pinched or chafed wires where harness bends.",
+        "Wrap any exposed copper wire with vulcanised self-fusing electrical tape.",
+        "Replace blown fuse with identical rating blade fuse.",
+        "Check frame ground bolt under fuel tank is clean and tight."
+      ],
+      "tools": [
+        "Fuse Puller",
+        "Spare 10A & 15A Blade Fuses",
+        "Self-Amalgamating Tape",
+        "Multimeter"
+      ],
+      "subcategory": "Wiring & Protection",
+      "description": "Complete multi-conductor automotive wiring harness connecting battery, BCU, lights, sensors, and ignition.",
+      "purpose": "Complete multi-conductor automotive wiring harness connecting battery, BCU, lights, sensors, and ignition.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Routed along main frame spine, headstock, and tail",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "wiring-harness",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove left side battery cover to access fuse holder.",
+        "Check the 15A main fuse and 10A sub-circuits."
+      ],
+      "requiredTools": [
+        "Fuse Puller",
+        "Spare 10A & 15A Blade Fuses",
+        "Self-Amalgamating Tape",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Never bypass a blown fuse with copper wire strand! A shorted wire can ignite fuel fumes in the battery tray.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Inspect wiring harness sheath around steering neck every 5,000 km.",
+      "estimatedCost": "₹30 (Fuses) / ₹1,950 (Harness)",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "chassis-frame",
+      "name": "Double-Cradle Down-Tube Diamond Steel Chassis",
+      "category": "Frame & Body",
+      "icon": "Shield",
+      "image": "/images/parts/main-chassis.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "High-tensile tubular steel double-cradle frame cradles the engine to provide torsional rigidity and sharp cornering.",
+      "failures": "Footrest bracket weld cracking, lower down-tube rust from road spray, engine mounting bolt loosening.",
+      "symptoms": "Excessive engine vibration transferred directly into handlebars and footpegs, motorcycle weaving on highway.",
+      "interval": "Check engine mounting bolt torque (14mm/17mm, 45 Nm) every 5,000 km.",
+      "cost": "₹4,800 - ₹6,800",
+      "difficulty": "Moderate DIY",
+      "safety": "Loose engine mounting bolts will ovalise the aluminium crankcase mounting tabs, causing expensive engine casing damage.",
+      "diySteps": [
+        "Place bike on center stand.",
+        "Inspect front engine hanger plates, top cylinder head bracket, and rear crankcase through-bolts.",
+        "Use 14mm and 17mm sockets to check all engine mounting bolts for tightness (torque: 45 Nm).",
+        "Inspect lower cradle tubes for gravel chip rust; sand and coat with matte black anti-corrosion paint.",
+        "Verify pillion footrest subframe welds are crack-free."
+      ],
+      "tools": [
+        "14mm & 17mm Sockets & Ratchet",
+        "Torque Wrench",
+        "Black Touchup Paint"
+      ],
+      "subcategory": "Chassis & Bodywork",
+      "description": "High-tensile tubular steel double-cradle frame cradles the engine to provide torsional rigidity and sharp cornering.",
+      "purpose": "High-tensile tubular steel double-cradle frame cradles the engine to provide torsional rigidity and sharp cornering.",
+      "system": "Chassis & Bodywork",
+      "location": "Central underbone / tubular frame beneath bodywork",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "main-chassis",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Place bike on center stand.",
+        "Inspect front engine hanger plates, top cylinder head bracket, and rear crankcase through-bolts."
+      ],
+      "requiredTools": [
+        "14mm & 17mm Sockets & Ratchet",
+        "Torque Wrench",
+        "Black Touchup Paint"
+      ],
+      "safetyWarnings": "Loose engine mounting bolts will ovalise the aluminium crankcase mounting tabs, causing expensive engine casing damage.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Check engine mounting bolt torque (14mm/17mm, 45 Nm) every 5,000 km.",
+      "estimatedCost": "₹4,800 - ₹6,800",
+      "relatedParts": [
+        "stands-footpegs",
+        "swingarm"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "stands-footpegs",
+      "name": "Aluminium Footpeg Brackets, Center & Side Stand",
+      "category": "Frame & Body",
+      "icon": "Shield",
+      "image": "/images/parts/stands-footpegs.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Die-cast aluminium rearset footrest brackets and tubular steel parking stands with dual return springs.",
+      "failures": "Bent side stand allowing bike to lean dangerously low, sheared rider footpeg bracket from a drop, loose pivot pin.",
+      "symptoms": "Motorcycle feeling unstable on side stand, center stand rattling against exhaust over bumps.",
+      "interval": "Lubricate stand pivot bolts with chassis grease every 5,000 km.",
+      "cost": "₹280 (Side stand) / ₹450 (Center stand)",
+      "difficulty": "Basic DIY",
+      "safety": "Inspect rubber bump stop on center stand. If missing, the metal stand will hammer directly into the exhaust pipe.",
+      "diySteps": [
+        "Inspect rubber stop buffer on center stand arm.",
+        "Inspect dual coil springs on center stand for fatigue or missing inner spring.",
+        "Spray pivot pins with penetrant, then grease thoroughly.",
+        "Tighten side stand 14mm pivot bolt and 17mm locknut so stand has minimal sideways wobble.",
+        "Inspect rubber footpeg rubbers: replace if worn smooth to prevent boot slippage in rain."
+      ],
+      "tools": [
+        "14mm & 17mm Spanners",
+        "Spring Puller",
+        "Waterproof Chassis Grease"
+      ],
+      "subcategory": "Stands & Rider Mounts",
+      "description": "Die-cast aluminium rearset footrest brackets and tubular steel parking stands with dual return springs.",
+      "purpose": "Die-cast aluminium rearset footrest brackets and tubular steel parking stands with dual return springs.",
+      "system": "Chassis & Bodywork",
+      "location": "Lower central frame crossmember & rider brackets",
+      "vehicleCompatibility": "Bajaj Pulsar 150 (BS4 Carbureted Twin-Spark vs BS6 Fuel-Injected Single-Channel ABS variants differ; confirm actual trim before ordering parts)",
+      "meshId": "main-chassis",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect rubber stop buffer on center stand arm.",
+        "Inspect dual coil springs on center stand for fatigue or missing inner spring."
+      ],
+      "requiredTools": [
+        "14mm & 17mm Spanners",
+        "Spring Puller",
+        "Waterproof Chassis Grease"
+      ],
+      "safetyWarnings": "Inspect rubber bump stop on center stand. If missing, the metal stand will hammer directly into the exhaust pipe.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Lubricate stand pivot bolts with chassis grease every 5,000 km.",
+      "estimatedCost": "₹280 (Side stand) / ₹450 (Center stand)",
+      "relatedParts": [
+        "chassis-frame",
+        "brake-rod-linkage"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "abs-wheel-sensor",
+      "name": "Single-Channel Front ABS Sensor & Tone Ring (BS6)",
+      "category": "Braking System",
+      "subcategory": "ABS & Wheel Speed Sensing",
+      "vehicleCompatibility": "Bajaj Pulsar 150 BS6 & Single-Channel ABS variants (older BS4 non-ABS trims omit the tone ring and ABS modulator)",
+      "icon": "Disc",
+      "image": null,
+      "function": "Monitors front wheel rotational speed via a slotted tone ring to prevent front wheel lockup during emergency braking.",
+      "failures": "Metallic grit coating sensor magnet, pinched sensor lead along fork leg, bent tone ring.",
+      "symptoms": "ABS warning lamp staying illuminated on digital console after rolling past walking speed.",
+      "interval": "Unavailable — verify against Bajaj Pulsar 150 owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Even if ABS warning triggers, inspect brakes carefully and avoid hard front-lever panic grabs until checked by a technician.",
+      "diySteps": [
+        "Wipe front wheel speed tone ring slots gently with a clean dry cloth.",
+        "Trace the sensor cable upward along the left fork leg for kinks or rubbing."
+      ],
+      "tools": [
+        "Clean Microfiber Cloth"
+      ],
+      "description": "Monitors front wheel rotational speed via a slotted tone ring to prevent front wheel lockup during emergency braking.",
+      "purpose": "Monitors front wheel rotational speed via a slotted tone ring to prevent front wheel lockup during emergency braking.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Refer to workshop manual assembly diagram",
+      "meshId": null,
+      "meshSupport": "none",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Wipe front wheel speed tone ring slots gently with a clean dry cloth.",
+        "Trace the sensor cable upward along the left fork leg for kinks or rubbing."
+      ],
+      "requiredTools": [
+        "Clean Microfiber Cloth"
+      ],
+      "safetyWarnings": "Even if ABS warning triggers, inspect brakes carefully and avoid hard front-lever panic grabs until checked by a technician.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Bajaj Pulsar 150 owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    }
+  ]
+}

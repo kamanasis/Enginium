@@ -1,0 +1,225 @@
+{
+  "component_id": "engine-oil",
+  "component_name": "Engine Oil & Sump Strainer",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Thermal Management & Lubrication",
+  "category": "Cooling & Lubrication",
+  "subcategory": "Engine Lubrication",
+  "general_mechanical_explanation": "Lubricates the internal piston, crankshaft, camshaft bearings, and wet clutch friction plates.",
+  "operating_principle": "Lubricates the internal piston, crankshaft, camshaft bearings, and wet clutch friction plates.",
+  "physical_location": "Engine crankcase sump & oil filter housing",
+  "related_components": [
+    "piston-rings",
+    "clutch-assembly",
+    "valves-tappets",
+    "oil-filter",
+    "oil-cooler"
+  ],
+  "common_symptoms": [
+    "Engine running abnormally hot, stiff clutch feel, clattering valvetrain noise.",
+    "Engine overheating, harsh mechanical noise from valvetrain, sluggish pickup, burning oil smoke.",
+    "Stiff gear shifts, false neutrals, clutch slipping under acceleration, loud valvetrain clatter when hot.",
+    "Excessive engine heat, loud metallic tappet ticking, notchy gear shifts.",
+    "Stiff gear shifts, heavy engine heat on legs, clanking tappet noise.",
+    "Hard neutral finding, excess engine heat."
+  ],
+  "inspection_guidance": [
+    "Warm engine for 3 minutes to thin the oil, then turn off ignition.",
+    "Place an oil drain pan beneath the crankcase."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect level every 1,000 km, replace oil every 3,000 - 4,000 km.",
+    "required_tools": [
+      "17mm Socket Wrench",
+      "Oil Drain Pan",
+      "Funnel",
+      "Clean Lint-Free Rag"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Do not touch hot oil directly. Always use a fresh aluminum or copper crush washer to prevent sump stripped threads.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Engine crankcase sump & oil filter housing",
+      "common_symptoms": "Engine running abnormally hot, stiff clutch feel, clattering valvetrain noise.",
+      "inspection_guidance": [
+        "Warm engine for 3 minutes to thin the oil, then turn off ignition.",
+        "Place an oil drain pan beneath the crankcase."
+      ],
+      "maintenance_interval_catalogue": "Inspect level every 1,000 km, replace oil every 3,000 - 4,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Engine crankcase sump & oil filter housing",
+      "common_symptoms": "Engine overheating, harsh mechanical noise from valvetrain, sluggish pickup, burning oil smoke.",
+      "inspection_guidance": [
+        "Warm the engine for 3 minutes, then place scooter on center stand on level ground.",
+        "Place oil drain pan beneath the left underside of the crankcase."
+      ],
+      "maintenance_interval_catalogue": "Inspect monthly, replace every 4,000 km (Drain volume: 0.70 L, Dry capacity: 0.80 L).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Engine crankcase sump & oil filter housing",
+      "common_symptoms": "Stiff gear shifts, false neutrals, clutch slipping under acceleration, loud valvetrain clatter when hot.",
+      "inspection_guidance": [
+        "Warm motorcycle for 3 minutes, switch OFF, and balance on level center stand.",
+        "Position oil drain pan under crankcase drain bolt."
+      ],
+      "maintenance_interval_catalogue": "Inspect level weekly; replace oil and filter every 5,000 km (Capacity: 1.15 L).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Engine crankcase sump & oil filter housing",
+      "common_symptoms": "Excessive engine heat, loud metallic tappet ticking, notchy gear shifts.",
+      "inspection_guidance": [
+        "Warm engine for 3–5 minutes and park on center stand.",
+        "Drain sump oil into pan via lower drain bolt and strainer plate."
+      ],
+      "maintenance_interval_catalogue": "Replace oil & paper filter every 10,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Engine crankcase sump & oil filter housing",
+      "common_symptoms": "Stiff gear shifts, heavy engine heat on legs, clanking tappet noise.",
+      "inspection_guidance": [
+        "Warm oil for 3 minutes, place pan under sump, and loosen 8mm Allen drain bolt.",
+        "Unscrew spin-on oil filter and lightly oil gasket on replacement filter."
+      ],
+      "maintenance_interval_catalogue": "Change every 10,000 km or 12 months.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Engine crankcase sump & oil filter housing",
+      "common_symptoms": "Hard neutral finding, excess engine heat.",
+      "inspection_guidance": [
+        "Hold bike upright on a level surface after brief warmup to read the crankcase sight glass.",
+        "Use 1.9L of 15W-50 semi-synthetic oil when performing oil and cartridge filter service."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Oil Grade": "10W-30 MA2",
+        "Service Capacity": "0.9 Litres"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Oil Grade": "10W-30 MB (Scooter Spec)",
+        "Service Capacity": "0.8 Litres"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Oil Grade": "20W-50 MA2",
+        "Service Capacity": "1.15 Litres"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Oil Grade": "15W-50 API SL (Semi Synthetic)",
+        "Service Capacity": "1.9 Litres"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Oil Grade": "10W-50 Fully Synthetic (JASO MA2)",
+        "Service Capacity": "3.1 Litres"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Oil Grade": "15W-50 Semi-Synthetic",
+        "Service Capacity": "1.9 Litres"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

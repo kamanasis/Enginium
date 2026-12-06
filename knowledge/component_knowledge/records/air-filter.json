@@ -1,0 +1,224 @@
+{
+  "component_id": "air-filter",
+  "component_name": "Air Filter",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Fuel Delivery & Air Induction",
+  "category": "Fuel & Intake",
+  "subcategory": "Air Filtration",
+  "general_mechanical_explanation": "Filters dust, dirt, and impurities from the intake air before it enters the carburetor/combustion chamber.",
+  "operating_principle": "Filters dust, dirt, and impurities from the intake air before it enters the carburetor/combustion chamber.",
+  "physical_location": "Airbox housing behind side utility panel",
+  "related_components": [
+    "carburetor",
+    "spark-plug",
+    "throttle-body",
+    "carburetor-fi"
+  ],
+  "common_symptoms": [
+    "Heavy fuel consumption, black exhaust smoke, poor throttle response, starting issues.",
+    "Severe pickup drop, fuel consumption surging, black exhaust smoke under load.",
+    "Engine running overly rich, black exhaust smoke under acceleration, fuel mileage dropping under 38 kmpl.",
+    "Drop in fuel economy, flat throttle response at highway speeds.",
+    "Sluggish top-end pull, elevated fuel consumption.",
+    "Drop in city mileage, sluggish pull under throttle."
+  ],
+  "inspection_guidance": [
+    "Remove the right-side body panel using the ignition key or screwdriver.",
+    "Remove the 4 screws of the air filter box cover."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clean every 2,000 km, replace every 12,000 km.",
+    "required_tools": [
+      "Star/Philips Screwdriver",
+      "Kerosene (for washing foam filters)",
+      "Clean engine oil"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never run the engine without the air filter; dirt will enter and permanently score the piston cylinder walls.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Airbox housing behind side utility panel",
+      "common_symptoms": "Heavy fuel consumption, black exhaust smoke, poor throttle response, starting issues.",
+      "inspection_guidance": [
+        "Remove the right-side body panel using the ignition key or screwdriver.",
+        "Remove the 4 screws of the air filter box cover."
+      ],
+      "maintenance_interval_catalogue": "Clean every 2,000 km, replace every 12,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Airbox housing behind side utility panel",
+      "common_symptoms": "Severe pickup drop, fuel consumption surging, black exhaust smoke under load.",
+      "inspection_guidance": [
+        "Locate the plastic air cleaner housing on the left side above the transmission case.",
+        "Remove the 5 Philips-head perimeter screws securing the air filter box cover."
+      ],
+      "maintenance_interval_catalogue": "Replace every 15,000 km (or earlier in heavy dust conditions).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Airbox housing behind side utility panel",
+      "common_symptoms": "Engine running overly rich, black exhaust smoke under acceleration, fuel mileage dropping under 38 kmpl.",
+      "inspection_guidance": [
+        "Remove right side frame cover using ignition key lock and Philips screw.",
+        "Remove the 4x screws holding the air cleaner housing cover."
+      ],
+      "maintenance_interval_catalogue": "Clean foam element every 2,500 km; replace paper filter every 10,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Airbox housing behind side utility panel",
+      "common_symptoms": "Drop in fuel economy, flat throttle response at highway speeds.",
+      "inspection_guidance": [
+        "Open the side utility cover and inspect the airbox lid fasteners.",
+        "Check the filter element for heavy dust buildup or oil contamination and wipe the housing clean."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Airbox housing behind side utility panel",
+      "common_symptoms": "Sluggish top-end pull, elevated fuel consumption.",
+      "inspection_guidance": [
+        "Remove right side panel / seat cover to inspect airbox intake snorkel and filter cleanliness.",
+        "Wipe dust from the airbox interior with a damp microfiber cloth before resealing."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Airbox housing behind side utility panel",
+      "common_symptoms": "Drop in city mileage, sluggish pull under throttle.",
+      "inspection_guidance": [
+        "Remove side panel and airbox cover screws.",
+        "Inspect filter pleats and replace clogged element cleanly."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

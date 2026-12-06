@@ -1,0 +1,108 @@
+{
+  "component_id": "chassis-frame",
+  "component_name": "Underbone Tubular Steel Chassis Frame",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "scooter",
+    "motorcycle"
+  ],
+  "system": "Chassis & Bodywork",
+  "category": "Frame & Body",
+  "subcategory": "Chassis & Bodywork",
+  "general_mechanical_explanation": "Welded high-rigidity steel tubular backbone supports rider floorboard, engine swing unit, and fuel tank.",
+  "operating_principle": "Welded high-rigidity steel tubular backbone supports rider floorboard, engine swing unit, and fuel tank.",
+  "physical_location": "Central underbone / tubular frame beneath bodywork",
+  "related_components": [
+    "center-side-stand",
+    "body-panels",
+    "stands-footpegs",
+    "swingarm"
+  ],
+  "common_symptoms": [
+    "Scooter pulling to one side when riding hands-free, cracked metal creak over rough road bumps.",
+    "Excessive engine vibration transferred directly into handlebars and footpegs, motorcycle weaving on highway."
+  ],
+  "inspection_guidance": [
+    "Lift rubber foot mat on floorboard, remove 4x bolts and lift plastic floorboard.",
+    "Inspect main center backbone tube and engine mounting cross-member for rust scale or cracked welds."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect underbody floorboard frame tubes annually for rust; treat with anti-corrosion spray.",
+    "required_tools": [
+      "Wire Brush",
+      "Zinc Primer Spray",
+      "Anti-Corrosion Chassis Paint",
+      "10mm T-Spanner"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never weld damaged structural chassis tubes without certified frame alignment jig verification.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Central underbone / tubular frame beneath bodywork",
+      "common_symptoms": "Scooter pulling to one side when riding hands-free, cracked metal creak over rough road bumps.",
+      "inspection_guidance": [
+        "Lift rubber foot mat on floorboard, remove 4x bolts and lift plastic floorboard.",
+        "Inspect main center backbone tube and engine mounting cross-member for rust scale or cracked welds."
+      ],
+      "maintenance_interval_catalogue": "Inspect underbody floorboard frame tubes annually for rust; treat with anti-corrosion spray.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Central underbone / tubular frame beneath bodywork",
+      "common_symptoms": "Excessive engine vibration transferred directly into handlebars and footpegs, motorcycle weaving on highway.",
+      "inspection_guidance": [
+        "Place bike on center stand.",
+        "Inspect front engine hanger plates, top cylinder head bracket, and rear crankcase through-bolts."
+      ],
+      "maintenance_interval_catalogue": "Check engine mounting bolt torque (14mm/17mm, 45 Nm) every 5,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

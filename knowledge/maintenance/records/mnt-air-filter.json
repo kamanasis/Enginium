@@ -1,0 +1,50 @@
+{
+  "procedure_id": "mnt-air-filter",
+  "title": "Air Filter Inspection & Cleaning/Replacement",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Ensure clean airflow to the engine for proper combustion, pickup, and fuel economy.",
+  "required_tools": [
+    "Phillips screwdriver / hex key for airbox cover"
+  ],
+  "required_materials": [
+    "Replacement OEM air filter element (if paper/viscous type; do NOT wash viscous paper filters)"
+  ],
+  "difficulty_level": "Basic maintenance",
+  "safety_precautions": [
+    "Engine OFF and cool.",
+    "Never run the engine with the air filter removed in dusty areas.",
+    "Never blow high-pressure compressed air through dry/viscous paper elements unless manual permits."
+  ],
+  "preparation": [
+    "Identify whether your model uses a dry paper, viscous paper, or oiled foam element from the owner manual."
+  ],
+  "step_by_step_procedure": [
+    "Remove side panel / airbox cover fasteners.",
+    "Carefully withdraw the air filter element and inspect for heavy dust, oil, or tears.",
+    "Wipe inside of airbox housing clean with a lint-free cloth.",
+    "Replace element if clogged/torn (or clean foam type strictly per manual).",
+    "Reinstall element ensuring rubber seal seats evenly, then refit cover."
+  ],
+  "common_mistakes": [
+    "Washing a disposable viscous-paper filter with petrol or water.",
+    "Pinching the airbox seal during reassembly, letting unfiltered dust enter."
+  ],
+  "professional_service_conditions": "Heavy engine oil pooled inside airbox (indicates breather/blow-by issue).",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

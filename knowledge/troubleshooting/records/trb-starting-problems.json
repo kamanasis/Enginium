@@ -1,0 +1,77 @@
+{
+  "record_id": "trb-starting-problems",
+  "problem_title": "Engine hard to start or fails to crank",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Charging, Starting & Ignition",
+    "Fuel Delivery & Air Induction"
+  ],
+  "related_components": [
+    "battery",
+    "spark-plug",
+    "starter-motor",
+    "acg-starter",
+    "carburetor",
+    "carburetor-fi",
+    "throttle-body",
+    "fuel-pump",
+    "fuel-cock",
+    "air-filter"
+  ],
+  "observable_symptoms": [
+    "Slow cranking",
+    "Starter clicks without turning engine",
+    "Cranks normally but does not fire",
+    "Worse on cold mornings"
+  ],
+  "possible_causes": [
+    "Discharged or weak battery / loose terminal",
+    "Fouled or worn spark plug",
+    "Restricted fuel flow (petcock off, weak fuel pump, gummed carburetor/throttle body)",
+    "Clogged air filter",
+    "Faulty starter motor or ACG starter"
+  ],
+  "cause_explanations": {
+    "battery": "Low voltage or corroded terminals prevent normal starter speed and strong ignition spark.",
+    "spark-plug": "Carbon fouling or wrong gap weakens the spark needed to ignite a cold mixture.",
+    "fuel-delivery": "Closed fuel tap, stale fuel, or weak EFI pump prime starves the combustion chamber."
+  },
+  "follow_up_questions": [
+    "Does the engine turn over at normal speed when using the starter?",
+    "Is it mainly hard to start when cold?",
+    "Is fuel supply normal (petcock open or fuel pump priming)?"
+  ],
+  "safe_initial_checks": [
+    "Confirm kill switch is in RUN and bike is in neutral / side-stand up.",
+    "Check fuel level and fuel tap position (if carburetted).",
+    "Inspect battery terminals visually for loose clamps or corrosion."
+  ],
+  "recommended_actions": [
+    "Charge or test battery if cranking is slow.",
+    "Inspect spark plug condition once engine is cool.",
+    "Seek workshop diagnostics if EFI fuel pump does not prime."
+  ],
+  "required_tools": [
+    "Torch",
+    "Basic hand tools",
+    "16mm spark plug spanner (if checking plug)"
+  ],
+  "professional_service_conditions": "Starter motor disassembly, EFI fuel pressure testing, or repeated electrical fuse blowing.",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

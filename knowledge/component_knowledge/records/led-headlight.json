@@ -1,0 +1,76 @@
+{
+  "component_id": "led-headlight",
+  "component_name": "Signature Full-LED Headlamp Assembly",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Lighting",
+  "general_mechanical_explanation": "Low-power high-output LED array with precision reflector provides clear white night illumination.",
+  "operating_principle": "Low-power high-output LED array with precision reflector provides clear white night illumination.",
+  "physical_location": "Front handlebar / apron cowl housing",
+  "related_components": [
+    "battery",
+    "acg-starter",
+    "wiring-harness",
+    "multi-switchgear"
+  ],
+  "common_symptoms": [
+    "Complete headlamp failure, low beam dead while high beam works, flickering light at idle."
+  ],
+  "inspection_guidance": [
+    "Remove 4 rear handlebar cowl screws and 2 lower front screws.",
+    "Gently unhook plastic tabs to separate front handlebar cowl."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect vertical beam aim annually (adjust via bottom screw).",
+    "required_tools": [
+      "#2 Philips Screwdriver",
+      "Aiming Target / Wall"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "LED headlamps run on dedicated regulated DC power. Do not tap aftermarket high-wattage horns directly into headlamp line.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Front handlebar / apron cowl housing",
+      "common_symptoms": "Complete headlamp failure, low beam dead while high beam works, flickering light at idle.",
+      "inspection_guidance": [
+        "Remove 4 rear handlebar cowl screws and 2 lower front screws.",
+        "Gently unhook plastic tabs to separate front handlebar cowl."
+      ],
+      "maintenance_interval_catalogue": "Inspect vertical beam aim annually (adjust via bottom screw).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

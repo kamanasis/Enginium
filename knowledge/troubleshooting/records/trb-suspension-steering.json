@@ -1,0 +1,62 @@
+{
+  "record_id": "trb-suspension-steering",
+  "problem_title": "Harsh ride, fork dive, or steering stiffness/notchiness",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Damping & Steering Geometry"
+  ],
+  "related_components": [
+    "telescopic-forks",
+    "front-telescopic-forks",
+    "rear-shock-absorbers",
+    "rear-nitrox-shocks",
+    "rear-shock-absorber",
+    "steering-bearings",
+    "swingarm"
+  ],
+  "observable_symptoms": [
+    "Clunk over bumps",
+    "Steering feels notched at center or pulls to one side",
+    "Front end bottoms out under braking"
+  ],
+  "possible_causes": [
+    "Worn or pitted steering stem bearings",
+    "Leaking fork seals / low fork oil",
+    "Worn rear shock dampers",
+    "Loose swingarm pivot"
+  ],
+  "cause_explanations": {
+    "steering-bearings": "Brinelled bearing races create a center \"detent\" that harms low-speed balance."
+  },
+  "follow_up_questions": [
+    "Does the handlebar catch or feel notched when centered?",
+    "Are the fork tubes wet with oil?"
+  ],
+  "safe_initial_checks": [
+    "Visually inspect fork stanchions for oil rings/leaks while parked."
+  ],
+  "recommended_actions": [
+    "Avoid high-speed riding if steering feels unstable or notched; seek workshop inspection."
+  ],
+  "required_tools": [
+    "Torch (visual check)"
+  ],
+  "professional_service_conditions": "Steering bearing replacement, fork rebuilds, and swingarm pivot service.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

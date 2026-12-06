@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enginium Troubleshooting Record",
+  "type": "object",
+  "required": [
+    "record_id", "problem_title", "applicable_vehicle_types", "applicable_models",
+    "related_systems", "related_components", "observable_symptoms", "possible_causes",
+    "cause_explanations", "follow_up_questions", "safe_initial_checks",
+    "recommended_actions", "required_tools", "professional_service_conditions",
+    "safety_classification", "source_references", "verification_status"
+  ],
+  "properties": {
+    "record_id": { "type": "string", "minLength": 1 },
+    "applicable_vehicle_types": { "type": "array", "items": { "type": "string", "enum": ["motorcycle", "scooter"] }, "minItems": 1 },
+    "safety_classification": { "type": "string", "enum": ["beginner", "intermediate", "professional", "critical_stop"] },
+    "verification_status": { "type": "string", "enum": ["verified", "enginium_catalogue", "pending_verification"] },
+    "source_references": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+  }
+}

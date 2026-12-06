@@ -1,0 +1,31 @@
+{
+  "collection": "manufacturer_manuals",
+  "policy": "Only verified documents are listed in this approved collection. Pending, conflicting, outdated, and rejected sources are quarantined in source_metadata/.",
+  "document_count": 3,
+  "documents": [
+    {
+      "document_id": "hero-splendor-plus-fi-om-2021",
+      "document_title": "Hero Splendor+ FI Owner's Manual (Dec 2021)",
+      "vehicle_type": "motorcycle",
+      "vehicle_model": "Splendor Plus",
+      "verification_status": "verified",
+      "file": "documents/hero-splendor-plus-fi-om-2021.json"
+    },
+    {
+      "document_id": "hero-splendor-pro-parts-2017",
+      "document_title": "Hero Splendor PRO Parts Catalogue (Feb 2017) & Owner's Manual",
+      "vehicle_type": "motorcycle",
+      "vehicle_model": "Splendor Plus",
+      "verification_status": "verified",
+      "file": "documents/hero-splendor-pro-parts-2017.json"
+    },
+    {
+      "document_id": "enginium-safety-triage-rules",
+      "document_title": "Enginium Deterministic Safety & Triage Ruleset",
+      "vehicle_type": "both",
+      "vehicle_model": "All Supported Motorcycles and Scooters",
+      "verification_status": "verified",
+      "file": "documents/enginium-safety-triage-rules.json"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "procedure_id": "mnt-tyre-pressure-inspection",
+  "title": "Cold Tyre Pressure & Tread Inspection",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Ensure safe grip, braking stability, and even tyre wear.",
+  "required_tools": [
+    "Calibrated tyre pressure gauge",
+    "Torch"
+  ],
+  "required_materials": [
+    "Valve caps"
+  ],
+  "difficulty_level": "Owner visual inspection",
+  "safety_precautions": [
+    "Always check pressure when tyres are COLD (not ridden for 2+ hours).",
+    "Never exceed tyre sidewall maximum pressure."
+  ],
+  "preparation": [
+    "Check swingarm/apron tyre placard or owner manual for solo and pillion cold pressures."
+  ],
+  "step_by_step_procedure": [
+    "Remove valve cap and press gauge squarely onto stem.",
+    "Adjust pressure to model specification (refer to placard/manual).",
+    "Inspect tread depth indicators and check sidewalls for cracks, bulges, or nails.",
+    "Refit valve caps tightly to keep dust/moisture out."
+  ],
+  "common_mistakes": [
+    "Checking pressure right after a fast ride (hot air reads artificially high).",
+    "Forgetting rear tyre pressure increase when carrying a pillion."
+  ],
+  "professional_service_conditions": "Sidewall bulges, exposed cords, rim damage, or recurring pressure loss.",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

@@ -1,0 +1,106 @@
+{
+  "component_id": "fuel-cock",
+  "component_name": "Fuel Cock (Petcock) & Strainer (Carburetor Models)",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Fuel Delivery & Air Induction",
+  "category": "Fuel & Intake",
+  "subcategory": "Fuel Storage & Supply",
+  "general_mechanical_explanation": "Valve mounted under the fuel tank with internal mesh filter allowing manual selection between ON, OFF, and RESERVE fuel supplies.",
+  "operating_principle": "Valve mounted under the fuel tank with internal mesh filter allowing manual selection between ON, OFF, and RESERVE fuel supplies.",
+  "physical_location": "Lower left edge of fuel tank petcock boss",
+  "related_components": [
+    "fuel-tank",
+    "carburetor",
+    "carburetor-fi"
+  ],
+  "common_symptoms": [
+    "Petrol smell while parked, debris reaching carburetor, fuel starvation when accelerating.",
+    "Fuel dripping from petcock lever seam, engine starving on 'RES' mode even with 2.5L fuel remaining."
+  ],
+  "inspection_guidance": [
+    "Switch petcock lever to OFF position.",
+    "Place a small container underneath the sediment bowl."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clean sediment bowl every 4,000 km.",
+    "required_tools": [
+      "10mm Open Wrench",
+      "Small Catch Basin",
+      "Clean Cloth"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Ensure fuel container is nearby to catch petrol when removing the petcock sediment cup.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Lower left edge of fuel tank petcock boss",
+      "common_symptoms": "Petrol smell while parked, debris reaching carburetor, fuel starvation when accelerating.",
+      "inspection_guidance": [
+        "Switch petcock lever to OFF position.",
+        "Place a small container underneath the sediment bowl."
+      ],
+      "maintenance_interval_catalogue": "Clean sediment bowl every 4,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Lower left edge of fuel tank petcock boss",
+      "common_symptoms": "Fuel dripping from petcock lever seam, engine starving on 'RES' mode even with 2.5L fuel remaining.",
+      "inspection_guidance": [
+        "Turn fuel cock to 'OFF' position.",
+        "Use 10mm spanner to unscrew the bottom sediment bowl cup."
+      ],
+      "maintenance_interval_catalogue": "Clean sediment bowl every 5,000 km; replace internal gasket if leaking.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

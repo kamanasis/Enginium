@@ -1,0 +1,77 @@
+{
+  "component_id": "acg-starter",
+  "component_name": "ACG Electronic Silent Starter & Generator",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Charging & Starting",
+  "general_mechanical_explanation": "Brushless ACG motor directly cranks crankshaft without any noisy starter motor gears (Silent Start).",
+  "operating_principle": "Brushless ACG motor directly cranks crankshaft without any noisy starter motor gears (Silent Start).",
+  "physical_location": "Crankshaft right end combining stator & silent starter",
+  "related_components": [
+    "battery",
+    "ecu-module",
+    "wiring-harness"
+  ],
+  "common_symptoms": [
+    "Scooter refusing to crank silently, engine dying when heated, battery not charging above 12.8V."
+  ],
+  "inspection_guidance": [
+    "Remove right side cooling fan cover and cooling fan.",
+    "Use special flywheel rotor puller tool to unseat the magnetic flywheel from crankshaft taper."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect stator output voltage (over 13.5V at 3000 RPM) every 12,000 km.",
+    "required_tools": [
+      "Flywheel Puller Tool",
+      "Flywheel Holder",
+      "Digital Multimeter",
+      "17mm Socket"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "The ACG starter utilizes high-current electronic commutation managed directly by the ECU. Disconnect battery first.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Crankshaft right end combining stator & silent starter",
+      "common_symptoms": "Scooter refusing to crank silently, engine dying when heated, battery not charging above 12.8V.",
+      "inspection_guidance": [
+        "Remove right side cooling fan cover and cooling fan.",
+        "Use special flywheel rotor puller tool to unseat the magnetic flywheel from crankshaft taper."
+      ],
+      "maintenance_interval_catalogue": "Inspect stator output voltage (over 13.5V at 3000 RPM) every 12,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

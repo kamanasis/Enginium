@@ -1,0 +1,63 @@
+{
+  "record_id": "trb-fuel-delivery",
+  "problem_title": "Fuel starvation, stalling, or uneven fuel supply",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Fuel Delivery & Air Induction"
+  ],
+  "related_components": [
+    "fuel-tank",
+    "fuel-cock",
+    "fuel-pump",
+    "carburetor",
+    "carburetor-fi",
+    "throttle-body"
+  ],
+  "observable_symptoms": [
+    "Engine sputters after running briefly",
+    "No fuel prime hum on key-on (EFI)",
+    "Stalling when tank is partially low"
+  ],
+  "possible_causes": [
+    "Fuel petcock closed or clogged strainer",
+    "Weak or clogged in-tank EFI fuel pump",
+    "Blocked fuel tank breather cap",
+    "Gummed carburetor float/jets"
+  ],
+  "cause_explanations": {
+    "fuel-cock": "A blocked reserve/main screen restricts flow under sustained throttle.",
+    "fuel-pump": "Low rail pressure prevents clean atomization on EFI bikes."
+  },
+  "follow_up_questions": [
+    "Do you hear the EFI fuel pump prime for 2-3 seconds at key-on?",
+    "Is there any smell or visible drip of petrol?"
+  ],
+  "safe_initial_checks": [
+    "STOP immediately if any fuel smell or leak is present.",
+    "Verify sufficient fuel in tank and petcock position (if fitted)."
+  ],
+  "recommended_actions": [
+    "Do not open pressurized EFI fuel lines yourself; schedule workshop inspection."
+  ],
+  "required_tools": [
+    "Torch (non-sparking visual check only)"
+  ],
+  "professional_service_conditions": "Any fuel leak, pressurized EFI fuel line/pump service, or carburetor rebuild.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

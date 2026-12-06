@@ -1,0 +1,54 @@
+{
+  "procedure_id": "mnt-engine-oil",
+  "title": "Engine Oil Level Check & Replacement Overview",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Maintain engine lubrication, cooling, and wet-clutch performance (on motorcycles).",
+  "required_tools": [
+    "Drain pan",
+    "Correct drain-plug socket/wrench",
+    "Funnel",
+    "Clean rags"
+  ],
+  "required_materials": [
+    "Manufacturer-specified engine oil grade & capacity (verify in owner manual; never use automotive car oil in wet-clutch motorcycles)",
+    "New crush washer"
+  ],
+  "difficulty_level": "Basic maintenance",
+  "safety_precautions": [
+    "Warm oil can burn skin; let engine cool to warm-to-touch, never scalding hot.",
+    "Dispose of used oil at an authorized recycling center.",
+    "Torque drain plug carefully — over-tightening strips crankcase threads."
+  ],
+  "preparation": [
+    "Check exact oil grade, capacity, and drain-plug torque in your vehicle owner manual (mark Unavailable if unverified)."
+  ],
+  "step_by_step_procedure": [
+    "Place vehicle upright on level ground to check dipstick/sight glass per manual.",
+    "If draining: place pan under drain plug, remove filler cap, then carefully remove drain plug.",
+    "Inspect/clean oil strainer or replace oil filter if equipped.",
+    "Reinstall drain plug with new crush washer and tighten to OEM torque (Unavailable — verify in manual).",
+    "Fill exact specified capacity, run briefly, shut off, wait 2 minutes, and recheck level."
+  ],
+  "common_mistakes": [
+    "Using passenger-car engine oil (causes wet-clutch slip on motorcycles).",
+    "Cross-threading or over-torquing the aluminium drain plug."
+  ],
+  "professional_service_conditions": "Stripped drain-plug threads, metallic shavings in oil, or uncertain OEM capacity/torque.",
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

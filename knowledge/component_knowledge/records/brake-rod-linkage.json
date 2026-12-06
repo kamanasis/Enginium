@@ -1,0 +1,76 @@
+{
+  "component_id": "brake-rod-linkage",
+  "component_name": "Rear Brake Foot Pedal, Actuator Rod & Spring",
+  "applicable_models": [
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "Drum & Mechanical Linkage",
+  "general_mechanical_explanation": "Solid steel tension rod transfers rider foot pedal force to the rear drum brake operating cam lever.",
+  "operating_principle": "Solid steel tension rod transfers rider foot pedal force to the rear drum brake operating cam lever.",
+  "physical_location": "Right footpeg brake pedal linked to rear hub lever arm",
+  "related_components": [
+    "rear-brake-drum",
+    "stands-footpegs"
+  ],
+  "common_symptoms": [
+    "Brake pedal sticking down and not returning, rear brake dragging and overheating, brake light staying ON."
+  ],
+  "inspection_guidance": [
+    "Inspect brake rod running along right side of swingarm.",
+    "Check the coil return spring connected between brake pedal and chassis."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Lubricate pedal pivot pin every 5,000 km; check split pin integrity.",
+    "required_tools": [
+      "Pliers",
+      "10mm Open Spanner",
+      "Multipurpose Grease",
+      "Clean Rag"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Always ensure the safety split pin (cotter pin) is fitted through the brake rod clevis pin to prevent disconnect.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Right footpeg brake pedal linked to rear hub lever arm",
+      "common_symptoms": "Brake pedal sticking down and not returning, rear brake dragging and overheating, brake light staying ON.",
+      "inspection_guidance": [
+        "Inspect brake rod running along right side of swingarm.",
+        "Check the coil return spring connected between brake pedal and chassis."
+      ],
+      "maintenance_interval_catalogue": "Lubricate pedal pivot pin every 5,000 km; check split pin integrity.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

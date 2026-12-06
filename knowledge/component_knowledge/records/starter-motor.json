@@ -1,0 +1,192 @@
+{
+  "component_id": "starter-motor",
+  "component_name": "Electric Starter Motor & Solenoid Relay",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Charging & Starting",
+  "general_mechanical_explanation": "High-power DC series electric motor with starter solenoid relay and one-way roller clutch that cranks the engine over at the push of the handlebar button.",
+  "operating_principle": "High-power DC series electric motor with starter solenoid relay and one-way roller clutch that cranks the engine over at the push of the handlebar button.",
+  "physical_location": "Mounted against upper/rear crankcase starter drive",
+  "related_components": [
+    "battery",
+    "wiring-harness"
+  ],
+  "common_symptoms": [
+    "Clicking sound under seat but engine doesn't turn, starter motor spins freely with a whirring whine without cranking engine, starter stays running with key off.",
+    "Starter button produces audible 'click' from relay under seat but motor fails to spin engine.",
+    "Single click from relay without cranking, sluggish starter spin.",
+    "Rapid clicking from under seat on thumbing starter, slow cranking even with fresh battery.",
+    "Clicking relay under seat without cranking."
+  ],
+  "inspection_guidance": [
+    "If starter clicks but doesn't crank, measure battery voltage while pressing starter button (if voltage drops below 9.5V, battery is weak).",
+    "Check starter solenoid relay: bridge the two thick brass 10mm posts on the relay with an insulated screwdriver handle; if starter cranks, relay is faulty."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect starter carbon brushes every 25,000 km.",
+    "required_tools": [
+      "10mm Socket",
+      "8mm Socket",
+      "Philips Screwdriver",
+      "400-Grit Sandpaper",
+      "Digital Multimeter"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Starter motor cable connects directly to battery positive. Always disconnect battery negative before loosening starter motor terminals.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Mounted against upper/rear crankcase starter drive",
+      "common_symptoms": "Clicking sound under seat but engine doesn't turn, starter motor spins freely with a whirring whine without cranking engine, starter stays running with key off.",
+      "inspection_guidance": [
+        "If starter clicks but doesn't crank, measure battery voltage while pressing starter button (if voltage drops below 9.5V, battery is weak).",
+        "Check starter solenoid relay: bridge the two thick brass 10mm posts on the relay with an insulated screwdriver handle; if starter cranks, relay is faulty."
+      ],
+      "maintenance_interval_catalogue": "Inspect starter carbon brushes every 25,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Mounted against upper/rear crankcase starter drive",
+      "common_symptoms": "Starter button produces audible 'click' from relay under seat but motor fails to spin engine.",
+      "inspection_guidance": [
+        "Disconnect battery ground (-) cable.",
+        "Locate starter motor seated horizontally behind cylinder block on top of crankcase."
+      ],
+      "maintenance_interval_catalogue": "Inspect carbon brushes (replace if worn below 5mm) every 25,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Mounted against upper/rear crankcase starter drive",
+      "common_symptoms": "Single click from relay without cranking, sluggish starter spin.",
+      "inspection_guidance": [
+        "Check that the rubber boot over the starter motor terminal lug is clean and tight.",
+        "Rule out weak battery voltage before condemning the starter motor."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Mounted against upper/rear crankcase starter drive",
+      "common_symptoms": "Rapid clicking from under seat on thumbing starter, slow cranking even with fresh battery.",
+      "inspection_guidance": [
+        "Inspect relay terminal boots and starter lug nut tightness under the seat."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Mounted against upper/rear crankcase starter drive",
+      "common_symptoms": "Clicking relay under seat without cranking.",
+      "inspection_guidance": [
+        "Check battery terminal tightness and relay boot seating before removing the starter motor."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

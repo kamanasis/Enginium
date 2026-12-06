@@ -1,0 +1,26 @@
+{
+  "hazard_id": "saf-rotating-parts",
+  "hazard_description": "Entanglement and amputation hazard from moving drive chain, sprockets, wheels, and scooter CVT pulleys.",
+  "observable_warning_signs": [
+    "Engine running while rear wheel is off the ground",
+    "Exposed chain or open CVT cover"
+  ],
+  "immediate_safe_actions": [
+    "Always switch ignition OFF and put transmission in NEUTRAL before touching chains, wheels, or covers."
+  ],
+  "actions_to_avoid": [
+    "NEVER clean or lubricate a motorcycle chain with the engine running or in gear.",
+    "Keep loose clothing, jewelry, and fingers away from sprockets and fans."
+  ],
+  "riding_unsafe": false,
+  "professional_assistance_requirements": "Workshop service for internal CVT or sprocket replacement.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

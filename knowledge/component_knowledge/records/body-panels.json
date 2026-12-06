@@ -1,0 +1,74 @@
+{
+  "component_id": "body-panels",
+  "component_name": "Front Apron, Floorboard & Under-Seat Tub",
+  "applicable_models": [
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    }
+  ],
+  "vehicle_types": [
+    "scooter"
+  ],
+  "system": "Chassis & Bodywork",
+  "category": "Frame & Body",
+  "subcategory": "Chassis & Bodywork",
+  "general_mechanical_explanation": "Scooter-specific aerodynamic front apron, step-through floorboard, side panels, and under-seat helmet storage bay shielding wiring and powertrain.",
+  "operating_principle": "Scooter-specific aerodynamic front apron, step-through floorboard, side panels, and under-seat helmet storage bay shielding wiring and powertrain.",
+  "physical_location": "Side panels, front apron, floorboard, and mudguards",
+  "related_components": [
+    "chassis-frame",
+    "air-filter",
+    "fuel-tank"
+  ],
+  "common_symptoms": [
+    "Buzzing plastic rattle at idle or over speed bumps, loose battery service lid."
+  ],
+  "inspection_guidance": [
+    "Check floorboard rubber mat drain channels and front apron battery-lid screws.",
+    "Inspect side body panel clips after servicing air filter or cooling shroud."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Unavailable — verify against Honda Activa 6G owner's manual",
+    "required_tools": [
+      "Phillips Screwdriver",
+      "10mm T-Spanner"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Verify the 4 bolts securing the under-seat storage tub are snug before riding after spark-plug or throttle inspection.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Side panels, front apron, floorboard, and mudguards",
+      "common_symptoms": "Buzzing plastic rattle at idle or over speed bumps, loose battery service lid.",
+      "inspection_guidance": [
+        "Check floorboard rubber mat drain channels and front apron battery-lid screws.",
+        "Inspect side body panel clips after servicing air filter or cooling shroud."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Honda Activa 6G owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "none",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

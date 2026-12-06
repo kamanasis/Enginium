@@ -1,0 +1,49 @@
+{
+  "procedure_id": "mnt-battery-inspection",
+  "title": "12V Battery Terminal & Charge Inspection",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Prevent no-start failures caused by loose, corroded, or discharged 12V batteries.",
+  "required_tools": [
+    "10mm wrench or Phillips screwdriver",
+    "Wire brush",
+    "Digital multimeter (optional)"
+  ],
+  "required_materials": [
+    "Dielectric grease or petroleum jelly for terminals"
+  ],
+  "difficulty_level": "Basic maintenance",
+  "safety_precautions": [
+    "Ignition OFF. Always disconnect NEGATIVE (-) terminal FIRST and reconnect it LAST to avoid shorting tools against frame.",
+    "Wear eye protection; batteries can emit explosive hydrogen gas."
+  ],
+  "preparation": [
+    "Locate battery bay (side panel on motorcycles; front apron or under-seat on scooters)."
+  ],
+  "step_by_step_procedure": [
+    "Inspect terminals for white/greenish corrosion or loose bolts.",
+    "Measure resting voltage across terminals with ignition OFF (Unavailable — verify OEM threshold; typical healthy 12V AGM is ~12.6V+).",
+    "If cleaning terminals, disconnect (-) first then (+), brush clean, reconnect (+) then (-), and coat lightly with dielectric grease."
+  ],
+  "common_mistakes": [
+    "Disconnecting (+) first and touching frame with wrench (creates a direct short circuit).",
+    "Opening sealed maintenance-free (MF/AGM) battery caps."
+  ],
+  "professional_service_conditions": "Swollen battery case, acid leak, or rapid discharge after charging.",
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

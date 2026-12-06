@@ -1,0 +1,68 @@
+{
+  "record_id": "trb-braking-issues",
+  "problem_title": "Brake squeal, grinding, or extended lever/pedal travel",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Hydraulic / Mechanical Braking"
+  ],
+  "related_components": [
+    "brake-pads",
+    "front-brake-disc",
+    "rear-brake-disc",
+    "rear-brake-drum",
+    "front-drum-brake",
+    "rear-drum-brake",
+    "cbs-equalizer",
+    "brake-cable-rod",
+    "brake-rod-linkage",
+    "rear-brake-cable",
+    "abs-wheel-sensor"
+  ],
+  "observable_symptoms": [
+    "Squealing or metallic grinding when braking",
+    "Lever/pedal travels further before bite",
+    "Pulsing lever feel"
+  ],
+  "possible_causes": [
+    "Worn brake pads or drum shoes",
+    "Scored/warped brake disc",
+    "Stretched mechanical brake cable/rod",
+    "Out-of-sync CBS equalizer or air/old brake fluid"
+  ],
+  "cause_explanations": {
+    "brake-pads": "Worn friction material exposes wear indicators or metal backing.",
+    "front-brake-disc": "Thermal warping causes pulsing at the brake lever."
+  },
+  "follow_up_questions": [
+    "Does the lever feel soft/spongy or fail to stop the vehicle? (If YES: DO NOT RIDE)",
+    "Is there metallic grinding?"
+  ],
+  "safe_initial_checks": [
+    "Park on level ground; visually check pad thickness or drum wear-indicator arrow without disassembling.",
+    "Check hydraulic fluid sight glass if fitted."
+  ],
+  "recommended_actions": [
+    "Do not ride if braking feels weak, soft, or uneven. Have a qualified technician service brakes immediately."
+  ],
+  "required_tools": [
+    "Torch (visual inspection only)"
+  ],
+  "professional_service_conditions": "All pad/shoe replacement, hydraulic bleeding, disc replacement, and ABS/CBS service.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

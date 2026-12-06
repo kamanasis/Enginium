@@ -1,0 +1,40 @@
+{
+  "procedure_id": "mnt-cvt-inspection",
+  "title": "Scooter CVT External & Service-Interval Inspection",
+  "applicable_vehicle_types": [
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "activa"
+  ],
+  "purpose": "Track CVT belt, roller, and final-gearbox health on automatic scooters.",
+  "required_tools": [
+    "Torch (external check)"
+  ],
+  "required_materials": [
+    "None for external check"
+  ],
+  "difficulty_level": "Qualified technician",
+  "safety_precautions": [
+    "Never open CVT cover or spin pulleys with engine running.",
+    "CVT nut torque requires dedicated holder tools."
+  ],
+  "preparation": [
+    "Verify CVT belt and final-gear oil intervals in your official scooter owner manual (Unavailable if unverified)."
+  ],
+  "step_by_step_procedure": [
+    "Check exterior of left CVT case for oil stains or cracked breather hoses.",
+    "Check rear final-gearbox housing for weeping seals.",
+    "Note any take-off shudder, squealing, or acceleration flat spots for workshop CVT cleaning."
+  ],
+  "common_mistakes": [
+    "Applying grease to CVT belt or pulley faces (causes instant belt slip)."
+  ],
+  "professional_service_conditions": "All CVT cover opening, belt/roller replacement, and centrifugal clutch cleaning.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

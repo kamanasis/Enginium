@@ -1,0 +1,195 @@
+{
+  "component_id": "front-brake-disc",
+  "component_name": "Front Brake Assembly (Optional Disc / 130mm Drum Std)",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "Disc & Hydraulic System",
+  "general_mechanical_explanation": "Twin-piston hydraulic sliding caliper clamping brake pads onto a perforated stainless steel rotor when the handlebar lever is squeezed.",
+  "operating_principle": "Twin-piston hydraulic sliding caliper clamping brake pads onto a perforated stainless steel rotor when the handlebar lever is squeezed.",
+  "physical_location": "Front wheel hub & lower fork caliper bracket",
+  "related_components": [
+    "brake-pads",
+    "front-tyre",
+    "telescopic-forks",
+    "front-telescopic-forks"
+  ],
+  "common_symptoms": [
+    "Front brake binding / dragging, front wheel difficult to spin by hand, lever pulsing under braking, weak stopping power.",
+    "Pulsing sensation through front brake lever during high-speed stops, metallic grinding noise, shudder.",
+    "Pulsing brake lever, illuminated ABS warning lamp.",
+    "Brake shudder at highway speed, spongy front lever.",
+    "Soft lever travel, grinding brake sound."
+  ],
+  "inspection_guidance": [
+    "Support front wheel off the ground.",
+    "Remove the two 12mm caliper mounting bolts securing the caliper to the left fork leg."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clean caliper slider pins and inspect pad thickness every 5,000 km.",
+    "required_tools": [
+      "12mm Socket",
+      "Silicone Brake Pin Grease",
+      "Micrometer",
+      "Torque Wrench"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Never squeeze the front brake lever while the caliper is removed from the disc rotor.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Front wheel hub & lower fork caliper bracket",
+      "common_symptoms": "Front brake binding / dragging, front wheel difficult to spin by hand, lever pulsing under braking, weak stopping power.",
+      "inspection_guidance": [
+        "Support front wheel off the ground.",
+        "Remove the two 12mm caliper mounting bolts securing the caliper to the left fork leg."
+      ],
+      "maintenance_interval_catalogue": "Clean caliper slider pins and inspect pad thickness every 5,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Front wheel hub & lower fork caliper bracket",
+      "common_symptoms": "Pulsing sensation through front brake lever during high-speed stops, metallic grinding noise, shudder.",
+      "inspection_guidance": [
+        "Check disc thickness using micrometer caliper at 4 points around braking band.",
+        "Inspect disc face for circular grooves deeper than 0.5 mm."
+      ],
+      "maintenance_interval_catalogue": "Inspect thickness every 5,000 km (minimum service limit: 3.5 mm).",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Front wheel hub & lower fork caliper bracket",
+      "common_symptoms": "Pulsing brake lever, illuminated ABS warning lamp.",
+      "inspection_guidance": [
+        "Check brake fluid reservoir window level with bars centered.",
+        "Wipe ABS speed sensor wheel clean of metallic grit and road grime."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Front wheel hub & lower fork caliper bracket",
+      "common_symptoms": "Brake shudder at highway speed, spongy front lever.",
+      "inspection_guidance": [
+        "Clean the ABS tone ring slots and inspect floating bobbins for grit.",
+        "Check fluid clarity and level through the front master cylinder sight glass."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Front wheel hub & lower fork caliper bracket",
+      "common_symptoms": "Soft lever travel, grinding brake sound.",
+      "inspection_guidance": [
+        "Clean brake rotors with dedicated brake cleaner after chain lubing.",
+        "Verify fluid level and clarity in both master cylinder reservoirs."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

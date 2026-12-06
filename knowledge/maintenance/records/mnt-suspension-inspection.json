@@ -1,0 +1,46 @@
+{
+  "procedure_id": "mnt-suspension-inspection",
+  "title": "Front Fork & Rear Shock Visual Inspection",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Detect leaking fork seals, corroded stanchions, or sagging rear dampers early.",
+  "required_tools": [
+    "Clean microfiber cloth",
+    "Torch"
+  ],
+  "required_materials": [
+    "None"
+  ],
+  "difficulty_level": "Owner visual inspection",
+  "safety_precautions": [
+    "Fork oil leaking onto front brake discs/pads creates a severe braking hazard."
+  ],
+  "preparation": [
+    "Park on center stand or level ground."
+  ],
+  "step_by_step_procedure": [
+    "Wipe inner chrome fork tubes clean, compress front suspension gently with front brake held, and check for oily rings.",
+    "Inspect rear shock bodies for oil film or cracked rubber bushings.",
+    "Check that twin rear shocks are set to matching preload notches."
+  ],
+  "common_mistakes": [
+    "Leaving leaking fork seals unaddressed until oil reaches the front brake."
+  ],
+  "professional_service_conditions": "Any oil leak on fork tubes or shock bodies, or uneven/bottoming damping.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

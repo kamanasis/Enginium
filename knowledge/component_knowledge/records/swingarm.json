@@ -1,0 +1,194 @@
+{
+  "component_id": "swingarm",
+  "component_name": "Swingarm & Pivot Bushings",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Damping & Steering Geometry",
+  "category": "Suspension & Steering",
+  "subcategory": "Rear Suspension & Swingarm",
+  "general_mechanical_explanation": "H-shaped rear steel arm pivoting on the main frame that carries the rear wheel, chain adjusters, and rear shock absorbers.",
+  "operating_principle": "H-shaped rear steel arm pivoting on the main frame that carries the rear wheel, chain adjusters, and rear shock absorbers.",
+  "physical_location": "Pivots behind engine crankcase to rear axle",
+  "related_components": [
+    "rear-shock-absorbers",
+    "chain",
+    "rear-tyre",
+    "rear-nitrox-shocks",
+    "rear-wheel"
+  ],
+  "common_symptoms": [
+    "Rear wheel feels like it is steering itself in corners, rear end vagueness at highway speeds, chain constantly going out of alignment.",
+    "Motorcycle feeling unstable / loose in high-speed highway corners, rear wheel misaligning with front.",
+    "Rear-end vague tracking in corners, clunking over sharp bumps.",
+    "Rear wheel weave on fast sweepers, uneven chain wear.",
+    "Rear wheel tracking crookedly, chain slapping bare metal swingarm."
+  ],
+  "inspection_guidance": [
+    "Place motorcycle firmly on center stand and remove rear wheel.",
+    "Grab the rear ends of the swingarm and try shaking side-to-side laterally."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Grease pivot bolt and inspect side play every 10,000 km.",
+    "required_tools": [
+      "19mm Socket Wrench",
+      "17mm Box Wrench",
+      "Bushing Press Tool / Threaded Rod",
+      "Waterproof Grease"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Always support motorcycle by center stand or dedicated paddock stand under the main frame, NOT under the swingarm.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Pivots behind engine crankcase to rear axle",
+      "common_symptoms": "Rear wheel feels like it is steering itself in corners, rear end vagueness at highway speeds, chain constantly going out of alignment.",
+      "inspection_guidance": [
+        "Place motorcycle firmly on center stand and remove rear wheel.",
+        "Grab the rear ends of the swingarm and try shaking side-to-side laterally."
+      ],
+      "maintenance_interval_catalogue": "Grease pivot bolt and inspect side play every 10,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Pivots behind engine crankcase to rear axle",
+      "common_symptoms": "Motorcycle feeling unstable / loose in high-speed highway corners, rear wheel misaligning with front.",
+      "inspection_guidance": [
+        "Place bike on center stand, remove rear wheel and chain.",
+        "Grab rear of swingarm and shake firmly sideways: there should be ZERO lateral play."
+      ],
+      "maintenance_interval_catalogue": "Inspect swingarm lateral play every 10,000 km; lubricate pivot shaft every 20,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Pivots behind engine crankcase to rear axle",
+      "common_symptoms": "Rear-end vague tracking in corners, clunking over sharp bumps.",
+      "inspection_guidance": [
+        "Check the rubber chain slider pad mounted at the front of the swingarm for wear.",
+        "Check lateral swingarm play while rear wheel is raised."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Pivots behind engine crankcase to rear axle",
+      "common_symptoms": "Rear wheel weave on fast sweepers, uneven chain wear.",
+      "inspection_guidance": [
+        "Inspect the swingarm chain buffer slider pad and compare left/right adjuster notches."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Pivots behind engine crankcase to rear axle",
+      "common_symptoms": "Rear wheel tracking crookedly, chain slapping bare metal swingarm.",
+      "inspection_guidance": [
+        "Inspect the plastic chain guide slider pad on the top swingarm rail."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

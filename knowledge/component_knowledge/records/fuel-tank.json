@@ -1,0 +1,226 @@
+{
+  "component_id": "fuel-tank",
+  "component_name": "Fuel Tank & Breather Cap",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Fuel Delivery & Air Induction",
+  "category": "Fuel & Intake",
+  "subcategory": "Fuel Storage & Supply",
+  "general_mechanical_explanation": "Heavy-gauge steel reservoir holding 9-13 litres of petrol with built-in vapor breather venting to prevent vacuum buildup.",
+  "operating_principle": "Heavy-gauge steel reservoir holding 9-13 litres of petrol with built-in vapor breather venting to prevent vacuum buildup.",
+  "physical_location": "Upper main backbone above engine",
+  "related_components": [
+    "fuel-cock",
+    "carburetor",
+    "fuel-pump",
+    "throttle-body",
+    "carburetor-fi"
+  ],
+  "common_symptoms": [
+    "Motorcycle runs for 1-2 km and mysteriously cuts off; opening gas cap makes a 'whoosh' suction sound.",
+    "Fuel cap refusing to pop open, engine sputtering after riding 3 km then dying (relieved by opening cap).",
+    "Bike stalling after 5 km riding with gasping sound when cap opened, water rust in fuel bowl.",
+    "Fuel starvation on incline, tank vibration buzz at cruising RPM.",
+    "Tank vacuum hiss when opened, fuel smell near cap.",
+    "Fuel pump priming whine changing pitch, hesitate under throttle."
+  ],
+  "inspection_guidance": [
+    "Turn petcock OFF, disconnect fuel delivery line.",
+    "Remove seat to expose the rear fuel tank mounting bolt."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Flush tank rust sediment every 2 years.",
+    "required_tools": [
+      "12mm Socket",
+      "Flashlight",
+      "Compressed Air Can",
+      "Catch Can"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Never weld or apply open flames near a fuel tank even if empty; trapped petrol vapors explode violently.",
+  "safety_classification": "intermediate",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Upper main backbone above engine",
+      "common_symptoms": "Motorcycle runs for 1-2 km and mysteriously cuts off; opening gas cap makes a 'whoosh' suction sound.",
+      "inspection_guidance": [
+        "Turn petcock OFF, disconnect fuel delivery line.",
+        "Remove seat to expose the rear fuel tank mounting bolt."
+      ],
+      "maintenance_interval_catalogue": "Flush tank rust sediment every 2 years.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Upper main backbone above engine",
+      "common_symptoms": "Fuel cap refusing to pop open, engine sputtering after riding 3 km then dying (relieved by opening cap).",
+      "inspection_guidance": [
+        "Open fuel lid by pushing 'FUEL' switch on ignition cluster.",
+        "Inspect the rubber sealing ring beneath the cap for cracks or dry rot."
+      ],
+      "maintenance_interval_catalogue": "Inspect cap rubber seal annually; adjust release cable slack as needed.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Upper main backbone above engine",
+      "common_symptoms": "Bike stalling after 5 km riding with gasping sound when cap opened, water rust in fuel bowl.",
+      "inspection_guidance": [
+        "Open aircraft-style flush fuel filler cap.",
+        "Inspect rubber sealing gasket under cap flange."
+      ],
+      "maintenance_interval_catalogue": "Clean tank vent hole every 5,000 km; inspect for internal rust annually.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Upper main backbone above engine",
+      "common_symptoms": "Fuel starvation on incline, tank vibration buzz at cruising RPM.",
+      "inspection_guidance": [
+        "Keep the water drain channel around the fuel filler neck clear of debris.",
+        "Check rubber mounting pads and tank fastener tightness before long rides."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Upper main backbone above engine",
+      "common_symptoms": "Tank vacuum hiss when opened, fuel smell near cap.",
+      "inspection_guidance": [
+        "Check that fuel tank rubber cushions rest squarely on the frame backbone.",
+        "Confirm overflow and breather hoses underneath remain unpinched."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Upper main backbone above engine",
+      "common_symptoms": "Fuel pump priming whine changing pitch, hesitate under throttle.",
+      "inspection_guidance": [
+        "Clear small rubber water drain channel beneath hinged fuel cap.",
+        "Check rubber tank side knee pads and mounting fasteners."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

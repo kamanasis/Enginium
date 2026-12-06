@@ -1,0 +1,27 @@
+{
+  "hazard_id": "saf-roadside-breakdown",
+  "hazard_description": "Traffic collision and personal safety hazard during a breakdown on public roads.",
+  "observable_warning_signs": [
+    "Sudden loss of power, puncture, or warning light in live traffic"
+  ],
+  "immediate_safe_actions": [
+    "Signal and coast smoothly onto the road shoulder away from live lanes.",
+    "Switch hazard lights ON (if fitted), wear high-visibility gear, and move behind a barrier if safe.",
+    "Use Enginium Emergency SOS modal for emergency numbers (112 / 108 / 100 / 1073)."
+  ],
+  "actions_to_avoid": [
+    "Do NOT perform mechanical repairs in a live traffic lane.",
+    "Do NOT leave the vehicle unlit in dark conditions."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Roadside assistance / flatbed recovery if vehicle cannot be safely ridden.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-diagnosis-rules"
+  ],
+  "verification_status": "verified"
+}

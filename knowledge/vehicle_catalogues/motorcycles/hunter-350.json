@@ -1,0 +1,2161 @@
+{
+  "export_metadata": {
+    "export_version": "1.0.0",
+    "export_date": "2026-11-30",
+    "source_files": [
+      "frontend/src/data/vehicles.js",
+      "frontend/src/data/catalogueSchema.js",
+      "frontend/src/data/bikeParts.js"
+    ],
+    "source_schema_version": "phase-2-catalogue-schema",
+    "blueprint_model_id": "placeholder-bike-v3",
+    "provenance_type": "enginium_catalogue",
+    "source_references": [
+      "src-enginium-vehicles-catalogue",
+      "src-enginium-catalogue-schema",
+      "src-enginium-3d-parts-registry"
+    ]
+  },
+  "vehicle": {
+    "id": "hunter-350",
+    "name": "Royal Enfield Hunter 350",
+    "make": "Royal Enfield",
+    "model": "Hunter 350 (Metro)",
+    "type": "Motorcycle",
+    "engine": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+    "power": "20.2 BHP @ 6100 rpm",
+    "specs": {
+      "oilType": "15W-50 Semi-Synthetic",
+      "oilCapacity": "1.9 Litres",
+      "sparkPlugGap": "0.8 mm",
+      "tirePressureFront": "29 psi",
+      "tirePressureRear": "32 psi (Solo) / 36 psi (Pillion)"
+    }
+  },
+  "parts": [
+    {
+      "id": "chain",
+      "name": "Open Drive Chain & 17-Inch Sprocket",
+      "category": "Clutch & Transmission",
+      "icon": "RefreshCw",
+      "image": "/images/parts/chain.jpg",
+      "imageCredit": "Wikimedia Commons / Ralf Roletschek",
+      "function": "Transfers punchy low-end torque to the 17-inch rear cast alloy wheel.",
+      "failures": "Slack enlargement, road grime buildup.",
+      "symptoms": "Loud chain slap on swingarm rubber pad, snatchy throttle response in low gears.",
+      "interval": "Clean & lube every 500 km.",
+      "cost": "₹1,400",
+      "difficulty": "Basic DIY",
+      "safety": "Keep bike stable on paddock stand (Hunter Metro lacks center stand by default).",
+      "diySteps": [
+        "Mount bike onto rear paddock stand.",
+        "Spray chain cleaner and scrub with 3-sided brush.",
+        "Adjust axle tensioners evenly until vertical slack measures 25–30 mm, then torque axle to 70 Nm."
+      ],
+      "tools": [
+        "24mm Axle Socket",
+        "12mm Wrench",
+        "Chain Cleaner & Lube",
+        "Paddock Stand"
+      ],
+      "subcategory": "Final Chain Drive",
+      "description": "Transfers punchy low-end torque to the 17-inch rear cast alloy wheel.",
+      "purpose": "Transfers punchy low-end torque to the 17-inch rear cast alloy wheel.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left side running between front and rear sprockets",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "chain",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Mount bike onto rear paddock stand.",
+        "Spray chain cleaner and scrub with 3-sided brush."
+      ],
+      "requiredTools": [
+        "24mm Axle Socket",
+        "12mm Wrench",
+        "Chain Cleaner & Lube",
+        "Paddock Stand"
+      ],
+      "safetyWarnings": "Keep bike stable on paddock stand (Hunter Metro lacks center stand by default).",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Clean & lube every 500 km.",
+      "estimatedCost": "₹1,400",
+      "relatedParts": [
+        "cush-drive",
+        "clutch-assembly",
+        "gearbox",
+        "swingarm"
+      ],
+      "manufacturerReference": "Vehicle-specific educational summary; confirm exact part numbers, torque specs, and service limits in the official OEM manual."
+    },
+    {
+      "id": "spark-plug",
+      "name": "J-Series Spark Plug (Bosch/NGK)",
+      "category": "Engine & Internals",
+      "icon": "Zap",
+      "image": "/images/parts/spark-plug.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Ignites fuel-air charge inside the 349cc J-Series urban cylinder head.",
+      "failures": "Soot fouling from short stop-and-go city commutes.",
+      "symptoms": "Cold morning hesitation, rough city idle.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Allow cylinder head fins to cool completely before loosening the spark plug.",
+      "diySteps": [
+        "Pull rubber HT cap off cylinder head when cool.",
+        "Inspect electrode condition and confirm the 0.8 mm gap target against the owner's manual."
+      ],
+      "tools": [
+        "Spark Plug Spanner",
+        "0.8mm Feeler Gauge"
+      ],
+      "subcategory": "Combustion Ignition Interface",
+      "description": "Ignites fuel-air charge inside the 349cc J-Series urban cylinder head.",
+      "purpose": "Ignites fuel-air charge inside the 349cc J-Series urban cylinder head.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head combustion chamber port",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "spark-plug",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Electrode Gap": "0.8 mm"
+      },
+      "inspectionSteps": [
+        "Pull rubber HT cap off cylinder head when cool.",
+        "Inspect electrode condition and confirm the 0.8 mm gap target against the owner's manual."
+      ],
+      "requiredTools": [
+        "Spark Plug Spanner",
+        "0.8mm Feeler Gauge"
+      ],
+      "safetyWarnings": "Allow cylinder head fins to cool completely before loosening the spark plug.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "ignition-coil",
+        "air-filter",
+        "throttle-body",
+        "battery"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "engine-oil",
+      "name": "15W-50 Semi-Synthetic Oil & Filter",
+      "category": "Cooling & Lubrication",
+      "icon": "Droplet",
+      "image": "/images/parts/engine-oil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Cools and lubricates the single-cylinder 349cc gearbox, cam drive, and balancer.",
+      "failures": "Shear breakdown in bumper-to-bumper summer traffic.",
+      "symptoms": "Hard neutral finding, excess engine heat.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Wear insulated gloves when checking or draining warm sump oil.",
+      "diySteps": [
+        "Hold bike upright on a level surface after brief warmup to read the crankcase sight glass.",
+        "Use 1.9L of 15W-50 semi-synthetic oil when performing oil and cartridge filter service."
+      ],
+      "tools": [
+        "Drain Pan",
+        "Funnel",
+        "Basic Metric Sockets"
+      ],
+      "subcategory": "Engine Lubrication",
+      "description": "Cools and lubricates the single-cylinder 349cc gearbox, cam drive, and balancer.",
+      "purpose": "Cools and lubricates the single-cylinder 349cc gearbox, cam drive, and balancer.",
+      "system": "Thermal Management & Lubrication",
+      "location": "Engine crankcase sump & oil filter housing",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Oil Grade": "15W-50 Semi-Synthetic",
+        "Service Capacity": "1.9 Litres"
+      },
+      "inspectionSteps": [
+        "Hold bike upright on a level surface after brief warmup to read the crankcase sight glass.",
+        "Use 1.9L of 15W-50 semi-synthetic oil when performing oil and cartridge filter service."
+      ],
+      "requiredTools": [
+        "Drain Pan",
+        "Funnel",
+        "Basic Metric Sockets"
+      ],
+      "safetyWarnings": "Wear insulated gloves when checking or draining warm sump oil.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "piston-rings",
+        "clutch-assembly",
+        "valves-tappets"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "cylinder-block",
+      "name": "349cc Finned Single Cylinder Barrel",
+      "category": "Engine & Internals",
+      "icon": "Cpu",
+      "image": "/images/parts/cylinder-block.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Counterbalanced long-stroke air-oil cooled J-Series barrel tuned for city torque.",
+      "failures": "Gasket seepage, mud-caked fins reducing cooling.",
+      "symptoms": "Heat soak in traffic, oil sheen around base joint.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Do not blast cold pressure-washer jet onto hot barrel fins.",
+      "diySteps": [
+        "Brush road dust out between cylinder cooling fins once cold.",
+        "Inspect cylinder base and rocker cover perimeter for oil weeping."
+      ],
+      "tools": [
+        "Nylon Fin Brush"
+      ],
+      "subcategory": "Core Cylinder & Crankcase",
+      "description": "Counterbalanced long-stroke air-oil cooled J-Series barrel tuned for city torque.",
+      "purpose": "Counterbalanced long-stroke air-oil cooled J-Series barrel tuned for city torque.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Center engine block above crankcase",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "cylinder-block",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Brush road dust out between cylinder cooling fins once cold.",
+        "Inspect cylinder base and rocker cover perimeter for oil weeping."
+      ],
+      "requiredTools": [
+        "Nylon Fin Brush"
+      ],
+      "safetyWarnings": "Do not blast cold pressure-washer jet onto hot barrel fins.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "piston-rings",
+        "valves-tappets",
+        "spark-plug",
+        "engine-oil"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "fuel-tank",
+      "name": "Compact Teardrop Roadster Tank",
+      "category": "Fuel & Intake",
+      "icon": "Fuel",
+      "image": "/images/parts/fuel-tank.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Compact roadster fuel tank housing the submerged EFI fuel pump.",
+      "failures": "Blocked filler drain hole, moisture in fuel.",
+      "symptoms": "Fuel pump priming whine changing pitch, hesitate under throttle.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Keep sparks well clear when opening the fuel filler or raising the tank.",
+      "diySteps": [
+        "Clear small rubber water drain channel beneath hinged fuel cap.",
+        "Check rubber tank side knee pads and mounting fasteners."
+      ],
+      "tools": [
+        "Microfiber Cloth"
+      ],
+      "subcategory": "Fuel Storage & Supply",
+      "description": "Compact roadster fuel tank housing the submerged EFI fuel pump.",
+      "purpose": "Compact roadster fuel tank housing the submerged EFI fuel pump.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Upper main backbone above engine",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "fuel-tank",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Clear small rubber water drain channel beneath hinged fuel cap.",
+        "Check rubber tank side knee pads and mounting fasteners."
+      ],
+      "requiredTools": [
+        "Microfiber Cloth"
+      ],
+      "safetyWarnings": "Keep sparks well clear when opening the fuel filler or raising the tank.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "fuel-pump",
+        "throttle-body"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "exhaust-muffler",
+      "name": "Stubby Upswept Roadster Exhaust",
+      "category": "Exhaust System",
+      "icon": "Flame",
+      "image": "/images/parts/exhaust-muffler.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Compact upswept megaphone exhaust centralizing mass for agile cornering clearance.",
+      "failures": "Heel-guard screw rattle, surface scuffing, header flange leak.",
+      "symptoms": "Metallic buzz during mid-range acceleration.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Allow the exhaust heat shield and silencer to cool completely after riding.",
+      "diySteps": [
+        "Verify exhaust heat-shield fasteners sit snug.",
+        "Inspect the exhaust header port collar for soot leaks."
+      ],
+      "tools": [
+        "Basic Metric Socket & Allen Key Set"
+      ],
+      "subcategory": "Header & Muffler",
+      "description": "Compact upswept megaphone exhaust centralizing mass for agile cornering clearance.",
+      "purpose": "Compact upswept megaphone exhaust centralizing mass for agile cornering clearance.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Cylinder head exhaust port along lower side frame",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Verify exhaust heat-shield fasteners sit snug.",
+        "Inspect the exhaust header port collar for soot leaks."
+      ],
+      "requiredTools": [
+        "Basic Metric Socket & Allen Key Set"
+      ],
+      "safetyWarnings": "Allow the exhaust heat shield and silencer to cool completely after riding.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "catalytic-converter",
+        "oxygen-sensor",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "air-filter",
+      "name": "Pleated Paper Air Filter",
+      "category": "Fuel & Intake",
+      "icon": "Wind",
+      "image": "/images/parts/air-filter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Protects throttle body and cylinder walls from urban dust.",
+      "failures": "Dust choking reducing midrange response.",
+      "symptoms": "Drop in city mileage, sluggish pull under throttle.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Do not oil or wash dry OEM paper filter media.",
+      "diySteps": [
+        "Remove side panel and airbox cover screws.",
+        "Inspect filter pleats and replace clogged element cleanly."
+      ],
+      "tools": [
+        "Phillips Screwdriver"
+      ],
+      "subcategory": "Air Filtration",
+      "description": "Protects throttle body and cylinder walls from urban dust.",
+      "purpose": "Protects throttle body and cylinder walls from urban dust.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Airbox housing behind side utility panel",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "air-filter",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove side panel and airbox cover screws.",
+        "Inspect filter pleats and replace clogged element cleanly."
+      ],
+      "requiredTools": [
+        "Phillips Screwdriver"
+      ],
+      "safetyWarnings": "Do not oil or wash dry OEM paper filter media.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "throttle-body",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "front-brake-disc",
+      "name": "Front & Rear Disc Rotors (ABS)",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/front-brake-disc.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Hydraulic disc rotors paired with ABS speed rings for responsive urban braking.",
+      "failures": "Brake fluid moisture contamination, rotor scoring.",
+      "symptoms": "Soft lever travel, grinding brake sound.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Avoid getting chain lube overspray on the rear rotor during chain maintenance.",
+      "diySteps": [
+        "Clean brake rotors with dedicated brake cleaner after chain lubing.",
+        "Verify fluid level and clarity in both master cylinder reservoirs."
+      ],
+      "tools": [
+        "Brake Cleaner",
+        "Shop Rag"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "Hydraulic disc rotors paired with ABS speed rings for responsive urban braking.",
+      "purpose": "Hydraulic disc rotors paired with ABS speed rings for responsive urban braking.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front wheel hub & lower fork caliper bracket",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "front-brake-disc",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Clean brake rotors with dedicated brake cleaner after chain lubing.",
+        "Verify fluid level and clarity in both master cylinder reservoirs."
+      ],
+      "requiredTools": [
+        "Brake Cleaner",
+        "Shop Rag"
+      ],
+      "safetyWarnings": "Avoid getting chain lube overspray on the rear rotor during chain maintenance.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "brake-pads",
+        "front-tyre",
+        "telescopic-forks"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "brake-pads",
+      "name": "Hydraulic Calipers & Brake Pads",
+      "category": "Braking System",
+      "icon": "Disc",
+      "image": "/images/parts/brake-pads.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Applies clamping force to the brake rotors with progressive street feel.",
+      "failures": "Glazed pad surface from dragging, worn pad material.",
+      "symptoms": "High-pitched squeal under braking.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Pump the brake lever firmly until solid before moving the motorcycle.",
+      "diySteps": [
+        "Inspect friction material thickness via the caliper opening.",
+        "Keep caliper pistons clean of heavy brake dust during pad inspection."
+      ],
+      "tools": [
+        "Torch",
+        "Brake Cleaner"
+      ],
+      "subcategory": "Disc & Hydraulic System",
+      "description": "Applies clamping force to the brake rotors with progressive street feel.",
+      "purpose": "Applies clamping force to the brake rotors with progressive street feel.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Front/rear hydraulic brake caliper body",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "brake-pads",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect friction material thickness via the caliper opening.",
+        "Keep caliper pistons clean of heavy brake dust during pad inspection."
+      ],
+      "requiredTools": [
+        "Torch",
+        "Brake Cleaner"
+      ],
+      "safetyWarnings": "Pump the brake lever firmly until solid before moving the motorcycle.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-brake-disc",
+        "rear-brake-disc"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "telescopic-forks",
+      "name": "Front Telescopic Forks & Gaiters",
+      "category": "Suspension & Steering",
+      "icon": "Shield",
+      "image": "/images/parts/telescopic-forks.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Compact-geometry telescopic front forks with protective rubber gaiters for agile urban handling.",
+      "failures": "Torn gaiter boot, leaky fork oil seal.",
+      "symptoms": "Oily residue on lower fork slider, clunk over potholes.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Address leaky fork seals promptly so oil never reaches the front brake disc.",
+      "diySteps": [
+        "Check around the lower rubber gaiter cuffs for oil streaks.",
+        "Inspect fork dust seals for cracks."
+      ],
+      "tools": [
+        "Clean Microfiber Cloth"
+      ],
+      "subcategory": "Front Suspension",
+      "description": "Compact-geometry telescopic front forks with protective rubber gaiters for agile urban handling.",
+      "purpose": "Compact-geometry telescopic front forks with protective rubber gaiters for agile urban handling.",
+      "system": "Damping & Steering Geometry",
+      "location": "Front steering triple clamps to front axle",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "telescopic-forks",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check around the lower rubber gaiter cuffs for oil streaks.",
+        "Inspect fork dust seals for cracks."
+      ],
+      "requiredTools": [
+        "Clean Microfiber Cloth"
+      ],
+      "safetyWarnings": "Address leaky fork seals promptly so oil never reaches the front brake disc.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "steering-bearings",
+        "front-tyre",
+        "front-brake-disc",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "front-tyre",
+      "name": "17-Inch Alloy Tubeless Wheels & Tyres",
+      "category": "Wheels & Tyres",
+      "icon": "CircleDot",
+      "image": "/images/parts/front-tyre.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "17-inch cast alloy wheels running tubeless tyres (29 psi front / 32 psi solo rear).",
+      "failures": "Rim dent from sharp potholes, slow puncture at valve stem.",
+      "symptoms": "Slow overnight pressure drop, vibration at cruising speed.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Never ride on under-inflated tubeless tyres; verify pressures cold.",
+      "diySteps": [
+        "Check cold tyre pressures (29 psi front / 32 psi solo rear, 36 psi pillion).",
+        "Keep a tubeless tyre repair kit and portable inflator under the seat or in a pack."
+      ],
+      "tools": [
+        "Tyre Pressure Gauge",
+        "Tubeless Plug Kit"
+      ],
+      "subcategory": "Wheels & Tyres",
+      "description": "17-inch cast alloy wheels running tubeless tyres (29 psi front / 32 psi solo rear).",
+      "purpose": "17-inch cast alloy wheels running tubeless tyres (29 psi front / 32 psi solo rear).",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Front axle between telescopic fork lowers",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "front-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Front Pressure": "29 psi"
+      },
+      "inspectionSteps": [
+        "Check cold tyre pressures (29 psi front / 32 psi solo rear, 36 psi pillion).",
+        "Keep a tubeless tyre repair kit and portable inflator under the seat or in a pack."
+      ],
+      "requiredTools": [
+        "Tyre Pressure Gauge",
+        "Tubeless Plug Kit"
+      ],
+      "safetyWarnings": "Never ride on under-inflated tubeless tyres; verify pressures cold.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "rear-tyre",
+        "wheel-bearings",
+        "front-brake-disc",
+        "telescopic-forks"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "headlight-assembly",
+      "name": "Round Headlamp & Rotary Switchgear",
+      "category": "Electrical & Ignition",
+      "icon": "Zap",
+      "image": "/images/parts/headlight-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Minimalist naked round headlamp paired with retro rotary switch cubes.",
+      "failures": "Bulb filament failure, dirty switch contacts.",
+      "symptoms": "Dim low beam, intermittent switch toggle.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Keep auxiliary port caps sealed tight during wet-weather rides.",
+      "diySteps": [
+        "Inspect headlamp mount ring bolts and check beam alignment against a wall.",
+        "Confirm high/low beam and turn switches actuate cleanly."
+      ],
+      "tools": [
+        "Phillips Screwdriver",
+        "Allen Key"
+      ],
+      "subcategory": "Lighting",
+      "description": "Minimalist naked round headlamp paired with retro rotary switch cubes.",
+      "purpose": "Minimalist naked round headlamp paired with retro rotary switch cubes.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Front fork stays / nacelle or front cowl",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "headlight-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect headlamp mount ring bolts and check beam alignment against a wall.",
+        "Confirm high/low beam and turn switches actuate cleanly."
+      ],
+      "requiredTools": [
+        "Phillips Screwdriver",
+        "Allen Key"
+      ],
+      "safetyWarnings": "Keep auxiliary port caps sealed tight during wet-weather rides.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "wiring-harness",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "battery",
+      "name": "12V MF Battery & Under-Seat Loom",
+      "category": "Electrical & Ignition",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/battery.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Powers the starter motor, instrument cluster, EFI pump, and ABS system.",
+      "failures": "Loose battery terminal after rough city bumps.",
+      "symptoms": "Instrument cluster reset during electric start.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Disconnect the negative post before loosening the positive cable.",
+      "diySteps": [
+        "Remove the seat using the ignition key.",
+        "Inspect main fuses and snug battery terminal bolts safely."
+      ],
+      "tools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "subcategory": "Charging & Starting",
+      "description": "Powers the starter motor, instrument cluster, EFI pump, and ABS system.",
+      "purpose": "Powers the starter motor, instrument cluster, EFI pump, and ABS system.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Battery tray behind side panel or under-seat/front bay",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "battery",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Remove the seat using the ignition key.",
+        "Inspect main fuses and snug battery terminal bolts safely."
+      ],
+      "requiredTools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Disconnect the negative post before loosening the positive cable.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stator-magneto",
+        "regulator-rectifier",
+        "starter-motor",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "main-chassis",
+      "name": "Compact J-Series Frame & Single Seat",
+      "category": "Frame & Body",
+      "icon": "Shield",
+      "image": "/images/parts/main-chassis.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Compact twin-downtube J-Series chassis with single-piece flat roadster seat and grab rails.",
+      "failures": "Loose pillion grab handles or dirty side-stand cutoff switch.",
+      "symptoms": "Engine stalling when shifting into 1st gear due to sticky side-stand sensor.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Ensure the side-stand cutoff switch moves freely and retracts cleanly before moving.",
+      "diySteps": [
+        "Spray electrical contact cleaner around the side-stand plunger switch.",
+        "Check pillion grab rail and footpeg mount bolts for tightness."
+      ],
+      "tools": [
+        "Contact Cleaner",
+        "Metric Allen Keys"
+      ],
+      "subcategory": "Chassis & Bodywork",
+      "description": "Compact twin-downtube J-Series chassis with single-piece flat roadster seat and grab rails.",
+      "purpose": "Compact twin-downtube J-Series chassis with single-piece flat roadster seat and grab rails.",
+      "system": "Chassis & Bodywork",
+      "location": "Central structural frame connecting headstock to sub-frame",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "main-chassis",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Spray electrical contact cleaner around the side-stand plunger switch.",
+        "Check pillion grab rail and footpeg mount bolts for tightness."
+      ],
+      "requiredTools": [
+        "Contact Cleaner",
+        "Metric Allen Keys"
+      ],
+      "safetyWarnings": "Ensure the side-stand cutoff switch moves freely and retracts cleanly before moving.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stands-footpegs",
+        "swingarm",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "piston-rings",
+      "name": "349cc J-Series Piston & Ring Set",
+      "category": "Engine & Internals",
+      "subcategory": "J-Series Top End",
+      "icon": "Cpu",
+      "image": "/images/parts/piston-rings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Compression and oil-control piston ring assembly sealing the 349cc air-oil cooled roadster combustion chamber.",
+      "failures": "Ring wear, oil-ring carbon sticking, cylinder scuffing.",
+      "symptoms": "Blue smoke from exhaust, rising oil consumption, low compression.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Top-end piston/ring replacement requires workshop measurement tools and manufacturer assembly clearances.",
+      "diySteps": [
+        "Check engine oil sight glass periodically and watch for blue smoke at warm throttle blips."
+      ],
+      "tools": [
+        "Workshop Service"
+      ],
+      "description": "Compression and oil-control piston ring assembly sealing the 349cc air-oil cooled roadster combustion chamber.",
+      "purpose": "Compression and oil-control piston ring assembly sealing the 349cc air-oil cooled roadster combustion chamber.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Inside cylinder barrel bore",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "cylinder-block",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check engine oil sight glass periodically and watch for blue smoke at warm throttle blips."
+      ],
+      "requiredTools": [
+        "Workshop Service"
+      ],
+      "safetyWarnings": "Top-end piston/ring replacement requires workshop measurement tools and manufacturer assembly clearances.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "cylinder-block",
+        "valves-tappets",
+        "engine-oil",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "valves-tappets",
+      "name": "SOHC Valves & Rocker Assemblies",
+      "category": "Engine & Internals",
+      "subcategory": "Valvetrain & Timing",
+      "icon": "Settings",
+      "image": "/images/parts/valves-tappets.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Overhead-cam actuated intake and exhaust valves metering mixture flow cleanly across urban and highway RPM.",
+      "failures": "Tappet clearance drift, carbon buildup on valve seats.",
+      "symptoms": "Audible top-end ticking, unstable city idle.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Measure clearances dead-cold at TDC compression using official Hunter 350 manual tolerances.",
+      "diySteps": [
+        "Listen for rhythmic top-end valve clatter and book inspection at service intervals."
+      ],
+      "tools": [
+        "Feeler Gauge Set (Service Manual Spec Required)"
+      ],
+      "description": "Overhead-cam actuated intake and exhaust valves metering mixture flow cleanly across urban and highway RPM.",
+      "purpose": "Overhead-cam actuated intake and exhaust valves metering mixture flow cleanly across urban and highway RPM.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Upper cylinder head under rocker cover",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "valves-tappets",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Listen for rhythmic top-end valve clatter and book inspection at service intervals."
+      ],
+      "requiredTools": [
+        "Feeler Gauge Set (Service Manual Spec Required)"
+      ],
+      "safetyWarnings": "Measure clearances dead-cold at TDC compression using official Hunter 350 manual tolerances.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "camshaft-timing",
+        "cylinder-block",
+        "spark-plug"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "camshaft-timing",
+      "name": "J-Series SOHC Camshaft & Timing Chain",
+      "category": "Engine & Internals",
+      "subcategory": "Valvetrain & Timing",
+      "icon": "Settings",
+      "image": "/images/parts/camshaft-timing.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Drives valve timing cleanly via silent cam chain and automatic tensioner.",
+      "failures": "Tensioner fatigue, timing chain stretch.",
+      "symptoms": "Sharp metallic chain rattle scaling with engine RPM.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never alter timing chain tensioner setting without confirming crankshaft TDC marks.",
+      "diySteps": [
+        "Keep engine oil clean and listen near the timing side for persistent chain clatter."
+      ],
+      "tools": [
+        "Workshop Service"
+      ],
+      "description": "Drives valve timing cleanly via silent cam chain and automatic tensioner.",
+      "purpose": "Drives valve timing cleanly via silent cam chain and automatic tensioner.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Cylinder head top end and timing side cavity",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "camshaft-timing",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Keep engine oil clean and listen near the timing side for persistent chain clatter."
+      ],
+      "requiredTools": [
+        "Workshop Service"
+      ],
+      "safetyWarnings": "Never alter timing chain tensioner setting without confirming crankshaft TDC marks.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "valves-tappets",
+        "crankshaft",
+        "cylinder-block"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "crankshaft",
+      "name": "Counterbalanced J-Series Crankshaft",
+      "category": "Engine & Internals",
+      "subcategory": "J-Series Bottom End",
+      "icon": "Activity",
+      "image": "/images/parts/crankshaft.JPG",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Forged crankshaft paired with an integrated balancer shaft to keep 349cc urban rides smooth.",
+      "failures": "Big-end bearing wear, oil-starvation scoring.",
+      "symptoms": "Deep bottom-end knocking under load, unusual engine vibration.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Bottom-end crankcase splitting requires factory tooling and a qualified technician.",
+      "diySteps": [
+        "Inspect drained oil during routine service for any fine metallic debris."
+      ],
+      "tools": [
+        "Drain Pan"
+      ],
+      "description": "Forged crankshaft paired with an integrated balancer shaft to keep 349cc urban rides smooth.",
+      "purpose": "Forged crankshaft paired with an integrated balancer shaft to keep 349cc urban rides smooth.",
+      "system": "Powertrain & Valvetrain",
+      "location": "Lower crankcase split assembly",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "crankshaft",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect drained oil during routine service for any fine metallic debris."
+      ],
+      "requiredTools": [
+        "Drain Pan"
+      ],
+      "safetyWarnings": "Bottom-end crankcase splitting requires factory tooling and a qualified technician.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "piston-rings",
+        "camshaft-timing",
+        "gearbox",
+        "clutch-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "throttle-body",
+      "name": "EFI Throttle Body & Injector Assembly",
+      "category": "Fuel & Intake",
+      "subcategory": "Closed-Loop EFI",
+      "icon": "Fuel",
+      "image": null,
+      "function": "Meters air intake volume and sprays atomized fuel into the 349cc J-Series intake port.",
+      "failures": "Carbon soot around butterfly plate, dirty idle bypass channel.",
+      "symptoms": "Erratic idle, stalling when pulling clutch in traffic.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Do not force the throttle butterfly or soak TPS electronics in harsh solvents.",
+      "diySteps": [
+        "Check intake boot tightness and smooth twist-grip cable return."
+      ],
+      "tools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "description": "Meters air intake volume and sprays atomized fuel into the 349cc J-Series intake port.",
+      "purpose": "Meters air intake volume and sprays atomized fuel into the 349cc J-Series intake port.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Intake manifold downstream of airbox",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "carburetor",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check intake boot tightness and smooth twist-grip cable return."
+      ],
+      "requiredTools": [
+        "Flashlight",
+        "Metric Wrenches"
+      ],
+      "safetyWarnings": "Do not force the throttle butterfly or soak TPS electronics in harsh solvents.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "air-filter",
+        "fuel-pump",
+        "ecu-module",
+        "oxygen-sensor"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "fuel-pump",
+      "name": "In-Tank EFI Fuel Pump Module",
+      "category": "Fuel & Intake",
+      "subcategory": "Fuel Storage & Supply",
+      "icon": "Fuel",
+      "image": null,
+      "function": "Pressurizes fuel from inside the compact roadster tank to feed the EFI injector cleanly.",
+      "failures": "Clogged suction strainer, dry-running heat damage.",
+      "symptoms": "Weak pump prime hum, fuel starvation under sustained throttle.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Relieve fuel pressure and keep ignition/sparks far away before unclipping fuel lines.",
+      "diySteps": [
+        "Listen briefly for the electric pump priming hum when switching key ON.",
+        "Avoid repeatedly running the tank near dry."
+      ],
+      "tools": [
+        "Clean Rags"
+      ],
+      "description": "Pressurizes fuel from inside the compact roadster tank to feed the EFI injector cleanly.",
+      "purpose": "Pressurizes fuel from inside the compact roadster tank to feed the EFI injector cleanly.",
+      "system": "Fuel Delivery & Air Induction",
+      "location": "Submerged inside fuel tank lower assembly",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "fuel-cock",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Listen briefly for the electric pump priming hum when switching key ON.",
+        "Avoid repeatedly running the tank near dry."
+      ],
+      "requiredTools": [
+        "Clean Rags"
+      ],
+      "safetyWarnings": "Relieve fuel pressure and keep ignition/sparks far away before unclipping fuel lines.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "fuel-tank",
+        "throttle-body",
+        "ecu-module",
+        "battery"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "oxygen-sensor",
+      "name": "Heated Exhaust Oxygen (Lambda) Sensor",
+      "category": "Exhaust System",
+      "subcategory": "Emissions & Lambda Control",
+      "icon": "Cpu",
+      "image": null,
+      "function": "Reports exhaust lambda readings to the ECU for crisp closed-loop fuel metering.",
+      "failures": "Damaged wire sheath, carbon fouling.",
+      "symptoms": "MIL engine warning lamp glowing, sluggish response.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Wait until exhaust header is cold and never scrub the zirconia tip with abrasives.",
+      "diySteps": [
+        "Check sensor wiring harness lead for kinks or heat damage."
+      ],
+      "tools": [
+        "Flashlight"
+      ],
+      "description": "Reports exhaust lambda readings to the ECU for crisp closed-loop fuel metering.",
+      "purpose": "Reports exhaust lambda readings to the ECU for crisp closed-loop fuel metering.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Threaded bung on exhaust header pipe",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check sensor wiring harness lead for kinks or heat damage."
+      ],
+      "requiredTools": [
+        "Flashlight"
+      ],
+      "safetyWarnings": "Wait until exhaust header is cold and never scrub the zirconia tip with abrasives.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "exhaust-muffler",
+        "catalytic-converter",
+        "throttle-body",
+        "ecu-module"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "catalytic-converter",
+      "name": "Exhaust Catalytic Converter Assembly",
+      "category": "Exhaust System",
+      "subcategory": "Emissions & Lambda Control",
+      "icon": "Flame",
+      "image": "/images/parts/catalytic-converter.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Reduces tailpipe emissions before gases exit the stubby upswept megaphone muffler.",
+      "failures": "Substrate rattle, soot clogging from misfires.",
+      "symptoms": "Exhaust rattle at idle, choked high-RPM acceleration.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Do not use leaded fuel additives that poison the catalyst core.",
+      "diySteps": [
+        "Check exhaust flange nuts and muffler hanger bolts periodically when cold."
+      ],
+      "tools": [
+        "Gloves"
+      ],
+      "description": "Reduces tailpipe emissions before gases exit the stubby upswept megaphone muffler.",
+      "purpose": "Reduces tailpipe emissions before gases exit the stubby upswept megaphone muffler.",
+      "system": "Exhaust & Emissions Control",
+      "location": "Mid-pipe header chamber ahead of silencer",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "exhaust-muffler",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check exhaust flange nuts and muffler hanger bolts periodically when cold."
+      ],
+      "requiredTools": [
+        "Gloves"
+      ],
+      "safetyWarnings": "Do not use leaded fuel additives that poison the catalyst core.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "exhaust-muffler",
+        "oxygen-sensor"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "clutch-assembly",
+      "name": "Wet Multi-Plate Clutch Pack",
+      "category": "Clutch & Transmission",
+      "subcategory": "5-Speed Wet-Clutch Drivetrain",
+      "icon": "RefreshCw",
+      "image": "/images/parts/clutch-assembly.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Modulates engine power cleanly to the 5-speed gearbox in stop-and-go city traffic.",
+      "failures": "Glazed friction plates, fatigued pressure springs, burnt oil from dragging clutch.",
+      "symptoms": "RPM rising without matching acceleration, hard neutral finding.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Verify clutch cable free-play cleanly before blaming internal friction plates.",
+      "diySteps": [
+        "Inspect clutch lever feel and check engine oil sight-glass level."
+      ],
+      "tools": [
+        "Metric Spanners"
+      ],
+      "description": "Modulates engine power cleanly to the 5-speed gearbox in stop-and-go city traffic.",
+      "purpose": "Modulates engine power cleanly to the 5-speed gearbox in stop-and-go city traffic.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Right crankcase clutch cover housing",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "clutch-assembly",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect clutch lever feel and check engine oil sight-glass level."
+      ],
+      "requiredTools": [
+        "Metric Spanners"
+      ],
+      "safetyWarnings": "Verify clutch cable free-play cleanly before blaming internal friction plates.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-cable",
+        "gearbox",
+        "engine-oil",
+        "chain"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "gearbox",
+      "name": "5-Speed Constant-Mesh Gearbox",
+      "category": "Clutch & Transmission",
+      "subcategory": "5-Speed Wet-Clutch Drivetrain",
+      "icon": "Settings",
+      "image": "/images/parts/gearbox.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Crisp 5-speed transmission paired with 15W-50 wet-sump lubrication.",
+      "failures": "Bent shift lever after tip-over, false neutrals, worn gear dogs.",
+      "symptoms": "Stubborn gear engagement, jumping out of gear under acceleration.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Check external shifter linkage and clutch cable slack before gearbox teardown.",
+      "diySteps": [
+        "Confirm shifter lever pinch bolt is tight and rubber toe-peg sits securely."
+      ],
+      "tools": [
+        "Metric Wrenches"
+      ],
+      "description": "Crisp 5-speed transmission paired with 15W-50 wet-sump lubrication.",
+      "purpose": "Crisp 5-speed transmission paired with 15W-50 wet-sump lubrication.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear crankcase transmission cavity",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "gearbox",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Confirm shifter lever pinch bolt is tight and rubber toe-peg sits securely."
+      ],
+      "requiredTools": [
+        "Metric Wrenches"
+      ],
+      "safetyWarnings": "Check external shifter linkage and clutch cable slack before gearbox teardown.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "chain",
+        "crankshaft"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "clutch-cable",
+      "name": "Clutch Actuation Cable",
+      "category": "Clutch & Transmission",
+      "subcategory": "5-Speed Wet-Clutch Drivetrain",
+      "icon": "RefreshCw",
+      "image": "/images/parts/clutch-cable.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Connects left handlebar lever to right crankcase clutch release lever.",
+      "failures": "Frayed barrel strands, grime inside outer sheath, stretched wire.",
+      "symptoms": "Heavy city clutch fatigue, creeping in 1st gear with lever pulled.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Replace frayed clutch cables immediately to avoid loss of clutch release in traffic.",
+      "diySteps": [
+        "Check lever free-play at perch adjuster and inspect wire strands inside the perch slot."
+      ],
+      "tools": [
+        "Open Spanners",
+        "Cable Luber"
+      ],
+      "description": "Connects left handlebar lever to right crankcase clutch release lever.",
+      "purpose": "Connects left handlebar lever to right crankcase clutch release lever.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Left handlebar perch routed to crankcase release arm",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "clutch-cable",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check lever free-play at perch adjuster and inspect wire strands inside the perch slot."
+      ],
+      "requiredTools": [
+        "Open Spanners",
+        "Cable Luber"
+      ],
+      "safetyWarnings": "Replace frayed clutch cables immediately to avoid loss of clutch release in traffic.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-assembly",
+        "switchgear-throttle",
+        "gearbox"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "cush-drive",
+      "name": "Rear Hub Cush-Drive Damper Rubbers",
+      "category": "Clutch & Transmission",
+      "subcategory": "Final Chain Drive",
+      "icon": "RefreshCw",
+      "image": "/images/parts/cush-drive.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Elastomer damper blocks seated inside the rear hub sprocket carrier absorbing drivetrain shock.",
+      "failures": "Rubber hardening, shrinkage creating rotational lash.",
+      "symptoms": "Distinct clunk when rolling on/off throttle in low city gears.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Never lubricate cush-drive rubber blocks with petroleum grease.",
+      "diySteps": [
+        "With chain removed during tyre service, check sprocket carrier for rotational slop inside the rear hub."
+      ],
+      "tools": [
+        "Rear Paddock Stand",
+        "Axle Socket"
+      ],
+      "description": "Elastomer damper blocks seated inside the rear hub sprocket carrier absorbing drivetrain shock.",
+      "purpose": "Elastomer damper blocks seated inside the rear hub sprocket carrier absorbing drivetrain shock.",
+      "system": "Clutch & Final Drivetrain",
+      "location": "Rear wheel hub beneath sprocket carrier",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "With chain removed during tyre service, check sprocket carrier for rotational slop inside the rear hub."
+      ],
+      "requiredTools": [
+        "Rear Paddock Stand",
+        "Axle Socket"
+      ],
+      "safetyWarnings": "Never lubricate cush-drive rubber blocks with petroleum grease.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "chain",
+        "rear-tyre",
+        "gearbox"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-brake-disc",
+      "name": "Rear Brake Assembly (Metro Dual-Channel Disc / Retro Drum)",
+      "category": "Braking System",
+      "subcategory": "ABS & Rear Braking",
+      "vehicleCompatibility": "Hunter 350 Metro fits a rear hydraulic disc brake with Dual-Channel ABS; Hunter 350 Retro fits a rear drum brake with Single-Channel ABS",
+      "icon": "Disc",
+      "image": null,
+      "function": "Balances rear braking with ABS modulation tailored to the Metro disc or Retro drum variant.",
+      "failures": "Worn brake pads/shoes, chain lube on rear rotor, worn drum wear indicator (Retro).",
+      "symptoms": "Spongy rear pedal, squealing under braking, ABS warning lamp.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Rear braking work is safety-critical; keep rotor completely oil-free after chain lubrication.",
+      "diySteps": [
+        "Check rear fluid reservoir window (Metro) or brake pedal play & wear arrow (Retro).",
+        "Wipe rear ABS tone ring slots clean where fitted."
+      ],
+      "tools": [
+        "Brake Cleaner",
+        "Clean Rag"
+      ],
+      "description": "Balances rear braking with ABS modulation tailored to the Metro disc or Retro drum variant.",
+      "purpose": "Balances rear braking with ABS modulation tailored to the Metro disc or Retro drum variant.",
+      "system": "Hydraulic / Mechanical Braking",
+      "location": "Rear wheel hub & swingarm caliper carrier",
+      "meshId": "rear-brake-drum",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check rear fluid reservoir window (Metro) or brake pedal play & wear arrow (Retro).",
+        "Wipe rear ABS tone ring slots clean where fitted."
+      ],
+      "requiredTools": [
+        "Brake Cleaner",
+        "Clean Rag"
+      ],
+      "safetyWarnings": "Rear braking work is safety-critical; keep rotor completely oil-free after chain lubrication.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "brake-pads",
+        "rear-tyre",
+        "swingarm"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-shock-absorbers",
+      "name": "Twin 6-Step Preload Rear Shock Absorbers",
+      "category": "Suspension & Steering",
+      "subcategory": "Rear Suspension & Swingarm",
+      "icon": "Shield",
+      "image": "/images/parts/rear-shock-absorbers.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Dual rear coil-over shocks with stepped preload adjustment rings tuned for agile street riding.",
+      "failures": "Blown damper oil seal, uneven left/right preload notch.",
+      "symptoms": "Pogo-like rear bounce over speed breakers, oil film on damper rod.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Always keep left and right rear shock preload collars matched on the identical step.",
+      "diySteps": [
+        "Verify both rear shock collars sit at the same preload step and inspect shafts for oil leaks."
+      ],
+      "tools": [
+        "OE C-Spanner"
+      ],
+      "description": "Dual rear coil-over shocks with stepped preload adjustment rings tuned for agile street riding.",
+      "purpose": "Dual rear coil-over shocks with stepped preload adjustment rings tuned for agile street riding.",
+      "system": "Damping & Steering Geometry",
+      "location": "Twin dampers between swingarm and rear sub-frame",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "rear-shock-absorbers",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Verify both rear shock collars sit at the same preload step and inspect shafts for oil leaks."
+      ],
+      "requiredTools": [
+        "OE C-Spanner"
+      ],
+      "safetyWarnings": "Always keep left and right rear shock preload collars matched on the identical step.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "swingarm",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "swingarm",
+      "name": "Compact Rear Swingarm & Axle Tensioners",
+      "category": "Suspension & Steering",
+      "subcategory": "Rear Suspension & Swingarm",
+      "icon": "Shield",
+      "image": "/images/parts/swingarm.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Holds rear axle alignment marks, chain slider buffer, and twin rear shocks.",
+      "failures": "Seized adjuster bolts, worn plastic chain slider pad.",
+      "symptoms": "Rear wheel tracking crookedly, chain slapping bare metal swingarm.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Use a paddock stand safely and verify both chain adjuster notches match identically before torquing axle nut.",
+      "diySteps": [
+        "Inspect the plastic chain guide slider pad on the top swingarm rail."
+      ],
+      "tools": [
+        "Rear Paddock Stand"
+      ],
+      "description": "Holds rear axle alignment marks, chain slider buffer, and twin rear shocks.",
+      "purpose": "Holds rear axle alignment marks, chain slider buffer, and twin rear shocks.",
+      "system": "Damping & Steering Geometry",
+      "location": "Pivots behind engine crankcase to rear axle",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "swingarm",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect the plastic chain guide slider pad on the top swingarm rail."
+      ],
+      "requiredTools": [
+        "Rear Paddock Stand"
+      ],
+      "safetyWarnings": "Use a paddock stand safely and verify both chain adjuster notches match identically before torquing axle nut.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "rear-shock-absorbers",
+        "chain",
+        "rear-tyre"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "steering-bearings",
+      "name": "Steering Head Bearings",
+      "category": "Suspension & Steering",
+      "subcategory": "Steering Head",
+      "icon": "CircleDot",
+      "image": "/images/parts/steering-bearings.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supports quick flickable steering geometry through dense traffic.",
+      "failures": "Brinelled bearing notch from potholes, dry grease, loose stem nut.",
+      "symptoms": "Knock under front braking, stiff center point in steering.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Have steering head bearings adjusted or repacked by a qualified technician.",
+      "diySteps": [
+        "Check steering sweep smoothness with front wheel lifted clear of ground."
+      ],
+      "tools": [
+        "Front Support Stand"
+      ],
+      "description": "Supports quick flickable steering geometry through dense traffic.",
+      "purpose": "Supports quick flickable steering geometry through dense traffic.",
+      "system": "Damping & Steering Geometry",
+      "location": "Frame headstock steering stem column",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check steering sweep smoothness with front wheel lifted clear of ground."
+      ],
+      "requiredTools": [
+        "Front Support Stand"
+      ],
+      "safetyWarnings": "Have steering head bearings adjusted or repacked by a qualified technician.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "telescopic-forks",
+        "switchgear-throttle",
+        "wheel-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "rear-tyre",
+      "name": "Rear Wheel & Tyre (Metro Alloy / Retro Spoked Trim)",
+      "category": "Wheels & Tyres",
+      "subcategory": "Wheels & Tyres",
+      "vehicleCompatibility": "Metro trims run 17-inch cast alloy tubeless wheels; Retro trims run 17-inch wire-spoked tube-type wheels (32 psi solo / 36 psi pillion reference)",
+      "icon": "CircleDot",
+      "image": "/images/parts/rear-tyre.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Handles urban acceleration grip and corner lean stability on 17-inch rear wheel hardware.",
+      "failures": "Flat-spotted center tread, valve leak, loose spokes on Retro trim.",
+      "symptoms": "Frequent pressure drop, traction slip on wet painted road lines.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Maintain 32 psi solo / 36 psi pillion cold rear tyre pressure reference and match tube/tubeless repairs to wheel type.",
+      "diySteps": [
+        "Check cold tyre pressure weekly with a gauge and inspect tread wear bars."
+      ],
+      "tools": [
+        "Tyre Pressure Gauge"
+      ],
+      "description": "Handles urban acceleration grip and corner lean stability on 17-inch rear wheel hardware.",
+      "purpose": "Handles urban acceleration grip and corner lean stability on 17-inch rear wheel hardware.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Rear swingarm / final-drive axle",
+      "meshId": "rear-tyre",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Cold Rear Pressure": "32 psi (Solo) / 36 psi (Pillion)"
+      },
+      "inspectionSteps": [
+        "Check cold tyre pressure weekly with a gauge and inspect tread wear bars."
+      ],
+      "requiredTools": [
+        "Tyre Pressure Gauge"
+      ],
+      "safetyWarnings": "Maintain 32 psi solo / 36 psi pillion cold rear tyre pressure reference and match tube/tubeless repairs to wheel type.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-tyre",
+        "wheel-bearings",
+        "chain",
+        "cush-drive"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "wheel-bearings",
+      "name": "Sealed Front & Rear Wheel Bearings",
+      "category": "Wheels & Tyres",
+      "subcategory": "Hub Bearings",
+      "icon": "CircleDot",
+      "image": "/images/parts/wheel-bearings.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Sealed deep-groove bearings inside front and rear 17-inch hubs.",
+      "failures": "Water washout of bearing grease, corroded races.",
+      "symptoms": "Wheel hub play, gritty noise while coasting.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never jet-wash directly at wheel hub dust seals.",
+      "diySteps": [
+        "Check elevated wheels for lateral rock and spin smoothly to detect noise."
+      ],
+      "tools": [
+        "Paddock Stand"
+      ],
+      "description": "Sealed deep-groove bearings inside front and rear 17-inch hubs.",
+      "purpose": "Sealed deep-groove bearings inside front and rear 17-inch hubs.",
+      "system": "Rolling Stock & Hub Bearings",
+      "location": "Pressed inside front and rear wheel hub bores",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "wheel-bearings",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check elevated wheels for lateral rock and spin smoothly to detect noise."
+      ],
+      "requiredTools": [
+        "Paddock Stand"
+      ],
+      "safetyWarnings": "Never jet-wash directly at wheel hub dust seals.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "front-tyre",
+        "rear-tyre",
+        "steering-bearings"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "stator-magneto",
+      "name": "AC Magneto Stator & Crank Sensor",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "Zap",
+      "image": "/images/parts/stator-magneto.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supplies electrical charging output and triggers ignition timing via crank position sensor.",
+      "failures": "Burnt winding, oil seepage at left crankcase grommet.",
+      "symptoms": "Battery draining in city stop-start traffic, sudden cutout.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Stator service requires magneto flywheel puller tools and crankcase gasket replacement.",
+      "diySteps": [
+        "Check left crankcase cover wire grommet for oil seepage."
+      ],
+      "tools": [
+        "Multimeter"
+      ],
+      "description": "Supplies electrical charging output and triggers ignition timing via crank position sensor.",
+      "purpose": "Supplies electrical charging output and triggers ignition timing via crank position sensor.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Left crankcase generator cover around flywheel",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "stator-magneto",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check left crankcase cover wire grommet for oil seepage."
+      ],
+      "requiredTools": [
+        "Multimeter"
+      ],
+      "safetyWarnings": "Stator service requires magneto flywheel puller tools and crankcase gasket replacement.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "regulator-rectifier",
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "regulator-rectifier",
+      "name": "Voltage Regulator / Rectifier (RR Unit)",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "BatteryCharging",
+      "image": "/images/parts/regulator-rectifier.png",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Maintains regulated 12V charging voltage across urban idling and highway speeds.",
+      "failures": "Heat-degraded rectifier, corroded multi-pin connector.",
+      "symptoms": "Dead battery after short intervals, flickering headlamp.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Confirm proper earth ground and avoid disconnecting battery while running.",
+      "diySteps": [
+        "Inspect RR connector plug visually for heat discoloration."
+      ],
+      "tools": [
+        "Multimeter"
+      ],
+      "description": "Maintains regulated 12V charging voltage across urban idling and highway speeds.",
+      "purpose": "Maintains regulated 12V charging voltage across urban idling and highway speeds.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Frame-mounted finned unit under tank / side panel",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect RR connector plug visually for heat discoloration."
+      ],
+      "requiredTools": [
+        "Multimeter"
+      ],
+      "safetyWarnings": "Confirm proper earth ground and avoid disconnecting battery while running.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "stator-magneto",
+        "battery",
+        "wiring-harness",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "starter-motor",
+      "name": "12V Electric Starter Motor & Solenoid",
+      "category": "Electrical & Ignition",
+      "subcategory": "Charging & Starting",
+      "icon": "Zap",
+      "image": "/images/parts/starter-motor.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Cranks the 349cc J-Series engine cleanly in daily traffic stops.",
+      "failures": "Worn starter brushes, corroded relay terminal.",
+      "symptoms": "Clicking relay under seat without cranking.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Yellow",
+      "safety": "Disconnect battery negative cable before touching heavy starter terminals.",
+      "diySteps": [
+        "Check battery terminal tightness and relay boot seating before removing the starter motor."
+      ],
+      "tools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "description": "Cranks the 349cc J-Series engine cleanly in daily traffic stops.",
+      "purpose": "Cranks the 349cc J-Series engine cleanly in daily traffic stops.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted against upper/rear crankcase starter drive",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "starter-motor",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check battery terminal tightness and relay boot seating before removing the starter motor."
+      ],
+      "requiredTools": [
+        "10mm Spanner",
+        "Multimeter"
+      ],
+      "safetyWarnings": "Disconnect battery negative cable before touching heavy starter terminals.",
+      "maintenanceLevel": "Experienced mechanical",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "ignition-coil",
+      "name": "High-Tension Ignition Coil",
+      "category": "Electrical & Ignition",
+      "subcategory": "Ignition & Engine Management",
+      "icon": "Zap",
+      "image": "/images/parts/ignition-coil.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Delivers high-voltage spark current to the J-Series spark plug.",
+      "failures": "Cracked HT insulation, damp spark cap.",
+      "symptoms": "Misfiring through puddles, hard cold start.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Keep ignition OFF before checking plug boots and coil connectors.",
+      "diySteps": [
+        "Check HT wire sheath and plug cap fitment cleanly."
+      ],
+      "tools": [
+        "Clean Cloth"
+      ],
+      "description": "Delivers high-voltage spark current to the J-Series spark plug.",
+      "purpose": "Delivers high-voltage spark current to the J-Series spark plug.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Mounted under fuel tank backbone above spark plug",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "ignition-coil",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check HT wire sheath and plug cap fitment cleanly."
+      ],
+      "requiredTools": [
+        "Clean Cloth"
+      ],
+      "safetyWarnings": "Keep ignition OFF before checking plug boots and coil connectors.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "spark-plug",
+        "ecu-module",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "ecu-module",
+      "name": "J-Series Engine Control Unit (ECU)",
+      "category": "Electrical & Ignition",
+      "subcategory": "Ignition & Engine Management",
+      "icon": "Cpu",
+      "image": "/images/parts/cdi-unit.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Manages fuel injection pulses, ignition timing, and OBD fault reporting.",
+      "failures": "Damp connector pins, voltage spike damage.",
+      "symptoms": "Engine warning MIL light, no fuel-pump prime.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Workshop",
+      "safety": "Never pierce ECU loom wires or bridge safety circuits.",
+      "diySteps": [
+        "Inspect fuses and battery voltage if MIL illuminates; read codes at an authorized workshop."
+      ],
+      "tools": [
+        "Diagnostic Reader (Workshop)"
+      ],
+      "description": "Manages fuel injection pulses, ignition timing, and OBD fault reporting.",
+      "purpose": "Manages fuel injection pulses, ignition timing, and OBD fault reporting.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Weather-sealed engine control bay near battery/throttle body",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "regulator-rectifier",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Inspect fuses and battery voltage if MIL illuminates; read codes at an authorized workshop."
+      ],
+      "requiredTools": [
+        "Diagnostic Reader (Workshop)"
+      ],
+      "safetyWarnings": "Never pierce ECU loom wires or bridge safety circuits.",
+      "maintenanceLevel": "Qualified technician",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "throttle-body",
+        "oxygen-sensor",
+        "fuel-pump",
+        "ignition-coil"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "wiring-harness",
+      "name": "Main Wiring Loom & Under-Seat Fuse Box",
+      "category": "Electrical & Ignition",
+      "subcategory": "Wiring & Protection",
+      "icon": "Cpu",
+      "image": "/images/parts/wiring-harness.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Routes fused DC power cleanly across the roadster chassis and USB charging feed.",
+      "failures": "Headstock chafing, blown mini blade fuse.",
+      "symptoms": "Dead USB port or instrument cluster, intermittent headlamp on full lock.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Always replace fuses strictly with the identical amperage rating.",
+      "diySteps": [
+        "Lift seat to inspect under-seat fuse box and check steering-head harness routing."
+      ],
+      "tools": [
+        "Spare Blade Fuses",
+        "Flashlight"
+      ],
+      "description": "Routes fused DC power cleanly across the roadster chassis and USB charging feed.",
+      "purpose": "Routes fused DC power cleanly across the roadster chassis and USB charging feed.",
+      "system": "Charging, Starting & Ignition",
+      "location": "Routed along main frame spine, headstock, and tail",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "wiring-harness",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Lift seat to inspect under-seat fuse box and check steering-head harness routing."
+      ],
+      "requiredTools": [
+        "Spare Blade Fuses",
+        "Flashlight"
+      ],
+      "safetyWarnings": "Always replace fuses strictly with the identical amperage rating.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "battery",
+        "regulator-rectifier",
+        "ecu-module",
+        "headlight-assembly"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "instrument-cluster",
+      "name": "Offset Digi-Analog Speedometer Pod",
+      "category": "Controls & Accessories",
+      "subcategory": "Instrumentation",
+      "icon": "Gauge",
+      "image": "/images/parts/instrument-cluster.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Offset circular analog speedometer paired with digital LCD fuel/gear/trip readout (optional Tripper pod on select trims).",
+      "failures": "Front wheel speed sensor fault, moisture under bezel.",
+      "symptoms": "Zero speed reading while riding, dim LCD segments.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Verify ABS and MIL lights perform self-test cleanly on every key turn.",
+      "diySteps": [
+        "Watch key-on self-test and trace front wheel speed cable routing cleanly."
+      ],
+      "tools": [
+        "Microfiber Cloth"
+      ],
+      "description": "Offset circular analog speedometer paired with digital LCD fuel/gear/trip readout (optional Tripper pod on select trims).",
+      "purpose": "Offset circular analog speedometer paired with digital LCD fuel/gear/trip readout (optional Tripper pod on select trims).",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Upper triple clamp / cockpit cowl above headlamp",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "instrument-cluster",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Watch key-on self-test and trace front wheel speed cable routing cleanly."
+      ],
+      "requiredTools": [
+        "Microfiber Cloth"
+      ],
+      "safetyWarnings": "Verify ABS and MIL lights perform self-test cleanly on every key turn.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "wiring-harness",
+        "battery",
+        "front-tyre",
+        "switchgear-throttle"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "switchgear-throttle",
+      "name": "Rotary Switch Cubes, Controls & USB Port",
+      "category": "Controls & Accessories",
+      "subcategory": "Handlebar Controls",
+      "icon": "Settings",
+      "image": "/images/parts/switchgear-throttle.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Ergonomic roadster handlebar switches, dual throttle cables, and integrated handlebar USB charging port (Metro/trim-dependent).",
+      "failures": "Dusty USB rubber cap, oxidised rotary switches, sticky throttle return.",
+      "symptoms": "Dead USB port, sluggish throttle snap-back.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Confirm throttle grip returns cleanly across full steering lock and seal USB cover tightly in rain.",
+      "diySteps": [
+        "Check throttle cable snap-back and inspect USB weatherproof flap before monsoon rides."
+      ],
+      "tools": [
+        "Contact Cleaner"
+      ],
+      "description": "Ergonomic roadster handlebar switches, dual throttle cables, and integrated handlebar USB charging port (Metro/trim-dependent).",
+      "purpose": "Ergonomic roadster handlebar switches, dual throttle cables, and integrated handlebar USB charging port (Metro/trim-dependent).",
+      "system": "Rider Controls & Instrumentation",
+      "location": "Left and right handlebar grips & control pods",
+      "vehicleCompatibility": "Royal Enfield Hunter 350 (J-Series 349cc; Metro Dual-Channel ABS 17\" Alloys vs Retro Single-Channel ABS Spoked / Rear Drum trim differ)",
+      "meshId": "switchgear-throttle",
+      "meshSupport": "direct",
+      "is3dSelectable": true,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Check throttle cable snap-back and inspect USB weatherproof flap before monsoon rides."
+      ],
+      "requiredTools": [
+        "Contact Cleaner"
+      ],
+      "safetyWarnings": "Confirm throttle grip returns cleanly across full steering lock and seal USB cover tightly in rain.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "clutch-cable",
+        "throttle-body",
+        "wiring-harness"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    },
+    {
+      "id": "stands-footpegs",
+      "name": "Side Stand Cutoff Sensor & Center Stand Note",
+      "category": "Frame & Body",
+      "subcategory": "Stands & Rider Mounts",
+      "vehicleCompatibility": "Side stand with engine cutoff switch is standard; Hunter 350 Metro omits a factory center stand (available as accessory; Retro may vary by variant)",
+      "icon": "Shield",
+      "image": "/images/parts/stands-footpegs.jpg",
+      "imageCredit": "Wikimedia Commons",
+      "function": "Supports parked Hunter 350 and integrates a safety cutoff switch preventing riding with the stand deployed.",
+      "failures": "Grime jamming side-stand plunger, dry stand pivot bolt.",
+      "symptoms": "Engine stalling when shifting to 1st gear with stand retracted.",
+      "interval": "Unavailable — verify against Royal Enfield owner's manual",
+      "cost": "Unavailable — confirm with authorized service",
+      "difficulty": "Basic DIY",
+      "safety": "Verify side-stand retracts fully and smoothly before engaging 1st gear.",
+      "diySteps": [
+        "Clean side-stand switch plunger with contact cleaner and lightly grease pivot bolt."
+      ],
+      "tools": [
+        "Contact Cleaner",
+        "Chassis Grease"
+      ],
+      "description": "Supports parked Hunter 350 and integrates a safety cutoff switch preventing riding with the stand deployed.",
+      "purpose": "Supports parked Hunter 350 and integrates a safety cutoff switch preventing riding with the stand deployed.",
+      "system": "Chassis & Bodywork",
+      "location": "Lower central frame crossmember & rider brackets",
+      "meshId": "main-chassis",
+      "meshSupport": "assembly",
+      "is3dSelectable": false,
+      "specifications": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "inspectionSteps": [
+        "Clean side-stand switch plunger with contact cleaner and lightly grease pivot bolt."
+      ],
+      "requiredTools": [
+        "Contact Cleaner",
+        "Chassis Grease"
+      ],
+      "safetyWarnings": "Verify side-stand retracts fully and smoothly before engaging 1st gear.",
+      "maintenanceLevel": "Basic maintenance",
+      "serviceInterval": "Unavailable — verify against Royal Enfield owner's manual",
+      "estimatedCost": "Unavailable — confirm with authorized service",
+      "relatedParts": [
+        "main-chassis"
+      ],
+      "manufacturerReference": "Architecture & safety guidance compiled for Enginium; exact factory intervals, tolerances, and service procedures remain unverified — consult official owner manual."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "component_id": "stator-magneto",
+  "component_name": "Alternator / Stator Magneto Coil",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Charging, Starting & Ignition",
+  "category": "Electrical & Ignition",
+  "subcategory": "Charging & Starting",
+  "general_mechanical_explanation": "Multi-pole copper wire stator coils bathed in oil on the left engine cover, energized by rotating flywheel permanent magnets to generate AC electricity.",
+  "operating_principle": "Multi-pole copper wire stator coils bathed in oil on the left engine cover, energized by rotating flywheel permanent magnets to generate AC electricity.",
+  "physical_location": "Left crankcase generator cover around flywheel",
+  "related_components": [
+    "regulator-rectifier",
+    "battery",
+    "wiring-harness"
+  ],
+  "common_symptoms": [
+    "Battery goes dead while riding, headlights dim to a faint glow, engine dies suddenly once battery runs flat.",
+    "Battery draining flat while riding, no spark at both spark plugs, engine cutting out when hot.",
+    "Battery discharging despite riding, erratic ignition cutout when hot.",
+    "Battery dying over short rides, low system voltage warning.",
+    "Battery draining in city stop-start traffic, sudden cutout."
+  ],
+  "inspection_guidance": [
+    "Locate 3-wire or multi-wire alternator wiring harness coupler coming out of left engine crankcase.",
+    "Unplug the coupler and set digital multimeter to AC Voltage (~200V AC range)."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Test charging output voltage every 6,000 km.",
+    "required_tools": [
+      "Digital Multimeter",
+      "Flywheel Rotor Holder",
+      "8mm T-Spanner",
+      "New Left Cover Gasket"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Disconnect battery negative terminal before testing or opening alternator engine cover.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Left crankcase generator cover around flywheel",
+      "common_symptoms": "Battery goes dead while riding, headlights dim to a faint glow, engine dies suddenly once battery runs flat.",
+      "inspection_guidance": [
+        "Locate 3-wire or multi-wire alternator wiring harness coupler coming out of left engine crankcase.",
+        "Unplug the coupler and set digital multimeter to AC Voltage (~200V AC range)."
+      ],
+      "maintenance_interval_catalogue": "Test charging output voltage every 6,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Left crankcase generator cover around flywheel",
+      "common_symptoms": "Battery draining flat while riding, no spark at both spark plugs, engine cutting out when hot.",
+      "inspection_guidance": [
+        "Drain engine oil or lean bike to right side.",
+        "Remove left engine crankcase alternator cover (8mm bolts)."
+      ],
+      "maintenance_interval_catalogue": "Test charging output voltage (14.2V ± 0.4V at 4000 RPM) every 10,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Left crankcase generator cover around flywheel",
+      "common_symptoms": "Battery discharging despite riding, erratic ignition cutout when hot.",
+      "inspection_guidance": [
+        "Check the wiring grommet exiting the left crankcase cover for oil seepage or chafing."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Left crankcase generator cover around flywheel",
+      "common_symptoms": "Battery dying over short rides, low system voltage warning.",
+      "inspection_guidance": [
+        "Inspect left crankcase generator wire exit for oil seepage or heat-browned connector pins."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Left crankcase generator cover around flywheel",
+      "common_symptoms": "Battery draining in city stop-start traffic, sudden cutout.",
+      "inspection_guidance": [
+        "Check left crankcase cover wire grommet for oil seepage."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

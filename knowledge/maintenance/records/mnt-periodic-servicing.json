@@ -1,0 +1,47 @@
+{
+  "procedure_id": "mnt-periodic-servicing",
+  "title": "Periodic Servicing Checklist & Recordkeeping",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Keep fluids, filters, spark plugs, brakes, and drivetrain within manufacturer service schedules.",
+  "required_tools": [
+    "Owner manual maintenance schedule",
+    "Enginium Garage service log"
+  ],
+  "required_materials": [
+    "Model-specific consumables per OEM schedule"
+  ],
+  "difficulty_level": "Basic maintenance",
+  "safety_precautions": [
+    "Follow OEM odometer/time intervals (whichever comes first).",
+    "Unavailable model intervals must be verified in the official owner manual."
+  ],
+  "preparation": [
+    "Record current odometer reading in Enginium Garage before servicing."
+  ],
+  "step_by_step_procedure": [
+    "Review owner manual periodic maintenance chart for your exact model and year.",
+    "Separate owner checks (tyres, chain lube, lights) from workshop items (valve clearance, brake fluid, CVT, steering bearings).",
+    "Log completed inspection or service in Enginium Garage with date and odometer."
+  ],
+  "common_mistakes": [
+    "Ignoring time-based intervals when annual mileage is low (oil and brake fluid still degrade with time)."
+  ],
+  "professional_service_conditions": "Valve clearances, steering head bearings, brake hydraulics, and EFI diagnostics.",
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

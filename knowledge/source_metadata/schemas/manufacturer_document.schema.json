@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Enginium Manufacturer Document Record",
+  "type": "object",
+  "required": [
+    "document_id", "document_title", "publisher", "source_type", "vehicle_type",
+    "vehicle_model", "vehicle_generation", "applicable_model_years", "manufacturer",
+    "language", "publication_date", "revision_date", "source_reference", "access_date",
+    "verification_status", "safety_classification", "document_format", "page_or_section", "notes"
+  ],
+  "properties": {
+    "document_id": { "type": "string", "minLength": 1 },
+    "document_title": { "type": "string", "minLength": 1 },
+    "vehicle_type": { "type": "string", "enum": ["motorcycle", "scooter", "both"] },
+    "verification_status": { "type": "string", "enum": ["verified"] },
+    "safety_classification": { "type": "string", "enum": ["beginner", "intermediate", "professional", "critical_stop"] }
+  }
+}

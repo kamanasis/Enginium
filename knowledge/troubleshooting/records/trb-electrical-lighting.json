@@ -1,0 +1,66 @@
+{
+  "record_id": "trb-electrical-lighting",
+  "problem_title": "Dim, flickering, or non-working lights and indicators",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Charging, Starting & Ignition",
+    "Rider Controls & Instrumentation"
+  ],
+  "related_components": [
+    "headlight-assembly",
+    "led-headlight",
+    "wiring-harness",
+    "multi-switchgear",
+    "switchgear-throttle",
+    "battery"
+  ],
+  "observable_symptoms": [
+    "Headlight flickers over bumps",
+    "Indicators flash irregularly",
+    "Headlight dim at idle"
+  ],
+  "possible_causes": [
+    "Loose or corroded connector in wiring harness",
+    "Failing bulb/LED driver",
+    "Dirty handlebar switchgear contact",
+    "Low battery voltage"
+  ],
+  "cause_explanations": {
+    "wiring-harness": "Vibration loosens multi-pin couplers behind the headlamp cowl.",
+    "led-headlight": "Voltage drops or driver faults cause LED flicker."
+  },
+  "follow_up_questions": [
+    "Do lights brighten when revving the engine?",
+    "Do lights cut out over bumps?"
+  ],
+  "safe_initial_checks": [
+    "Switch ignition OFF before inspecting visible fuses or battery terminals.",
+    "Check if a blown fuse matches the affected circuit."
+  ],
+  "recommended_actions": [
+    "Replace blown fuse only with exact same amperage rating.",
+    "Have a technician trace intermittent harness shorts."
+  ],
+  "required_tools": [
+    "Torch",
+    "Fuse puller"
+  ],
+  "professional_service_conditions": "Melted insulation, burning electrical smell, or repeated fuse blowing.",
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

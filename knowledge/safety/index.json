@@ -1,0 +1,171 @@
+{
+  "collection": "safety",
+  "record_count": 15,
+  "records": [
+    {
+      "hazard_id": "saf-fuel-leaks",
+      "title": "Active petrol/fuel leak or strong raw fuel smell near hot engine or electrical components.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "verified",
+      "file": "records/saf-fuel-leaks.json"
+    },
+    {
+      "hazard_id": "saf-smoke-fire",
+      "title": "Visible flames, thick smoke, or burning insulation/oil smoke from the vehicle.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "verified",
+      "file": "records/saf-smoke-fire.json"
+    },
+    {
+      "hazard_id": "saf-brake-failure",
+      "title": "Complete brake loss, spongy/soft hydraulic lever, or severely uneven braking.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "verified",
+      "file": "records/saf-brake-failure.json"
+    },
+    {
+      "hazard_id": "saf-steering-instability",
+      "title": "Handlebar wobble, steering head binding/notchiness, or sudden pull to one side.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "verified",
+      "file": "records/saf-steering-instability.json"
+    },
+    {
+      "hazard_id": "saf-wheel-instability",
+      "title": "Lateral wheel play, loose axle nut, broken spokes, or failed wheel hub bearings.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-wheel-instability.json"
+    },
+    {
+      "hazard_id": "saf-severe-overheating",
+      "title": "Severe engine overheating, thermal seizure risk, or steam/smoke from engine.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-severe-overheating.json"
+    },
+    {
+      "hazard_id": "saf-major-oil-leakage",
+      "title": "Rapid engine oil loss or oil spraying onto rear tyre, brakes, or hot exhaust.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-major-oil-leakage.json"
+    },
+    {
+      "hazard_id": "saf-electrical-short-circuits",
+      "title": "Electrical short circuit, melted wiring insulation, or repeated main-fuse failure.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "verified",
+      "file": "records/saf-electrical-short-circuits.json"
+    },
+    {
+      "hazard_id": "saf-tyre-damage",
+      "title": "Tyre sidewall bulge, deep cut, exposed cords, or sudden deflation.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-tyre-damage.json"
+    },
+    {
+      "hazard_id": "saf-vehicle-lifting-support",
+      "title": "Crushing or tip-over hazard when lifting or supporting a motorcycle/scooter for inspection.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-vehicle-lifting-support.json"
+    },
+    {
+      "hazard_id": "saf-hot-engine-components",
+      "title": "Severe thermal burn hazard from exhaust headers, catalytic converter, muffler, and cylinder fins.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "verified",
+      "file": "records/saf-hot-engine-components.json"
+    },
+    {
+      "hazard_id": "saf-rotating-parts",
+      "title": "Entanglement and amputation hazard from moving drive chain, sprockets, wheels, and scooter CVT pulleys.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "critical_stop",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-rotating-parts.json"
+    },
+    {
+      "hazard_id": "saf-battery-handling",
+      "title": "Short-circuit arc, acid burn, and hydrogen explosion hazard during 12V battery handling.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "intermediate",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-battery-handling.json"
+    },
+    {
+      "hazard_id": "saf-chemical-exposure",
+      "title": "Skin, eye, and inhalation hazards from petrol, used engine oil, brake fluid, and aerosol cleaners.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "enginium_catalogue",
+      "file": "records/saf-chemical-exposure.json"
+    },
+    {
+      "hazard_id": "saf-roadside-breakdown",
+      "title": "Traffic collision and personal safety hazard during a breakdown on public roads.",
+      "vehicle_types": [
+        "motorcycle",
+        "scooter"
+      ],
+      "safety_classification": "beginner",
+      "verification_status": "verified",
+      "file": "records/saf-roadside-breakdown.json"
+    }
+  ]
+}

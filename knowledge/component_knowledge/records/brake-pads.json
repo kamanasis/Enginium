@@ -1,0 +1,194 @@
+{
+  "component_id": "brake-pads",
+  "component_name": "Brake Pads & Fluid Reservoir",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Hydraulic / Mechanical Braking",
+  "category": "Braking System",
+  "subcategory": "Disc & Hydraulic System",
+  "general_mechanical_explanation": "High-friction sintered/organic pads that press against disc rotor; reservoir holds hydraulic DOT 3/4 fluid on the handlebar.",
+  "operating_principle": "High-friction sintered/organic pads that press against disc rotor; reservoir holds hydraulic DOT 3/4 fluid on the handlebar.",
+  "physical_location": "Front/rear hydraulic brake caliper body",
+  "related_components": [
+    "front-brake-disc",
+    "brake-cable-rod",
+    "rear-brake-disc"
+  ],
+  "common_symptoms": [
+    "Harsh scraping metallic noise when braking, brake lever pulls all the way to handlebar grip, dark muddy fluid in sight glass.",
+    "Spongy front brake lever feel, screeching metal-on-metal noise, brake fluid level dropping in sight window.",
+    "Metallic grinding sound when slowing, sluggish caliper release.",
+    "Squealing on light lever pressure, wheel drag.",
+    "High-pitched squeal under braking."
+  ],
+  "inspection_guidance": [
+    "Check brake fluid sight glass on handlebar master cylinder; fluid should be amber and clear.",
+    "Remove caliper slider retaining pins (often 5mm Allen key or cotter pin)."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Inspect pad wear every 3,000 km; flush and replace brake fluid every 2 years.",
+    "required_tools": [
+      "Brake Cleaner Spray",
+      "5mm Allen Key",
+      "Clean Toothbrush",
+      "Piston Reset Tool / Wood Block"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Brake fluid ruins painted motorcycle body panels instantly on contact. Wash off immediately with soapy water.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Front/rear hydraulic brake caliper body",
+      "common_symptoms": "Harsh scraping metallic noise when braking, brake lever pulls all the way to handlebar grip, dark muddy fluid in sight glass.",
+      "inspection_guidance": [
+        "Check brake fluid sight glass on handlebar master cylinder; fluid should be amber and clear.",
+        "Remove caliper slider retaining pins (often 5mm Allen key or cotter pin)."
+      ],
+      "maintenance_interval_catalogue": "Inspect pad wear every 3,000 km; flush and replace brake fluid every 2 years.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Front/rear hydraulic brake caliper body",
+      "common_symptoms": "Spongy front brake lever feel, screeching metal-on-metal noise, brake fluid level dropping in sight window.",
+      "inspection_guidance": [
+        "Remove the 2x 8mm pad retaining pin caps on ByBre caliper.",
+        "Unscrew the 2x 5mm Allen pad pins and slide them out."
+      ],
+      "maintenance_interval_catalogue": "Inspect pad thickness every 2,500 km (replace if under 1.5 mm); flush DOT 4 fluid every 2 years.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Front/rear hydraulic brake caliper body",
+      "common_symptoms": "Metallic grinding sound when slowing, sluggish caliper release.",
+      "inspection_guidance": [
+        "Look inside the caliper bridge with a torch to inspect remaining pad material.",
+        "Inspect brake hose routing and banjo fittings for seepage."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Front/rear hydraulic brake caliper body",
+      "common_symptoms": "Squealing on light lever pressure, wheel drag.",
+      "inspection_guidance": [
+        "Check remaining pad friction grooves through the caliper opening.",
+        "Keep caliper pistons clean of heavy brake dust."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Front/rear hydraulic brake caliper body",
+      "common_symptoms": "High-pitched squeal under braking.",
+      "inspection_guidance": [
+        "Inspect friction material thickness via the caliper opening.",
+        "Keep caliper pistons clean of heavy brake dust during pad inspection."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "direct",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry",
+    "src-hero-splendor-fi-om-2021"
+  ],
+  "verification_status": "enginium_catalogue"
+}

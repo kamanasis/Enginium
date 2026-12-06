@@ -1,0 +1,222 @@
+{
+  "component_id": "steering-bearings",
+  "component_name": "Steering Head Cone Set Bearings",
+  "applicable_models": [
+    {
+      "vehicle_id": "splendor",
+      "name": "Hero Splendor Plus",
+      "make": "Hero",
+      "model": "Splendor Plus",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "activa",
+      "name": "Honda Activa 6G",
+      "make": "Honda",
+      "model": "Activa 6G",
+      "vehicle_type": "scooter"
+    },
+    {
+      "vehicle_id": "pulsar",
+      "name": "Bajaj Pulsar 150",
+      "make": "Bajaj",
+      "model": "Pulsar 150",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "classic350",
+      "name": "Royal Enfield Classic 350",
+      "make": "Royal Enfield",
+      "model": "Classic 350",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    },
+    {
+      "vehicle_id": "hunter-350",
+      "name": "Royal Enfield Hunter 350",
+      "make": "Royal Enfield",
+      "model": "Hunter 350 (Metro)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "system": "Damping & Steering Geometry",
+  "category": "Suspension & Steering",
+  "subcategory": "Steering Head",
+  "general_mechanical_explanation": "Upper and lower caged ball or tapered roller bearings in the frame headstock allowing smooth pivoting of the front fork and handlebar.",
+  "operating_principle": "Upper and lower caged ball or tapered roller bearings in the frame headstock allowing smooth pivoting of the front fork and handlebar.",
+  "physical_location": "Frame headstock steering stem column",
+  "related_components": [
+    "telescopic-forks",
+    "switchgear-throttle",
+    "wheel-bearings",
+    "front-telescopic-forks"
+  ],
+  "common_symptoms": [
+    "Motorcycle 'wanders' on straight roads requiring constant steering corrections, front-end clunk when hitting front brakes.",
+    "Handlebar feels locked in center or 'notchy' when turning, front-end metallic clunk when braking.",
+    "Handlebar resisting micro-turns or 'locking' in straight-ahead notch, loud shuddering click under hard front braking.",
+    "Clunk under front braking, bike resisting gentle lean transitions around straight-ahead.",
+    "Headstock knock when pulling front brake, weave at highway speeds.",
+    "Knock under front braking, stiff center point in steering."
+  ],
+  "inspection_guidance": [
+    "Prop up front of motorcycle so front wheel is completely off the ground.",
+    "Grab lower fork sliders and rock forward and backward; feel for any knocking free play in the headstock."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Clean, inspect and repack with waterproof grease every 10,000 km.",
+    "required_tools": [
+      "Steering Stem Spanner Wrench",
+      "30mm Stem Nut Socket",
+      "Waterproof Wheel Bearing Grease",
+      "Bearing Race Drift"
+    ],
+    "maintenance_level": "Experienced mechanical"
+  },
+  "safety_considerations": "Do not over-tighten the steering stem adjuster nut; over-tightening binds steering and causes violent high-speed weave.",
+  "safety_classification": "professional",
+  "vehicle_specific_facts": {
+    "splendor": {
+      "vehicle_name": "Hero Splendor Plus",
+      "physical_location": "Frame headstock steering stem column",
+      "common_symptoms": "Motorcycle 'wanders' on straight roads requiring constant steering corrections, front-end clunk when hitting front brakes.",
+      "inspection_guidance": [
+        "Prop up front of motorcycle so front wheel is completely off the ground.",
+        "Grab lower fork sliders and rock forward and backward; feel for any knocking free play in the headstock."
+      ],
+      "maintenance_interval_catalogue": "Clean, inspect and repack with waterproof grease every 10,000 km.",
+      "maintenance_level": "Experienced mechanical",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "activa": {
+      "vehicle_name": "Honda Activa 6G",
+      "physical_location": "Frame headstock steering stem column",
+      "common_symptoms": "Handlebar feels locked in center or 'notchy' when turning, front-end metallic clunk when braking.",
+      "inspection_guidance": [
+        "Remove front handlebar cowl and headlight assembly.",
+        "Remove front wheel and front fork legs."
+      ],
+      "maintenance_interval_catalogue": "Inspect steering free play every 4,000 km; repack with lithium grease every 12,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "pulsar": {
+      "vehicle_name": "Bajaj Pulsar 150",
+      "physical_location": "Frame headstock steering stem column",
+      "common_symptoms": "Handlebar resisting micro-turns or 'locking' in straight-ahead notch, loud shuddering click under hard front braking.",
+      "inspection_guidance": [
+        "Jack bike up with front wheel off ground.",
+        "Remove handlebars, headlamp assembly, front wheel, and fork legs."
+      ],
+      "maintenance_interval_catalogue": "Inspect steering free play every 5,000 km; repack with lithium grease every 15,000 km.",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "classic350": {
+      "vehicle_name": "Royal Enfield Classic 350",
+      "physical_location": "Frame headstock steering stem column",
+      "common_symptoms": "Clunk under front braking, bike resisting gentle lean transitions around straight-ahead.",
+      "inspection_guidance": [
+        "Raise front wheel clear of ground and sweep bars gently from lock to lock feeling for a center detent.",
+        "Hold front brake and rock forks fore/aft to feel for headstock knock."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Frame headstock steering stem column",
+      "common_symptoms": "Headstock knock when pulling front brake, weave at highway speeds.",
+      "inspection_guidance": [
+        "Check steering sweep lock-to-lock with front wheel unloaded for smooth resistance without center notches."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    },
+    "hunter-350": {
+      "vehicle_name": "Royal Enfield Hunter 350",
+      "physical_location": "Frame headstock steering stem column",
+      "common_symptoms": "Knock under front braking, stiff center point in steering.",
+      "inspection_guidance": [
+        "Check steering sweep smoothness with front wheel lifted clear of ground."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Qualified technician",
+      "mesh_support": "assembly",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "splendor": {
+      "catalogue_specs": {
+        "Model Reference": "97.2cc, Air-cooled, Single Cylinder",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "activa": {
+      "catalogue_specs": {
+        "Model Reference": "109.5cc, Fan-cooled, 4-stroke, ESP Engine",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "pulsar": {
+      "catalogue_specs": {
+        "Model Reference": "149.5cc, DTS-i Twin Spark, Air-cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "classic350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, J-Series Single Cylinder, Air-Oil Cooled",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    },
+    "hunter-350": {
+      "catalogue_specs": {
+        "Model Reference": "349cc, Single Cylinder, 4-Stroke, Air-Oil Cooled J-Series",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema",
+    "src-enginium-3d-parts-registry"
+  ],
+  "verification_status": "enginium_catalogue"
+}

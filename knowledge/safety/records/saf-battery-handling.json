@@ -1,0 +1,27 @@
+{
+  "hazard_id": "saf-battery-handling",
+  "hazard_description": "Short-circuit arc, acid burn, and hydrogen explosion hazard during 12V battery handling.",
+  "observable_warning_signs": [
+    "Swollen battery casing",
+    "Rotten-egg sulfur smell",
+    "Corroded terminals"
+  ],
+  "immediate_safe_actions": [
+    "Work in ventilated area away from sparks; disconnect negative (-) terminal first and reconnect last."
+  ],
+  "actions_to_avoid": [
+    "Do NOT lay metal tools across both battery terminals.",
+    "Do NOT pry open sealed AGM/MF battery vents."
+  ],
+  "riding_unsafe": false,
+  "professional_assistance_requirements": "Safe battery recycling and charging-system test if battery is swollen or hot.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

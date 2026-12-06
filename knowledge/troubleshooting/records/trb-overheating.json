@@ -1,0 +1,65 @@
+{
+  "record_id": "trb-overheating",
+  "problem_title": "Excessive engine heat or thermal warning",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "related_systems": [
+    "Thermal Management & Lubrication",
+    "Powertrain & Valvetrain"
+  ],
+  "related_components": [
+    "engine-oil",
+    "oil-filter",
+    "oil-cooler",
+    "cooling-fan",
+    "cylinder-block"
+  ],
+  "observable_symptoms": [
+    "Extreme radiating heat",
+    "Pinging/knocking under load",
+    "Loss of power after traffic idling",
+    "High-temperature warning or burning oil smell"
+  ],
+  "possible_causes": [
+    "Critically low or degraded engine oil",
+    "Blocked cooling fins or oil-cooler airflow",
+    "Damaged scooter cooling fan/shroud",
+    "Lean air-fuel mixture"
+  ],
+  "cause_explanations": {
+    "engine-oil": "Engine oil provides critical cooling and lubrication in air- and oil-cooled engines.",
+    "cooling-fan": "Scooters rely on forced-air fan shrouds because the engine is enclosed under bodywork."
+  },
+  "follow_up_questions": [
+    "When was engine oil level last checked?",
+    "Is there any smoke, steam, or burning smell?"
+  ],
+  "safe_initial_checks": [
+    "Pull over safely and let engine cool completely (30+ minutes) before touching anything.",
+    "Check engine oil level via sight glass/dipstick once cool."
+  ],
+  "recommended_actions": [
+    "Do not continue riding if overheating persists or smoke appears.",
+    "Have oil cooler, fan shroud, or fueling inspected by a mechanic."
+  ],
+  "required_tools": [
+    "Clean cloth (for dipstick check after cooling)"
+  ],
+  "professional_service_conditions": "Persistent overheating, engine knocking, or oil starvation.",
+  "safety_classification": "professional",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

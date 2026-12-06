@@ -1,0 +1,48 @@
+{
+  "procedure_id": "mnt-cooling-inspection",
+  "title": "Air/Oil/Fan Cooling System Visual Inspection",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "applicable_vehicle_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350",
+    "activa"
+  ],
+  "purpose": "Keep cylinder fins, oil-cooler cores, and scooter cooling shrouds clear of mud and debris.",
+  "required_tools": [
+    "Soft nylon brush",
+    "Torch"
+  ],
+  "required_materials": [
+    "Water/mild cleaner (only when engine is cold)"
+  ],
+  "difficulty_level": "Owner visual inspection",
+  "safety_precautions": [
+    "Engine MUST be cold before touching cooling fins, oil cooler, or washing.",
+    "Never aim high-pressure washers directly at oil-cooler fins or electrical connectors."
+  ],
+  "preparation": [
+    "Park in shade and allow 30+ minutes for engine to cool completely."
+  ],
+  "step_by_step_procedure": [
+    "Inspect cylinder head fins (air-cooled bikes) for packed mud or leaves.",
+    "On oil-cooled models (e.g., GT 650), check oil-cooler fins and hose unions for bends or seepage.",
+    "On scooters (Activa 6G), ensure right-side cooling fan intake grille is unobstructed."
+  ],
+  "common_mistakes": [
+    "Pressure-washing delicate oil-cooler fins flat.",
+    "Blocking scooter cooling-shroud intake with aftermarket covers."
+  ],
+  "professional_service_conditions": "Oil-cooler line leaks or damaged cooling fan.",
+  "safety_classification": "beginner",
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

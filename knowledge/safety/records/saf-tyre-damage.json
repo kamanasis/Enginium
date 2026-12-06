@@ -1,0 +1,26 @@
+{
+  "hazard_id": "saf-tyre-damage",
+  "hazard_description": "Tyre sidewall bulge, deep cut, exposed cords, or sudden deflation.",
+  "observable_warning_signs": [
+    "Sidewall bubble/bulge",
+    "Exposed fabric/steel cords",
+    "Rapid pressure loss"
+  ],
+  "immediate_safe_actions": [
+    "Do not ride; arrange tyre replacement or safe roadside repair."
+  ],
+  "actions_to_avoid": [
+    "Do NOT ride on a flat tyre or sidewall-damaged tyre (blowout risk)."
+  ],
+  "riding_unsafe": true,
+  "professional_assistance_requirements": "Tyre shop replacement; sidewall damage cannot be safely plugged.",
+  "applicable_vehicle_types": [
+    "motorcycle",
+    "scooter"
+  ],
+  "safety_classification": "critical_stop",
+  "source_references": [
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}

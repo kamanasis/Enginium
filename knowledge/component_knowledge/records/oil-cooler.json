@@ -1,0 +1,73 @@
+{
+  "component_id": "oil-cooler",
+  "component_name": "Front-Mounted External Oil Cooler & Lines",
+  "applicable_models": [
+    {
+      "vehicle_id": "continental-gt-650",
+      "name": "Royal Enfield Continental GT 650",
+      "make": "Royal Enfield",
+      "model": "Continental GT 650 (Twin)",
+      "vehicle_type": "motorcycle"
+    }
+  ],
+  "vehicle_types": [
+    "motorcycle"
+  ],
+  "system": "Thermal Management & Lubrication",
+  "category": "Cooling & Lubrication",
+  "subcategory": "Thermal Cooling",
+  "general_mechanical_explanation": "Radiates combustion heat from the 10W-50 synthetic oil circuit through a frame-mounted aluminum cooler matrix.",
+  "operating_principle": "Radiates combustion heat from the 10W-50 synthetic oil circuit through a frame-mounted aluminum cooler matrix.",
+  "physical_location": "Front downtube frame ahead of cylinder head",
+  "related_components": [
+    "engine-oil",
+    "cylinder-block"
+  ],
+  "common_symptoms": [
+    "Excessive heat soak in city traffic, oil droplets beneath front downtubes."
+  ],
+  "inspection_guidance": [
+    "Inspect cooler fins for mud/insects and gently wash with mild soap and soft brush when cold.",
+    "Check braided/rubber oil cooler hose fittings for seepage."
+  ],
+  "maintenance_requirements": {
+    "service_interval": "Unavailable — verify against Royal Enfield owner's manual",
+    "required_tools": [
+      "Soft Brush",
+      "Clean Cloth"
+    ],
+    "maintenance_level": "Basic maintenance"
+  },
+  "safety_considerations": "Never straighten bent cooler fins with metal screwdrivers and avoid high-pressure washers directly on delicate aluminum fins.",
+  "safety_classification": "beginner",
+  "vehicle_specific_facts": {
+    "continental-gt-650": {
+      "vehicle_name": "Royal Enfield Continental GT 650",
+      "physical_location": "Front downtube frame ahead of cylinder head",
+      "common_symptoms": "Excessive heat soak in city traffic, oil droplets beneath front downtubes.",
+      "inspection_guidance": [
+        "Inspect cooler fins for mud/insects and gently wash with mild soap and soft brush when cold.",
+        "Check braided/rubber oil cooler hose fittings for seepage."
+      ],
+      "maintenance_interval_catalogue": "Unavailable — verify against Royal Enfield owner's manual",
+      "maintenance_level": "Basic maintenance",
+      "mesh_support": "none",
+      "provenance": "enginium_catalogue"
+    }
+  },
+  "manufacturer_specific_specifications": {
+    "continental-gt-650": {
+      "catalogue_specs": {
+        "Model Reference": "648cc, Parallel-Twin, 4-Stroke, SOHC, Air/Oil-Cooled, 270° Crank",
+        "Factory Tolerances": "Unavailable — verify against official manufacturer service manual"
+      },
+      "oem_verified_specs": null,
+      "oem_verification_note": "Unavailable — verify exact factory tolerances and part numbers against official manufacturer service manual."
+    }
+  },
+  "source_references": [
+    "src-enginium-vehicles-catalogue",
+    "src-enginium-catalogue-schema"
+  ],
+  "verification_status": "enginium_catalogue"
+}

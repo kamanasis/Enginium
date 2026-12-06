@@ -1,0 +1,61 @@
+{
+  "record_id": "trb-motorcycle-transmission",
+  "problem_title": "Clutch slip, stiff lever, or difficult gear shifting",
+  "applicable_vehicle_types": [
+    "motorcycle"
+  ],
+  "applicable_models": [
+    "splendor",
+    "pulsar",
+    "classic350",
+    "continental-gt-650",
+    "hunter-350"
+  ],
+  "related_systems": [
+    "Clutch & Final Drivetrain"
+  ],
+  "related_components": [
+    "clutch-cable",
+    "clutch-assembly",
+    "gearbox",
+    "chain"
+  ],
+  "observable_symptoms": [
+    "Clutch lever stiff or zero free play",
+    "RPM rises without matching road speed",
+    "Hard to find neutral or gears clunk"
+  ],
+  "possible_causes": [
+    "Frayed or misadjusted clutch cable",
+    "Worn clutch friction plates or weak springs",
+    "Incorrect engine oil grade",
+    "Internal gearbox selector wear"
+  ],
+  "cause_explanations": {
+    "clutch-cable": "Lack of free play prevents full engagement (slip) or full release (hard shifting).",
+    "clutch-assembly": "Worn friction plates slip under torque."
+  },
+  "follow_up_questions": [
+    "Is the clutch lever unusually stiff or lacking free play?",
+    "Do revs flare up without acceleration?",
+    "Does it jump out of gear?"
+  ],
+  "safe_initial_checks": [
+    "With engine OFF and bike in neutral on center stand, check lever free play visually and inspect cable for fraying."
+  ],
+  "recommended_actions": [
+    "Replace frayed clutch cables immediately.",
+    "Have worn clutch plates or gearbox issues serviced at a workshop."
+  ],
+  "required_tools": [
+    "Torch",
+    "10mm/12mm wrenches (cable free-play check)"
+  ],
+  "professional_service_conditions": "Internal clutch plate replacement or gearbox selector/fork repair.",
+  "safety_classification": "intermediate",
+  "source_references": [
+    "src-enginium-diagnosis-rules",
+    "src-enginium-vehicles-catalogue"
+  ],
+  "verification_status": "enginium_catalogue"
+}
