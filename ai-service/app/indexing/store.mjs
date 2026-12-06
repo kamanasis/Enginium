@@ -26,32 +26,49 @@ export class PersistentIndexStore {
   async buildAndSave({ chunks, embedder, chunkingConfig = DEFAULT_CONFIG.chunking, knowledgeSnapshot = 'phase-13' }) {
     fs.mkdirSync(this.storageRoot, { recursive: true });
     const vectors = await embedder.embedDocuments(chunks.map((c) => c.content));
+    const expectedDim = embedder.dimensions;
 
-    const vectorRecords = chunks.map((chunk, i) => ({
-      chunk_id: chunk.chunk_id,
-      vector: vectors[i],
-      metadata: {
+    const vectorRecords = chunks.map((chunk, i) => {
+      const vec = vectors[i];
+      if (!Array.isArray(vec) || vec.length !== expectedDim) {
+        throw new Error(`Vector validation failed for ${chunk.chunk_id}: expected ${expectedDim} dims, got ${vec?.length}`);
+      }
+      let normSq = 0;
+      for (let j = 0; j < vec.length; j += 1) {
+        if (!Number.isFinite(vec[j])) {
+          throw new Error(`Vector validation failed for ${chunk.chunk_id}: non-finite value at ${j}`);
+        }
+        normSq += vec[j] * vec[j];
+      }
+      if (normSq <= 0) {
+        throw new Error(`Vector validation failed for ${chunk.chunk_id}: zero-norm vector`);
+      }
+      return {
         chunk_id: chunk.chunk_id,
-        document_id: chunk.document_id,
-        record_id: chunk.record_id,
-        file_path: chunk.file_path,
-        source_ids: chunk.source_ids,
-        title: chunk.title,
-        doc_kind: chunk.doc_kind,
-        section_title: chunk.section_title,
-        vehicle_types: chunk.vehicle_types,
-        manufacturer: chunk.manufacturer,
-        vehicle_models: chunk.vehicle_models,
-        vehicle_generation: chunk.vehicle_generation,
-        applicable_model_years: chunk.applicable_model_years,
-        system: chunk.system,
-        components: chunk.components,
-        verification_status: chunk.verification_status,
-        safety_classification: chunk.safety_classification,
-        page_or_section: chunk.page_or_section,
-      },
-      content: chunk.content,
-    }));
+        vector: vec,
+        metadata: {
+          chunk_id: chunk.chunk_id,
+          document_id: chunk.document_id,
+          record_id: chunk.record_id,
+          file_path: chunk.file_path,
+          source_ids: chunk.source_ids,
+          title: chunk.title,
+          doc_kind: chunk.doc_kind,
+          section_title: chunk.section_title,
+          vehicle_types: chunk.vehicle_types,
+          manufacturer: chunk.manufacturer,
+          vehicle_models: chunk.vehicle_models,
+          vehicle_generation: chunk.vehicle_generation,
+          applicable_model_years: chunk.applicable_model_years,
+          system: chunk.system,
+          components: chunk.components,
+          verification_status: chunk.verification_status,
+          safety_classification: chunk.safety_classification,
+          page_or_section: chunk.page_or_section,
+        },
+        content: chunk.content,
+      };
+    });
 
     // Build BM25 statistics
     const docFreq = {};
@@ -94,11 +111,49 @@ export class PersistentIndexStore {
       validation_status: 'valid',
     };
 
-    fs.writeFileSync(this.vectorPath, `${JSON.stringify({ records: vectorRecords })}\n`, 'utf8');
-    fs.writeFileSync(this.bm25Path, `${JSON.stringify({ avgDocLength, docFreq, docs: bm25Docs })}\n`, 'utf8');
-    fs.writeFileSync(this.manifestPath, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+    // Back up existing active index before replacing (enables safe rollback)
+    if (fs.existsSync(this.manifestPath) && fs.existsSync(this.vectorPath) && fs.existsSync(this.bm25Path)) {
+      try {
+        const prevManifest = JSON.parse(fs.readFileSync(this.manifestPath, 'utf8'));
+        const prevSlug = String(prevManifest?.embedding?.model || 'previous').replace(/[^a-z0-9_-]/gi, '_');
+        const backupDir = path.join(this.storageRoot, 'backups', prevSlug);
+        if (!fs.existsSync(backupDir)) {
+          fs.mkdirSync(backupDir, { recursive: true });
+          fs.copyFileSync(this.vectorPath, path.join(backupDir, 'vector_index.json'));
+          fs.copyFileSync(this.bm25Path, path.join(backupDir, 'bm25_index.json'));
+          fs.copyFileSync(this.manifestPath, path.join(backupDir, 'index_manifest.json'));
+        }
+      } catch {
+        // Non-fatal if backup snapshot cannot be written
+      }
+    }
+
+    // Write to staging files first, then atomically promote
+    const tmpVec = `${this.vectorPath}.tmp`;
+    const tmpBm25 = `${this.bm25Path}.tmp`;
+    const tmpMan = `${this.manifestPath}.tmp`;
+    fs.writeFileSync(tmpVec, `${JSON.stringify({ records: vectorRecords })}\n`, 'utf8');
+    fs.writeFileSync(tmpBm25, `${JSON.stringify({ avgDocLength, docFreq, docs: bm25Docs })}\n`, 'utf8');
+    fs.writeFileSync(tmpMan, `${JSON.stringify(manifest, null, 2)}\n`, 'utf8');
+    fs.renameSync(tmpVec, this.vectorPath);
+    fs.renameSync(tmpBm25, this.bm25Path);
+    fs.renameSync(tmpMan, this.manifestPath);
 
     return manifest;
+  }
+
+  rollback(backupSlug = 'enginium-tech-ngram-384') {
+    const backupDir = path.join(this.storageRoot, 'backups', backupSlug);
+    const bVec = path.join(backupDir, 'vector_index.json');
+    const bBm25 = path.join(backupDir, 'bm25_index.json');
+    const bMan = path.join(backupDir, 'index_manifest.json');
+    if (!fs.existsSync(bVec) || !fs.existsSync(bBm25) || !fs.existsSync(bMan)) {
+      throw new Error(`Rollback backup "${backupSlug}" not found in ${backupDir}`);
+    }
+    fs.copyFileSync(bVec, this.vectorPath);
+    fs.copyFileSync(bBm25, this.bm25Path);
+    fs.copyFileSync(bMan, this.manifestPath);
+    return JSON.parse(fs.readFileSync(this.manifestPath, 'utf8'));
   }
 
   load(expectedEmbedder = null) {

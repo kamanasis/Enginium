@@ -177,6 +177,119 @@ export class MockEmbeddingProvider extends EmbeddingProvider {
   }
 }
 
+/**
+ * Local ONNX neural bi-encoder provider using @huggingface/transformers.
+ * Default: Xenova/bge-small-en-v1.5 (384-d, MIT license, q8 quantized).
+ * Loads model once per instance and validates every output vector.
+ */
+export class NeuralEmbeddingProvider extends EmbeddingProvider {
+  constructor(config = DEFAULT_CONFIG.embedding) {
+    const modelName = config.modelName || 'Xenova/bge-small-en-v1.5';
+    const isMiniLm = modelName.toLowerCase().includes('minilm');
+    super({
+      providerName: 'neural',
+      modelName,
+      modelVersion: config.modelVersion || 'onnx-q8',
+      dimensions: config.dimensions || 384,
+      batchSize: config.batchSize || 16,
+      maxRetries: 1,
+    });
+    this.dtype = config.dtype || 'q8';
+    this.pooling = config.pooling || (isMiniLm ? 'mean' : 'cls');
+    this.normalize = config.normalize !== false;
+    this.queryPrefix = config.queryPrefix !== undefined
+      ? config.queryPrefix
+      : (isMiniLm ? '' : 'Represent this sentence for searching relevant passages: ');
+    this._extractorPromise = null;
+  }
+
+  async _getExtractor() {
+    if (!this._extractorPromise) {
+      this._extractorPromise = (async () => {
+        try {
+          const { pipeline } = await import('@huggingface/transformers');
+          return await pipeline('feature-extraction', this.modelName, { dtype: this.dtype });
+        } catch (err) {
+          this._extractorPromise = null;
+          throw new Error(`Failed to initialize neural embedding model "${this.modelName}": ${err.message}`);
+        }
+      })();
+    }
+    return this._extractorPromise;
+  }
+
+  _validateVector(vec) {
+    if (!Array.isArray(vec) || vec.length !== this.dimensions) {
+      throw new Error(`Invalid embedding vector length: expected ${this.dimensions}, got ${vec?.length}`);
+    }
+    let sumSq = 0;
+    for (let i = 0; i < vec.length; i += 1) {
+      if (!Number.isFinite(vec[i])) {
+        throw new Error(`Invalid non-finite value in embedding vector at index ${i}`);
+      }
+      sumSq += vec[i] * vec[i];
+    }
+    if (sumSq <= 0) {
+      throw new Error('Zero-norm embedding vector generated');
+    }
+    return vec;
+  }
+
+  async embedOne(text) {
+    const extractor = await this._getExtractor();
+    const out = await extractor(text, { pooling: this.pooling, normalize: this.normalize });
+    return this._validateVector(Array.from(out.data));
+  }
+
+  async embedQuery(query) {
+    if (typeof query !== 'string' || !query.trim()) {
+      throw new Error('Query must be a non-empty string');
+    }
+    const prefixed = this.queryPrefix ? `${this.queryPrefix}${query}` : query;
+    return this._withRetry(() => this.embedOne(prefixed));
+  }
+
+  async embedDocuments(texts) {
+    if (!Array.isArray(texts)) throw new Error('texts must be an array');
+    const extractor = await this._getExtractor();
+    const vectors = [];
+    for (let i = 0; i < texts.length; i += this.batchSize) {
+      const batch = texts.slice(i, i + this.batchSize);
+      const out = await this._withRetry(() =>
+        extractor(batch, { pooling: this.pooling, normalize: this.normalize }),
+      );
+      for (let r = 0; r < batch.length; r += 1) {
+        const slice = Array.from(out.data.slice(r * this.dimensions, (r + 1) * this.dimensions));
+        vectors.push(this._validateVector(slice));
+      }
+    }
+    return vectors;
+  }
+
+  getMetadata() {
+    return {
+      ...super.getMetadata(),
+      pooling: this.pooling,
+      normalize: this.normalize,
+      query_prefix: Boolean(this.queryPrefix),
+    };
+  }
+}
+
+export function createEmbeddingProvider(env = process.env) {
+  const providerType = (env.ENGINIUM_EMBEDDING_PROVIDER || DEFAULT_CONFIG.embedding.provider || 'neural').toLowerCase();
+  if (providerType === 'ngram' || providerType === 'local-technical-ngram-v1') {
+    return new LocalTechnicalEmbedder(DEFAULT_CONFIG.ngramEmbedding);
+  }
+  if (providerType === 'neural' || providerType === 'transformers') {
+    return new NeuralEmbeddingProvider({
+      ...DEFAULT_CONFIG.embedding,
+      modelName: env.ENGINIUM_EMBEDDING_MODEL || DEFAULT_CONFIG.embedding.modelName,
+    });
+  }
+  throw new Error(`Unsupported ENGINIUM_EMBEDDING_PROVIDER: "${providerType}". Expected "neural" or "ngram".`);
+}
+
 export function cosineSimilarity(a, b) {
   if (!a || !b || a.length !== b.length) return 0;
   let dot = 0;

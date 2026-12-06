@@ -3,7 +3,7 @@ import path from 'node:path';
 import { DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../app/config/settings.mjs';
 import { ingestKnowledgeBase } from '../app/ingestion/ingest.mjs';
 import { chunkDocuments } from '../app/chunking/chunker.mjs';
-import { LocalTechnicalEmbedder } from '../app/embeddings/provider.mjs';
+import { LocalTechnicalEmbedder, createEmbeddingProvider } from '../app/embeddings/provider.mjs';
 import { PersistentIndexStore } from '../app/indexing/store.mjs';
 
 // 1. Run Phase 13 validation gate first
@@ -26,7 +26,7 @@ if (ingestion.rejectedRecords.length > 0) {
 const chunks = chunkDocuments(ingestion.documents, DEFAULT_CONFIG.chunking);
 
 // 4. Generate embeddings & persist vector + BM25 indexes
-const embedder = new LocalTechnicalEmbedder(DEFAULT_CONFIG.embedding);
+const embedder = createEmbeddingProvider(process.env);
 const store = new PersistentIndexStore(STORAGE_ROOT);
 const manifest = await store.buildAndSave({
   chunks,

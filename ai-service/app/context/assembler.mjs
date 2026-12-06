@@ -84,8 +84,11 @@ export async function retrieveEvidencePackage({
   });
 
   const top = reranked[0];
+  const semanticThreshold = embedder?.providerName === 'local-technical-ngram-v1'
+    ? 0.35
+    : (config.minSemanticOnlyScore ?? 0.62);
   const hasRealMatch = Boolean(top)
-    && (top.keyword_score >= 1.5 || top.semantic_score >= 0.35)
+    && (top.keyword_score >= 1.5 || top.semantic_score >= semanticThreshold)
     && top.rerank_score >= config.minEvidenceScore;
 
   if (!hasRealMatch) {

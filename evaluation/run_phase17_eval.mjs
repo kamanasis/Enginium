@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { vehiclesData } from '../frontend/src/data/vehicles.js';
 import { DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../ai-service/app/config/settings.mjs';
 import { ingestKnowledgeBase } from '../ai-service/app/ingestion/ingest.mjs';
-import { LocalTechnicalEmbedder } from '../ai-service/app/embeddings/provider.mjs';
+import { createEmbeddingProvider } from '../ai-service/app/embeddings/provider.mjs';
 import { PersistentIndexStore } from '../ai-service/app/indexing/store.mjs';
 import { retrieveEvidencePackage } from '../ai-service/app/context/assembler.mjs';
 import { LLMProvider, OfflineGroundedFallbackProvider } from '../ai-service/app/llm/provider.mjs';
@@ -16,7 +16,7 @@ import { runAgentTurn } from '../ai-service/app/agent/orchestrator.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const timestamp = new Date().toISOString();
 
-const embedder = new LocalTechnicalEmbedder(DEFAULT_CONFIG.embedding);
+const embedder = createEmbeddingProvider(process.env);
 const store = new PersistentIndexStore(STORAGE_ROOT);
 const indexData = store.load(embedder);
 const sourceReg = JSON.parse(fs.readFileSync(path.join(KNOWLEDGE_ROOT, 'source_metadata', 'source_registry.json'), 'utf8'));

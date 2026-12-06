@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { AI_SERVICE_ROOT, DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../app/config/settings.mjs';
-import { LocalTechnicalEmbedder } from '../app/embeddings/provider.mjs';
+import { createEmbeddingProvider } from '../app/embeddings/provider.mjs';
 import { PersistentIndexStore } from '../app/indexing/store.mjs';
 import { retrieveEvidencePackage } from '../app/context/assembler.mjs';
 
@@ -10,7 +10,7 @@ const expectedMap = JSON.parse(fs.readFileSync(path.join(AI_SERVICE_ROOT, 'evalu
 const sourceReg = JSON.parse(fs.readFileSync(path.join(KNOWLEDGE_ROOT, 'source_metadata', 'source_registry.json'), 'utf8'));
 const sourceRegistryMap = new Map(sourceReg.sources.map((s) => [s.source_id, s]));
 
-const embedder = new LocalTechnicalEmbedder(DEFAULT_CONFIG.embedding);
+const embedder = createEmbeddingProvider(process.env);
 const store = new PersistentIndexStore(STORAGE_ROOT);
 const indexData = store.load(embedder);
 

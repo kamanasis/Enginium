@@ -51,5 +51,24 @@ export function rerankCandidates({ query, candidates, topK = 5 }) {
   });
 
   reranked.sort((a, b) => b.rerank_score - a.rerank_score || a.chunk_id.localeCompare(b.chunk_id));
-  return reranked.slice(0, topK);
+
+  // Deduplicate by document_id first so top-K covers distinct relevant documents
+  // before filling any remaining slots with secondary chunks.
+  const selected = [];
+  const seenDocs = new Set();
+  const overflow = [];
+  for (const item of reranked) {
+    const docId = item.record?.metadata?.document_id;
+    if (docId && !seenDocs.has(docId)) {
+      seenDocs.add(docId);
+      selected.push(item);
+    } else {
+      overflow.push(item);
+    }
+    if (selected.length >= topK) break;
+  }
+  while (selected.length < topK && overflow.length > 0) {
+    selected.push(overflow.shift());
+  }
+  return selected.slice(0, topK);
 }

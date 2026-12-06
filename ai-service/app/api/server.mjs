@@ -4,7 +4,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../config/settings.mjs';
 import { validateRuntimeConfig } from '../config/validateEnv.mjs';
-import { LocalTechnicalEmbedder } from '../embeddings/provider.mjs';
+import { createEmbeddingProvider } from '../embeddings/provider.mjs';
 import { PersistentIndexStore } from '../indexing/store.mjs';
 import { OpenAICompatibleProvider, OfflineGroundedFallbackProvider } from '../llm/provider.mjs';
 import { askAIMechanic, ConversationMemory } from '../llm/pipeline.mjs';
@@ -192,7 +192,7 @@ if (import.meta.url === `file://${process.argv[1]?.replace(/\\/g, '/')}`) {
     console.error('Startup configuration validation failed:', envCheck.errors);
     process.exit(1);
   }
-  const embedder = new LocalTechnicalEmbedder(DEFAULT_CONFIG.embedding);
+  const embedder = createEmbeddingProvider(process.env);
   const indexData = new PersistentIndexStore(STORAGE_ROOT).load(embedder);
   const sourceReg = JSON.parse(fs.readFileSync(path.join(KNOWLEDGE_ROOT, 'source_metadata', 'source_registry.json'), 'utf8'));
   const sourceRegistryMap = new Map(sourceReg.sources.map((s) => [s.source_id, s]));

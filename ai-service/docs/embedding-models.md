@@ -1,6 +1,9 @@
-# Embedding Models (`app/embeddings/provider.mjs`)
+# Embedding Models (`ai-service/app/embeddings/provider.mjs`)
 
-- **Abstraction:** `EmbeddingProvider` defines `embedQuery`, `embedDocuments`, batching (`batchSize = 32`), dimension checks, and retry handling.
-- **Selected Default (`enginium-tech-ngram-384`):** A deterministic, offline, 384-dimensional L2-normalized feature-hashed embedder combining word tokens, bigrams, character trigrams, and motorcycle/scooter domain synonyms (`CVT`, `variator`, `EFI`, `spongy`, `rattle`, etc.).
-- **Why Selected:** Zero external API keys, zero network data transfer (full privacy), instant local CPU inference (< 15 ms/query), and zero licensing restrictions.
-- **Future Upgrade Path:** In Phase 15+ on GPU/Python or ONNX Runtime, swap in `BAAI/bge-small-en-v1.5` or `all-MiniLM-L6-v2` (both 384-d, MIT/Apache-2.0) and run `npm run build-index` (model-mismatch check in `PersistentIndexStore.load()` enforces rebuilds).
+- **Abstraction:** `EmbeddingProvider` defines `embedQuery`, `embedDocuments`, batching (`batchSize = 16`), dimension validation, and retry handling.
+- **Active Default (`neural` — `Xenova/bge-small-en-v1.5`):**
+  - **Runtime:** `@huggingface/transformers` (ONNX `q8` quantized, CPU inference, zero external API calls after initial cache download).
+  - **Config:** `384` dimensions, `cls` pooling, L2-normalized, BGE query prefix (`"Represent this sentence for searching relevant passages: "`), MIT license.
+  - **Performance (15.27 GB RAM, 12-core CPU):** Warm load `529.7 ms`, 390-chunk index build `20.37 s`, sequential RAG P95 `13.20 ms`, process RSS `202.73 MB`.
+- **Preserved Fallback (`ngram` — `enginium-tech-ngram-384`):**
+  - Set `ENGINIUM_EMBEDDING_PROVIDER=ngram` to use the deterministic local n-gram embedder; rollback index via `store.rollback('enginium-tech-ngram-384')`.

@@ -3,7 +3,12 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { LocalTechnicalEmbedder, MockEmbeddingProvider } from '../app/embeddings/provider.mjs';
+import {
+  LocalTechnicalEmbedder,
+  MockEmbeddingProvider,
+  NeuralEmbeddingProvider,
+  createEmbeddingProvider,
+} from '../app/embeddings/provider.mjs';
 import { PersistentIndexStore } from '../app/indexing/store.mjs';
 import { chunkDocuments } from '../app/chunking/chunker.mjs';
 import { ingestKnowledgeBase } from '../app/ingestion/ingest.mjs';
@@ -51,7 +56,29 @@ test('7 & 8. Persistent index creation, rebuilding, model-mismatch check, and st
     // Rebuild restores full count
     const manifest2 = await store.buildAndSave({ chunks, embedder, knowledgeSnapshot: 'test-rebuild' });
     assert.equal(manifest2.chunk_count, chunks.length);
+
+    // Backup + rollback verification
+    const ngramEmbedder = new LocalTechnicalEmbedder();
+    await store.buildAndSave({ chunks, embedder: ngramEmbedder, knowledgeSnapshot: 'test-ngram' });
+    const rolledBack = store.rollback('mock-v1');
+    assert.equal(rolledBack.embedding.model, 'mock-v1');
   } finally {
     fs.rmSync(tmpStoreDir, { recursive: true, force: true });
   }
+});
+
+test('Neural provider configuration, invalid input, and model-loading failure handling', async () => {
+  const ngram = createEmbeddingProvider({ ENGINIUM_EMBEDDING_PROVIDER: 'ngram' });
+  assert.equal(ngram.modelName, 'enginium-tech-ngram-384');
+
+  const neural = createEmbeddingProvider({ ENGINIUM_EMBEDDING_PROVIDER: 'neural' });
+  assert.equal(neural.modelName, 'Xenova/bge-small-en-v1.5');
+  assert.equal(neural.dimensions, 384);
+
+  assert.throws(() => createEmbeddingProvider({ ENGINIUM_EMBEDDING_PROVIDER: 'unknown-xyz' }), /Unsupported ENGINIUM_EMBEDDING_PROVIDER/);
+
+  await assert.rejects(() => neural.embedQuery('   '), /non-empty string/);
+
+  const badModel = new NeuralEmbeddingProvider({ modelName: 'nonexistent-org/nonexistent-model-xyz-999', dimensions: 384 });
+  await assert.rejects(() => badModel.embedOne('test'), /Failed to initialize neural embedding model/);
 });

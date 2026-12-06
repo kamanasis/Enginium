@@ -1,14 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { STORAGE_ROOT, DEFAULT_CONFIG } from '../app/config/settings.mjs';
-import { LocalTechnicalEmbedder } from '../app/embeddings/provider.mjs';
+import { createEmbeddingProvider } from '../app/embeddings/provider.mjs';
 import { PersistentIndexStore } from '../app/indexing/store.mjs';
 import { keywordRetrieve } from '../app/retrieval/keyword.mjs';
 import { semanticRetrieve } from '../app/retrieval/semantic.mjs';
 import { hybridRetrieve } from '../app/retrieval/hybrid.mjs';
 import { evaluateRecordCompatibility } from '../app/metadata/filter.mjs';
 
-const embedder = new LocalTechnicalEmbedder(DEFAULT_CONFIG.embedding);
+const embedder = createEmbeddingProvider(process.env);
 const store = new PersistentIndexStore(STORAGE_ROOT);
 const indexData = store.load(embedder);
 
