@@ -80,9 +80,16 @@ export class LLMProvider {
       signal,
     );
     let parsed;
+    const rawText = String(res.text || '').trim();
+    if (!rawText) {
+      throw new ProviderError('Model returned an empty response.', {
+        code: 'EMPTY_OUTPUT',
+        statusCode: 502,
+        retryable: true,
+      });
+    }
     try {
-      const cleaned = String(res.text || '')
-        .trim()
+      const cleaned = rawText
         .replace(/^```json\s*/i, '')
         .replace(/```$/i, '')
         .trim();
@@ -184,8 +191,9 @@ export class OpenAICompatibleProvider extends LLMProvider {
     });
 
     if (!resp.ok) {
+      const isAuth = resp.status === 401 || resp.status === 403;
       throw new ProviderError(`HTTP ${resp.status}`, {
-        code: resp.status === 429 ? 'RATE_LIMITED' : resp.status === 401 ? 'AUTH_ERROR' : 'PROVIDER_UNAVAILABLE',
+        code: resp.status === 429 ? 'RATE_LIMITED' : isAuth ? 'AUTH_ERROR' : 'PROVIDER_UNAVAILABLE',
         statusCode: resp.status,
         retryable: resp.status === 429 || resp.status >= 500,
       });
@@ -290,7 +298,7 @@ export function createLLMProvider(env = process.env) {
       modelName: env.ENGINIUM_LLM_MODEL || 'gpt-4o-mini',
       baseUrl: env.ENGINIUM_LLM_BASE_URL || 'https://api.openai.com/v1',
       apiKey: env.ENGINIUM_LLM_API_KEY || env.OPENAI_API_KEY || '',
-      timeoutMs: Number(env.ENGINIUM_LLM_TIMEOUT_MS || 15000),
+      timeoutMs: Number(env.ENGINIUM_LLM_TIMEOUT_MS || env.ENGINIUM_LLM_TIMEOUT || 15000),
       maxRetries: Number(env.ENGINIUM_LLM_MAX_RETRIES ?? 1),
       maxOutputTokens: Number(env.ENGINIUM_LLM_MAX_OUTPUT_TOKENS || 700),
       temperature: Number(env.ENGINIUM_LLM_TEMPERATURE ?? 0.2),

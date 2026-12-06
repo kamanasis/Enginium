@@ -76,6 +76,8 @@ export async function askAIMechanic({
       uncertainty: { is_insufficient_evidence: false, explanation: null },
       metadata: {
         reason: domainCheck.reason,
+        response_mode: 'domain_refusal',
+        is_offline_fallback: false,
         latency_ms: Number((performance.now() - startMs).toFixed(2)),
         usage: { prompt_tokens: 0, completion_tokens: 0, total_tokens: 0 },
       },
@@ -109,6 +111,8 @@ export async function askAIMechanic({
       uncertainty: { is_insufficient_evidence: false, explanation: null },
       metadata: {
         stop_rule_id: rule.id,
+        response_mode: 'safety_stop',
+        is_offline_fallback: false,
         latency_ms: Number((performance.now() - startMs).toFixed(2)),
         usage: { prompt_tokens: 0, completion_tokens: 0, total_tokens: 0 },
       },
@@ -150,6 +154,8 @@ export async function askAIMechanic({
       },
       metadata: {
         retrieval_status: evidencePackage.retrieval_status,
+        response_mode: 'abstention',
+        is_offline_fallback: false,
         latency_ms: Number((performance.now() - startMs).toFixed(2)),
         usage: { prompt_tokens: 0, completion_tokens: 0, total_tokens: 0 },
       },
@@ -182,6 +188,8 @@ export async function askAIMechanic({
       metadata: {
         retrieval_status: evidencePackage.retrieval_status,
         evidence_support_status: supportGate.support_status,
+        response_mode: 'abstention',
+        is_offline_fallback: false,
         latency_ms: Number((performance.now() - startMs).toFixed(2)),
         usage: { prompt_tokens: 0, completion_tokens: 0, total_tokens: 0 },
       },
@@ -224,6 +232,8 @@ export async function askAIMechanic({
       uncertainty: { is_insufficient_evidence: true, explanation: norm.code },
       metadata: {
         error_code: norm.code,
+        response_mode: 'provider_failure',
+        is_offline_fallback: false,
         prompt_version: promptVersion,
         latency_ms: Number((performance.now() - startMs).toFixed(2)),
         usage: { prompt_tokens: 0, completion_tokens: 0, total_tokens: 0 },
@@ -262,11 +272,14 @@ export async function askAIMechanic({
     memory.appendTurn(question, safeResponse.summary);
   }
 
+  const isOffline = llmResult?.model?.provider === 'offline-grounded-test-provider';
   return {
     ...safeResponse,
     metadata: {
       prompt_version: promptVersion,
       model: llmResult.model,
+      response_mode: isOffline ? 'offline_fallback' : 'live_llm',
+      is_offline_fallback: isOffline,
       retrieval_status: evidencePackage.retrieval_status,
       evidence_support_status: supportGate.support_status,
       evidence_count: evidencePackage.evidence.length,

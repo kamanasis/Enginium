@@ -304,3 +304,103 @@ test('LLM-11: HTTP API server rejects unsupported vehicle_id with 400', async ()
     server.close();
   }
 });
+
+test('LLM-12: OpenAICompatibleProvider request shape, token usage, EMPTY_OUTPUT, and response_mode distinction (mocked fetch)', async () => {
+  const origFetch = globalThis.fetch;
+  let capturedUrl = null;
+  let capturedHeaders = null;
+  let capturedBody = null;
+
+  try {
+    globalThis.fetch = async (url, opts) => {
+      capturedUrl = url;
+      capturedHeaders = opts.headers;
+      capturedBody = JSON.parse(opts.body);
+      const userMsg = capturedBody.messages[capturedBody.messages.length - 1].content;
+      const evMatch = userMsg.match(/<evidence_context>\n([\s\S]*?)\n<\/evidence_context>/);
+      const ev = evMatch ? JSON.parse(evMatch[1]) : [];
+      const first = ev[0];
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          choices: [{
+            message: {
+              content: JSON.stringify({
+                status: 'success',
+                answer_type: 'component_explanation',
+                direct_answer: 'The spark plug ignites the air-fuel mixture.',
+                summary: 'Grounded spark plug explanation.',
+                possible_causes: [],
+                follow_up_questions: [],
+                safe_checks: ['Allow engine to cool before touching.'],
+                recommended_actions: ['Inspect electrode gap.'],
+                safety_warnings: [],
+                professional_help_required: false,
+                sources: first ? [{ source_id: first.source_id, document_id: first.document_id, chunk_id: first.chunk_id, title: first.title, location: first.location }] : [],
+                uncertainty: { is_insufficient_evidence: false, explanation: null },
+              }),
+            },
+          }],
+          usage: { prompt_tokens: 120, completion_tokens: 45, total_tokens: 165 },
+        }),
+      };
+    };
+
+    const provider = new OpenAICompatibleProvider({
+      modelName: 'gpt-4o-mini',
+      baseUrl: 'https://api.openai.com/v1',
+      apiKey: 'sk-mock-test-key-123456',
+      maxRetries: 0,
+    });
+    const liveRes = await askAIMechanic({
+      question: 'What is a spark plug on Hero Splendor Plus?',
+      vehicleContext: { vehicle_id: 'splendor', vehicle_type: 'motorcycle' },
+      embedder,
+      indexData,
+      llmProvider: provider,
+      sourceRegistryMap,
+    });
+
+    assert.equal(capturedUrl, 'https://api.openai.com/v1/chat/completions');
+    assert.equal(capturedHeaders.Authorization, 'Bearer sk-mock-test-key-123456');
+    assert.equal(capturedBody.model, 'gpt-4o-mini');
+    assert.deepEqual(capturedBody.response_format, { type: 'json_object' });
+    assert.equal(liveRes.status, 'success');
+    assert.equal(liveRes.metadata.response_mode, 'live_llm');
+    assert.equal(liveRes.metadata.is_offline_fallback, false);
+    assert.equal(liveRes.metadata.usage.total_tokens, 165);
+
+    // Offline fallback distinction
+    const offlineRes = await askAIMechanic({
+      question: 'What is a spark plug on Hero Splendor Plus?',
+      vehicleContext: { vehicle_id: 'splendor', vehicle_type: 'motorcycle' },
+      embedder,
+      indexData,
+      llmProvider: offlineLlm,
+      sourceRegistryMap,
+    });
+    assert.equal(offlineRes.metadata.response_mode, 'offline_fallback');
+    assert.equal(offlineRes.metadata.is_offline_fallback, true);
+
+    // Empty output error handling
+    globalThis.fetch = async () => ({
+      ok: true,
+      status: 200,
+      json: async () => ({ choices: [{ message: { content: '   ' } }] }),
+    });
+    const emptyRes = await askAIMechanic({
+      question: 'What is a spark plug on Hero Splendor Plus?',
+      vehicleContext: { vehicle_id: 'splendor', vehicle_type: 'motorcycle' },
+      embedder,
+      indexData,
+      llmProvider: provider,
+      sourceRegistryMap,
+    });
+    assert.equal(emptyRes.status, 'error');
+    assert.equal(emptyRes.metadata.error_code, 'EMPTY_OUTPUT');
+    assert.equal(emptyRes.metadata.response_mode, 'provider_failure');
+  } finally {
+    globalThis.fetch = origFetch;
+  }
+});

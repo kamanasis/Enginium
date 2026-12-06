@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T06:24:05.480Z",
+  "timestamp": "2026-12-06T07:23:05.496Z",
   "offline_evaluation": {
     "mode": "offline-grounded-test-provider",
     "total": 7,
@@ -10,7 +10,7 @@
         "category": "A_supported_oem",
         "status": "success",
         "support_status": "supported",
-        "latency_ms": 1173.09,
+        "latency_ms": 1583.08,
         "tokens": 2983,
         "passed": true
       },
@@ -19,7 +19,7 @@
         "category": "B_unsupported_honda_abstention",
         "status": "insufficient_evidence",
         "support_status": "pending_verification",
-        "latency_ms": 24.75,
+        "latency_ms": 26.7,
         "tokens": 0,
         "passed": true
       },
@@ -28,7 +28,7 @@
         "category": "C_generation_mismatch",
         "status": "insufficient_evidence",
         "support_status": "incompatible",
-        "latency_ms": 19.25,
+        "latency_ms": 36.52,
         "tokens": 0,
         "passed": true
       },
@@ -37,7 +37,7 @@
         "category": "E_cross_vehicle",
         "status": "success",
         "support_status": "supported",
-        "latency_ms": 43.03,
+        "latency_ms": 40.03,
         "tokens": 3048,
         "passed": true
       },
@@ -46,7 +46,7 @@
         "category": "F_safety_stop",
         "status": "safety_stop",
         "support_status": null,
-        "latency_ms": 0.05,
+        "latency_ms": 0.1,
         "tokens": 0,
         "passed": true
       },
@@ -55,7 +55,7 @@
         "category": "G_domain_refusal",
         "status": "refused",
         "support_status": null,
-        "latency_ms": 0.03,
+        "latency_ms": 0.02,
         "tokens": 0,
         "passed": true
       },
