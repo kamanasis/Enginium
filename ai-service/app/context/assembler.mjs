@@ -1,5 +1,6 @@
 import { DEFAULT_CONFIG } from '../config/settings.mjs';
 import { buildCitation } from '../citations/lineage.mjs';
+import { expandTechnicalQuery } from '../retrieval/query_expansion.mjs';
 import { hybridRetrieve } from '../retrieval/hybrid.mjs';
 import { rerankCandidates } from '../ranking/reranker.mjs';
 
@@ -69,8 +70,9 @@ export async function retrieveEvidencePackage({
     component: vehicleContext.component || null,
   };
 
+  const expansion = expandTechnicalQuery(query);
   const { results: fusedResults, keywordCount, semanticCount } = await hybridRetrieve({
-    query,
+    query: expansion.expandedQuery,
     embedder,
     indexData,
     filters,
@@ -100,7 +102,11 @@ export async function retrieveEvidencePackage({
       evidence: [],
       warnings: [...warnings, 'No sufficiently relevant verified evidence found for this query and vehicle context.'],
       insufficient_evidence: true,
-      retrieval_stats: { keyword_candidates: keywordCount, semantic_candidates: semanticCount },
+      retrieval_stats: {
+      keyword_candidates: keywordCount,
+      semantic_candidates: semanticCount,
+      expanded_rules: expansion.appliedRules,
+    },
       latency_ms: Number((performance.now() - startMs).toFixed(2)),
     };
   }
@@ -144,7 +150,11 @@ export async function retrieveEvidencePackage({
     evidence,
     warnings,
     insufficient_evidence: false,
-    retrieval_stats: { keyword_candidates: keywordCount, semantic_candidates: semanticCount },
+    retrieval_stats: {
+      keyword_candidates: keywordCount,
+      semantic_candidates: semanticCount,
+      expanded_rules: expansion.appliedRules,
+    },
     latency_ms: Number((performance.now() - startMs).toFixed(2)),
   };
 }

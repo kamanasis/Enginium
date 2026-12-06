@@ -33,9 +33,9 @@ export const DEFAULT_CONFIG = {
     batchSize: 32,
   },
   retrieval: {
-    keywordTopK: 15,
-    semanticTopK: 15,
-    hybridTopK: 15,
+    keywordTopK: 25,
+    semanticTopK: 25,
+    hybridTopK: 25,
     finalTopK: 5,
     rrfK: 60,
     keywordWeight: 0.45,

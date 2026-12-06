@@ -58,7 +58,7 @@ test('7 & 8. Persistent index creation, rebuilding, model-mismatch check, and st
     assert.equal(manifest2.chunk_count, chunks.length);
 
     // Backup + rollback verification
-    const ngramEmbedder = new LocalTechnicalEmbedder();
+    const ngramEmbedder = createEmbeddingProvider({ ENGINIUM_EMBEDDING_PROVIDER: 'ngram' });
     await store.buildAndSave({ chunks, embedder: ngramEmbedder, knowledgeSnapshot: 'test-ngram' });
     const rolledBack = store.rollback('mock-v1');
     assert.equal(rolledBack.embedding.model, 'mock-v1');
@@ -81,4 +81,28 @@ test('Neural provider configuration, invalid input, and model-loading failure ha
 
   const badModel = new NeuralEmbeddingProvider({ modelName: 'nonexistent-org/nonexistent-model-xyz-999', dimensions: 384 });
   await assert.rejects(() => badModel.embedOne('test'), /Failed to initialize neural embedding model/);
+});
+
+test('PersistentIndexStore.load rejects provider mismatch even when dimensions match (384 == 384)', async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'enginium-provider-mismatch-'));
+  try {
+    const tmpStore = new PersistentIndexStore(tmpDir);
+    const ing = ingestKnowledgeBase(KNOWLEDGE_ROOT);
+    const chunks = chunkDocuments(ing.documents.slice(0, 1));
+    const ngramEmbedder = createEmbeddingProvider({ ENGINIUM_EMBEDDING_PROVIDER: 'ngram' });
+    await tmpStore.buildAndSave({
+      chunks,
+      embedder: ngramEmbedder,
+      knowledgeSnapshot: 'test-mismatch',
+    });
+
+    const neuralEmbedder = createEmbeddingProvider({ ENGINIUM_EMBEDDING_PROVIDER: 'neural' });
+    assert.equal(ngramEmbedder.dimensions, neuralEmbedder.dimensions);
+    assert.throws(
+      () => tmpStore.load(neuralEmbedder),
+      /Embedding model mismatch/,
+    );
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 });

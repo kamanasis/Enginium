@@ -131,7 +131,7 @@ export class EmbeddingProvider {
  * sending user data to external third-party embedding APIs.
  */
 export class LocalTechnicalEmbedder extends EmbeddingProvider {
-  constructor(config = DEFAULT_CONFIG.embedding) {
+  constructor(config = DEFAULT_CONFIG.ngramEmbedding) {
     super({
       providerName: config.provider,
       modelName: config.modelName,

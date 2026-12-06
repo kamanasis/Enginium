@@ -163,9 +163,14 @@ export class PersistentIndexStore {
     const manifest = JSON.parse(fs.readFileSync(this.manifestPath, 'utf8'));
     if (expectedEmbedder) {
       const meta = expectedEmbedder.getMetadata();
-      if (manifest.embedding.model !== meta.model || manifest.embedding.dimensions !== meta.dimensions) {
+      if (
+        manifest.embedding.provider !== meta.provider
+        || manifest.embedding.model !== meta.model
+        || manifest.embedding.dimensions !== meta.dimensions
+        || (meta.pooling && manifest.embedding.pooling && manifest.embedding.pooling !== meta.pooling)
+      ) {
         throw new Error(
-          `Embedding model mismatch (index=${manifest.embedding.model}/${manifest.embedding.dimensions}, active=${meta.model}/${meta.dimensions}). Rebuild index.`,
+          `Embedding model mismatch (index=${manifest.embedding.provider}:${manifest.embedding.model}/${manifest.embedding.dimensions}, active=${meta.provider}:${meta.model}/${meta.dimensions}). Rebuild index or switch provider.`,
         );
       }
     }

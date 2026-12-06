@@ -12,15 +12,15 @@
   "total_questions": 13,
   "evidence_questions": 11,
   "metrics": {
-    "recall_at_5": 0.7167,
-    "precision_at_5": 0.4727,
-    "mrr": 0.8636,
-    "ndcg_at_5": 0.6987,
+    "recall_at_5": 0.803,
+    "precision_at_5": 0.5455,
+    "mrr": 0.9545,
+    "ndcg_at_5": 0.8262,
     "vehicle_compatibility_accuracy": 1,
     "behavior_match_rate": 1,
     "citation_traceability_rate": 1,
-    "avg_latency_ms": 91.81,
-    "max_latency_ms": 1012.41
+    "avg_latency_ms": 101.23,
+    "max_latency_ms": 1139.41
   },
   "per_query_results": [
     {
@@ -31,17 +31,17 @@
       "behavior_matched": true,
       "retrieved_doc_ids": [
         "comp-starter-motor",
-        "comp-crankshaft",
+        "comp-spark-plug",
         "comp-battery",
-        "comp-stator-magneto",
-        "comp-spark-plug"
+        "cat-splendor",
+        "comp-stator-magneto"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 0.75,
       "precision_at_5": 0.6,
       "mrr": 1,
-      "ndcg_at_5": 0.7366,
-      "latency_ms": 1012.41
+      "ndcg_at_5": 0.8319,
+      "latency_ms": 1139.41
     },
     {
       "id": "q02",
@@ -51,17 +51,17 @@
       "behavior_matched": true,
       "retrieved_doc_ids": [
         "trb-scooter-cvt",
-        "trb-braking-issues",
+        "comp-variator-rollers",
         "comp-centrifugal-clutch",
         "trb-unusual-sounds-vibration",
-        "trb-electrical-lighting"
+        "comp-v-belt"
       ],
       "leaked_excluded_ids": [],
-      "recall_at_5": 0.4,
-      "precision_at_5": 0.4,
+      "recall_at_5": 0.8,
+      "precision_at_5": 0.8,
       "mrr": 1,
-      "ndcg_at_5": 0.5087,
-      "latency_ms": 44.37
+      "ndcg_at_5": 0.8539,
+      "latency_ms": 35.64
     },
     {
       "id": "q03",
@@ -72,16 +72,16 @@
       "retrieved_doc_ids": [
         "cat-splendor",
         "comp-engine-oil",
-        "comp-piston-rings",
-        "comp-cylinder-block",
-        "comp-clutch-assembly"
+        "comp-clutch-assembly",
+        "comp-spark-plug",
+        "comp-crankshaft"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 0.6667,
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 0.7654,
-      "latency_ms": 17.02
+      "latency_ms": 16.23
     },
     {
       "id": "q04",
@@ -90,18 +90,18 @@
       "actual_behavior": "evidence_found",
       "behavior_matched": true,
       "retrieved_doc_ids": [
-        "comp-stands-footpegs",
+        "trb-engine-performance-misfire",
+        "comp-air-filter",
         "comp-spark-plug",
-        "comp-instrument-cluster",
-        "comp-rear-wheel",
-        "comp-switchgear-throttle"
+        "comp-ignition-coil",
+        "comp-stator-magneto"
       ],
       "leaked_excluded_ids": [],
-      "recall_at_5": 0.25,
-      "precision_at_5": 0.2,
-      "mrr": 0.5,
-      "ndcg_at_5": 0.2463,
-      "latency_ms": 15.19
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
+      "mrr": 1,
+      "ndcg_at_5": 1,
+      "latency_ms": 15.87
     },
     {
       "id": "q05",
@@ -111,17 +111,17 @@
       "behavior_matched": true,
       "retrieved_doc_ids": [
         "trb-motorcycle-transmission",
-        "comp-crankshaft",
         "comp-gearbox",
+        "comp-clutch-cable",
         "comp-clutch-assembly",
-        "comp-clutch-cable"
+        "comp-crankshaft"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 1,
       "precision_at_5": 0.8,
       "mrr": 1,
-      "ndcg_at_5": 0.9047,
-      "latency_ms": 12.06
+      "ndcg_at_5": 1,
+      "latency_ms": 14.38
     },
     {
       "id": "q06",
@@ -133,15 +133,15 @@
         "comp-headlight-assembly",
         "trb-electrical-lighting",
         "comp-catalytic-converter",
-        "comp-regulator-rectifier",
-        "comp-spark-plug"
+        "comp-spark-plug",
+        "comp-throttle-body"
       ],
       "leaked_excluded_ids": [],
-      "recall_at_5": 0.4,
-      "precision_at_5": 0.4,
+      "recall_at_5": 0.2,
+      "precision_at_5": 0.2,
       "mrr": 0.5,
-      "ndcg_at_5": 0.3601,
-      "latency_ms": 16.48
+      "ndcg_at_5": 0.214,
+      "latency_ms": 14.31
     },
     {
       "id": "q07",
@@ -154,14 +154,14 @@
         "comp-front-brake-disc",
         "comp-brake-pads",
         "comp-rear-brake-disc",
-        "comp-front-tyre"
+        "trb-unusual-sounds-vibration"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 0.75,
       "precision_at_5": 0.6,
       "mrr": 1,
       "ndcg_at_5": 0.8319,
-      "latency_ms": 15.5
+      "latency_ms": 16.28
     },
     {
       "id": "q08",
@@ -170,18 +170,18 @@
       "actual_behavior": "evidence_found",
       "behavior_matched": true,
       "retrieved_doc_ids": [
-        "comp-chain",
         "mnt-drive-chain",
+        "comp-chain",
         "trb-unusual-sounds-vibration",
         "saf-rotating-parts",
-        "comp-clutch-assembly"
+        "trb-motorcycle-transmission"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 1,
       "precision_at_5": 0.6,
       "mrr": 1,
       "ndcg_at_5": 0.9675,
-      "latency_ms": 11.8
+      "latency_ms": 12.17
     },
     {
       "id": "q09",
@@ -190,18 +190,18 @@
       "actual_behavior": "evidence_found",
       "behavior_matched": true,
       "retrieved_doc_ids": [
-        "comp-spark-plug",
         "mnt-spark-plug",
-        "comp-cylinder-block",
+        "comp-spark-plug",
         "trb-starting-problems",
-        "trb-engine-performance-misfire"
+        "trb-engine-performance-misfire",
+        "mnt-engine-oil"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 1,
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 1,
-      "latency_ms": 14.61
+      "latency_ms": 14.95
     },
     {
       "id": "q10",
@@ -210,18 +210,18 @@
       "actual_behavior": "evidence_found",
       "behavior_matched": true,
       "retrieved_doc_ids": [
+        "trb-fuel-delivery",
         "comp-fuel-tank",
         "saf-fuel-leaks",
-        "trb-fuel-delivery",
-        "comp-exhaust-muffler",
-        "comp-oxygen-sensor"
+        "trb-oil-coolant-leakage",
+        "comp-exhaust-muffler"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 1,
       "precision_at_5": 0.4,
-      "mrr": 0.5,
-      "ndcg_at_5": 0.6934,
-      "latency_ms": 11.78
+      "mrr": 1,
+      "ndcg_at_5": 0.9197,
+      "latency_ms": 12.56
     },
     {
       "id": "q11",
@@ -231,17 +231,17 @@
       "behavior_matched": true,
       "retrieved_doc_ids": [
         "trb-overheating",
-        "comp-engine-oil",
-        "trb-engine-performance-misfire",
+        "comp-cooling-fan",
         "saf-severe-overheating",
-        "comp-cooling-fan"
+        "comp-engine-oil",
+        "comp-oil-cooler"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 0.6667,
       "precision_at_5": 0.4,
       "mrr": 1,
-      "ndcg_at_5": 0.6714,
-      "latency_ms": 10.9
+      "ndcg_at_5": 0.7039,
+      "latency_ms": 12.49
     },
     {
       "id": "q12",
@@ -255,7 +255,7 @@
       "precision_at_5": null,
       "mrr": null,
       "ndcg_at_5": null,
-      "latency_ms": 0.03
+      "latency_ms": 0.06
     },
     {
       "id": "q13",
@@ -269,7 +269,7 @@
       "precision_at_5": null,
       "mrr": null,
       "ndcg_at_5": null,
-      "latency_ms": 11.44
+      "latency_ms": 11.61
     }
   ]
 }
