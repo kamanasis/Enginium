@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -6,6 +7,11 @@ export const AI_SERVICE_ROOT = path.resolve(__dirname, '../..');
 export const REPO_ROOT = path.resolve(AI_SERVICE_ROOT, '..');
 export const KNOWLEDGE_ROOT = path.join(REPO_ROOT, 'knowledge');
 export const STORAGE_ROOT = path.join(AI_SERVICE_ROOT, 'storage');
+
+const ENV_FILE_PATH = path.join(AI_SERVICE_ROOT, '.env');
+if (fs.existsSync(ENV_FILE_PATH) && typeof process.loadEnvFile === 'function') {
+  process.loadEnvFile(ENV_FILE_PATH);
+}
 
 export const DEFAULT_CONFIG = {
   indexVersion: '1.0.0',
