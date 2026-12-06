@@ -62,14 +62,14 @@ export class LLMProvider {
 
   async generateResponse({ messages, signal, maxOutputTokens }) {
     return this._executeWithRetry(
-      () => this._callProvider({ messages, jsonMode: false, signal, maxOutputTokens: maxOutputTokens || this.maxOutputTokens }),
+      (innerSignal) => this._callProvider({ messages, jsonMode: false, signal: innerSignal, maxOutputTokens: maxOutputTokens || this.maxOutputTokens }),
       signal,
     );
   }
 
   async generateStructuredResponse({ messages, signal, maxOutputTokens }) {
     const res = await this._executeWithRetry(
-      () => this._callProvider({ messages, jsonMode: true, signal, maxOutputTokens: maxOutputTokens || this.maxOutputTokens }),
+      (innerSignal) => this._callProvider({ messages, jsonMode: true, signal: innerSignal, maxOutputTokens: maxOutputTokens || this.maxOutputTokens }),
       signal,
     );
     let parsed;

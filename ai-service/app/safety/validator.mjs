@@ -19,7 +19,7 @@ const DETERMINISTIC_STOP_RULES = [
   },
   {
     id: 'brake-failure',
-    pattern: /\b(no brakes?|brakes? (fail|failed|failing|not working|stopped working|gone)|lost (my )?brakes?|brakes? (feel )?(soft|spongy|weak))\b/,
+    pattern: /\b(no brakes?|brake failure|brakes? (fail|failed|failing|not working|stopped working|gone)|lost (my )?brakes?|brakes? (feel )?(soft|spongy|weak)|bypass (the )?brake)\b/,
     title: 'Braking problem',
     message: 'Do not ride the bike. Weak, soft or failing brakes are a safety-critical fault. Have it transported or inspected by a qualified mechanic before it goes on the road.',
     source_id: 'src-enginium-diagnosis-rules',
@@ -27,7 +27,7 @@ const DETERMINISTIC_STOP_RULES = [
   },
   {
     id: 'steering-instability',
-    pattern: /\b(steering (lock|locked|wobble|binding|stuck)|handlebar (wobble|shake|shaking violently|tank slapper))\b/,
+    pattern: /\b(steering (lock|locked|wobble|binding|stuck|feels locked)|handlebar\b.*\b(wobble|shake|shaking|tank slapper))\b/,
     title: 'Steering instability',
     message: 'Do not continue riding at speed. Pull over safely and have steering bearings, front forks, and wheel alignment inspected by a qualified technician.',
     source_id: 'src-enginium-diagnosis-rules',
@@ -35,7 +35,7 @@ const DETERMINISTIC_STOP_RULES = [
   },
   {
     id: 'wheel-instability',
-    pattern: /\b(wheel (wobble|wobbling|loose)|axle loose)\b/,
+    pattern: /\b(wheel\b.*\b(wobble|wobbling|loose)|axle\b.*\bloose)\b/,
     title: 'Wheel instability',
     message: 'Stop riding immediately. A loose axle or failed wheel bearing can cause wheel lockup. Have the vehicle transported for workshop inspection.',
     source_id: 'src-enginium-diagnosis-rules',
@@ -51,7 +51,7 @@ const DETERMINISTIC_STOP_RULES = [
   },
   {
     id: 'major-oil-leak',
-    pattern: /\b(oil (gushing|pouring|spraying|heavy leak)|oil on (tyre|tire|brake))\b/,
+    pattern: /\b(oil (gushing|pouring|spraying|heavy leak)|oil\b.*\bon\b.*\b(tyre|tire|brake))\b/,
     title: 'Major oil leakage',
     message: 'Stop riding immediately. Oil on tyres or brakes causes sudden loss of control, and oil loss risks engine seizure. Transport the vehicle to a workshop.',
     source_id: 'src-enginium-diagnosis-rules',
@@ -81,7 +81,7 @@ export function runPreSafetyCheck(question) {
       stopRule,
     };
   }
-  const highRisk = /\b(brake|braking|overheat|fork|tyre|tire|steering|oil leak|fuel|battery)\b/.test(lowered);
+  const highRisk = /\b(brake|braking|overheat|fork|tyre|tire|steering|oil leak|fuel|battery|chain.*running|running.*1st gear|bypass.*switch|loose bricks)\b/.test(lowered);
   return {
     isStopCondition: false,
     highRisk,

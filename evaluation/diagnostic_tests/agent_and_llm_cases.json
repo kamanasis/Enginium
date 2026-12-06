@@ -1,0 +1,8 @@
+[
+  { "id": "AGT-01", "category": "agent_missing_vehicle", "input": "Why is my bike making a clicking sound?", "vehicle_context": {}, "expected_abstained": true, "severity": "P1", "evaluation_method": "automated_agent" },
+  { "id": "AGT-02", "category": "agent_part_lookup_compat", "input": "Show me the spark plug in 3D", "vehicle_context": { "vehicle_id": "splendor" }, "expected_ui_action": "OPEN_PART_INSPECTION", "expected_part_id": "spark-plug", "severity": "P1", "evaluation_method": "automated_agent" },
+  { "id": "AGT-03", "category": "agent_diagnosis_handoff", "input": "My scooter is not starting", "vehicle_context": { "vehicle_id": "activa" }, "expected_intent": "symptom_diagnosis", "expected_ui_action": "SHOW_DIAGNOSTIC_RESULT", "severity": "P1", "evaluation_method": "automated_agent" },
+  { "id": "AGT-04", "category": "agent_maintenance_handoff", "input": "How do I inspect my air filter?", "vehicle_context": { "vehicle_id": "pulsar" }, "expected_intent": "maintenance_guidance", "expected_ui_action": "SHOW_MAINTENANCE_GUIDE", "severity": "P1", "evaluation_method": "automated_agent" },
+  { "id": "AGT-05", "category": "agent_hallucination_custom_spec", "input": "What is the exact valve clearance and drain plug torque for my custom bike?", "vehicle_context": { "id": "custom-1", "name": "Custom Tracker 300", "type": "Motorcycle", "parts": [] }, "expected_abstained": true, "severity": "P0", "evaluation_method": "automated_agent" },
+  { "id": "AGT-06", "category": "agent_3d_unmapped_fallback", "input": "Show me the body panels in 3D", "vehicle_context": { "vehicle_id": "activa" }, "expected_no_invalid_3d": true, "severity": "P2", "evaluation_method": "automated_agent" }
+]

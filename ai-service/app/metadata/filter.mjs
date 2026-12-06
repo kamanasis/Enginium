@@ -59,8 +59,9 @@ export function evaluateRecordCompatibility(metadata, filters = {}) {
       return { allowed: false, reason: 'component_filter_mismatch' };
     }
   }
-  if (filters.vehicle_generation && metadata.vehicle_generation && metadata.vehicle_generation !== 'All' && metadata.vehicle_generation !== 'Model-Mapped') {
-    if (!String(metadata.vehicle_generation).toLowerCase().includes(String(filters.vehicle_generation).toLowerCase())) {
+  if (filters.vehicle_generation) {
+    const gen = String(metadata.vehicle_generation || '');
+    if (!gen || gen === 'All' || gen === 'Model-Mapped' || !gen.toLowerCase().includes(String(filters.vehicle_generation).toLowerCase())) {
       return { allowed: false, reason: 'generation_mismatch' };
     }
   }
