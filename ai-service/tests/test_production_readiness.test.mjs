@@ -6,8 +6,10 @@ import { DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../app/config/sett
 import { validateRuntimeConfig } from '../app/config/validateEnv.mjs';
 import { createEmbeddingProvider } from '../app/embeddings/provider.mjs';
 import { PersistentIndexStore } from '../app/indexing/store.mjs';
-import { OfflineGroundedFallbackProvider } from '../app/llm/provider.mjs';
+import { OfflineGroundedFallbackProvider, LLMProvider } from '../app/llm/provider.mjs';
 import { createAiMechanicServer } from '../app/api/server.mjs';
+import { PilotFeedbackStore } from '../app/feedback/store.mjs';
+import os from 'node:os';
 
 const embedder = createEmbeddingProvider(process.env);
 const indexData = new PersistentIndexStore(STORAGE_ROOT).load(embedder);
@@ -83,4 +85,68 @@ test('Prod-2: API server sets security headers, X-Request-Id, rejects >16KB payl
   } finally {
     server.close();
   }
+});
+
+test('Prod-3: Pilot feedback endpoint validates categories, persists pending_human_review, and tracks chat telemetry', async () => {
+  const tmpFeedback = path.join(os.tmpdir(), `enginium-fb-${Date.now()}.jsonl`);
+  const server = createAiMechanicServer({
+    embedder,
+    indexData,
+    llmProvider,
+    sourceRegistryMap,
+    feedbackStore: new PilotFeedbackStore(tmpFeedback),
+  });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  const { port } = server.address();
+  try {
+    const chatRes = await fetch(`http://127.0.0.1:${port}/v1/ai-mechanic/chat`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question: 'What is a spark plug?', vehicleContext: { vehicle_id: 'splendor', vehicle_type: 'motorcycle' } }),
+    }).then((r) => r.json());
+
+    const fbOk = await fetch(`http://127.0.0.1:${port}/v1/ai-mechanic/feedback`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        request_id: chatRes.request_id,
+        category: 'helpful',
+        vehicle_id: 'splendor',
+        response_mode: chatRes.metadata?.response_mode,
+        explanation: 'Clear and accurate.',
+      }),
+    });
+    assert.equal(fbOk.status, 201);
+    const fbBody = await fbOk.json();
+    assert.equal(fbBody.feedback.review_status, 'pending_human_review');
+
+    const fbBad = await fetch(`http://127.0.0.1:${port}/v1/ai-mechanic/feedback`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ request_id: chatRes.request_id, category: 'invalid_cat' }),
+    });
+    assert.equal(fbBad.status, 400);
+
+    const metrics = await fetch(`http://127.0.0.1:${port}/v1/ai-mechanic/metrics`).then((r) => r.json());
+    assert.equal(metrics.metrics.offline_fallback_requests_total, 1);
+    assert.ok(metrics.metrics.total_tokens_total > 0);
+  } finally {
+    server.close();
+    if (fs.existsSync(tmpFeedback)) fs.unlinkSync(tmpFeedback);
+  }
+});
+
+test('Prod-4: LLMProvider retries transient failure with bounded backoff and succeeds on recovery', async () => {
+  let attempts = 0;
+  class RecoveringProvider extends LLMProvider {
+    constructor() { super({ providerName: 'mock-recover', modelName: 'mock', timeoutMs: 2000, maxRetries: 1 }); }
+    async _callProvider() {
+      attempts += 1;
+      if (attempts === 1) throw new Error('HTTP 503 temporary');
+      return { text: '{"ok":true}', usage: { prompt_tokens: 10, completion_tokens: 5, total_tokens: 15 } };
+    }
+  }
+  const res = await new RecoveringProvider().generateStructuredResponse({ messages: [{ role: 'user', content: 'hi' }] });
+  assert.equal(attempts, 2);
+  assert.equal(res.data.ok, true);
 });

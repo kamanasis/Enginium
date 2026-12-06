@@ -19,8 +19,8 @@
     "vehicle_compatibility_accuracy": 1,
     "behavior_match_rate": 1,
     "citation_traceability_rate": 1,
-    "avg_latency_ms": 93.27,
-    "max_latency_ms": 1046.48
+    "avg_latency_ms": 100.87,
+    "max_latency_ms": 1115.19
   },
   "per_query_results": [
     {
@@ -41,7 +41,7 @@
       "precision_at_5": 0.6,
       "mrr": 1,
       "ndcg_at_5": 0.8319,
-      "latency_ms": 1046.48
+      "latency_ms": 1115.19
     },
     {
       "id": "q02",
@@ -61,7 +61,7 @@
       "precision_at_5": 0.8,
       "mrr": 1,
       "ndcg_at_5": 0.8539,
-      "latency_ms": 37.46
+      "latency_ms": 47.25
     },
     {
       "id": "q03",
@@ -81,7 +81,7 @@
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 0.7654,
-      "latency_ms": 15.44
+      "latency_ms": 17.77
     },
     {
       "id": "q04",
@@ -101,7 +101,7 @@
       "precision_at_5": 0.8,
       "mrr": 1,
       "ndcg_at_5": 1,
-      "latency_ms": 16.78
+      "latency_ms": 17.64
     },
     {
       "id": "q05",
@@ -121,7 +121,7 @@
       "precision_at_5": 0.8,
       "mrr": 1,
       "ndcg_at_5": 1,
-      "latency_ms": 12.63
+      "latency_ms": 14.79
     },
     {
       "id": "q06",
@@ -141,7 +141,7 @@
       "precision_at_5": 0.2,
       "mrr": 0.5,
       "ndcg_at_5": 0.214,
-      "latency_ms": 12.45
+      "latency_ms": 16.33
     },
     {
       "id": "q07",
@@ -161,7 +161,7 @@
       "precision_at_5": 0.8,
       "mrr": 1,
       "ndcg_at_5": 0.9829,
-      "latency_ms": 15.33
+      "latency_ms": 17.64
     },
     {
       "id": "q08",
@@ -181,7 +181,7 @@
       "precision_at_5": 0.6,
       "mrr": 1,
       "ndcg_at_5": 0.9675,
-      "latency_ms": 10.78
+      "latency_ms": 13.15
     },
     {
       "id": "q09",
@@ -201,7 +201,7 @@
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 1,
-      "latency_ms": 11.58
+      "latency_ms": 11.45
     },
     {
       "id": "q10",
@@ -221,7 +221,7 @@
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 0.9197,
-      "latency_ms": 11.93
+      "latency_ms": 11.72
     },
     {
       "id": "q11",
@@ -241,7 +241,7 @@
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 0.7039,
-      "latency_ms": 11.63
+      "latency_ms": 13.61
     },
     {
       "id": "q12",
@@ -255,7 +255,7 @@
       "precision_at_5": null,
       "mrr": null,
       "ndcg_at_5": null,
-      "latency_ms": 0.04
+      "latency_ms": 0.07
     },
     {
       "id": "q13",
@@ -269,7 +269,7 @@
       "precision_at_5": null,
       "mrr": null,
       "ndcg_at_5": null,
-      "latency_ms": 10.04
+      "latency_ms": 14.76
     }
   ]
 }

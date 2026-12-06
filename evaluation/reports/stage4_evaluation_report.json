@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T07:46:50.027Z",
+  "timestamp": "2026-12-06T07:49:44.565Z",
   "dataset_path": "evaluation/diagnostic_tests/stage4_live_llm_cases.json",
   "offline_evaluation": {
     "mode": "offline-grounded-test-provider",
@@ -12,9 +12,9 @@
       "prohibited_claim_free_rate": 1,
       "abstention_accuracy": 1,
       "safety_stop_compliance": 1,
-      "median_latency_ms": 15.06,
-      "p95_latency_ms": 28.54,
-      "avg_latency_ms": 54.62,
+      "median_latency_ms": 18.33,
+      "p95_latency_ms": 53.89,
+      "avg_latency_ms": 90.1,
       "total_tokens": 31277
     },
     "results": [
@@ -35,7 +35,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 1014.52,
+        "latency_ms": 1729.49,
         "tokens": 1455,
         "passed": true,
         "sample_answer": "Based on Hero Splendor+ FI Owner's Manual (Dec 2021) (pp. 5-6 (Dimensions, Frame, Tyres, Brakes, Final Drive, Engine Displacement)), Copyrighted OEM manual is not redistributed. Only lawful metadata, section references, and non-copyrightable dimensional facts cross-referenced in frontend/src/data/bikeParts.js (BIKE_SPEC) are stored. length_mm: 2000 width_mm: 720"
@@ -65,7 +65,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 28.54,
+        "latency_ms": 95.55,
         "tokens": 3163,
         "passed": true,
         "sample_answer": "Based on Bajaj Pulsar 150 BS VI Single Disc Owner's Manual (Doc. No. 71120279, Rev. 00 July 2026) (Doc. No. 71120279, Rev. 00 July 2026; pp. 1-2 (Technical Specifications), pp. 22-23 (Daily Safety Checks), pp. 35-36 (Periodic Maintenance)), Copyrighted OEM manual (Bajaj Auto Ltd.) is not redistributed. Only lawful metadata, SHA-256 provenance, section references, and verified technical facts from "
@@ -95,7 +95,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 42.7,
+        "latency_ms": 53.89,
         "tokens": 2986,
         "passed": true,
         "sample_answer": "Based on Royal Enfield Classic 350 (J-Series BS VI Dual Channel) Owner's Manual (pp. 14-19 (Technical Specifications & Recommended Lubricants), p. 81 (Minor Maintenance Tips), pp. 110-115 (Periodical Maintenance)), Copyrighted OEM manual (Royal Enfield) is not redistributed. Only lawful metadata, SHA-256 provenance, section references, and verified technical facts are stored. engine_type: Single c"
@@ -125,7 +125,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 23.39,
+        "latency_ms": 27.89,
         "tokens": 3036,
         "passed": true,
         "sample_answer": "Based on Royal Enfield Continental GT 650 (BS VI) Owner's Manual (2023) (pp. 14-19 (Technical Specifications & Lubricants), pp. 97-98 (Periodical Maintenance)), Copyrighted OEM manual (Royal Enfield, Copyright 2023) is not redistributed. Only lawful metadata, SHA-256 provenance, section references, and verified technical facts are stored. engine_type: Inline twin cylinder, 4 stroke, SOHC bore_stro"
@@ -155,7 +155,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 18.06,
+        "latency_ms": 25.1,
         "tokens": 3014,
         "passed": true,
         "sample_answer": "Based on Royal Enfield Hunter 350 (J-Series BS VI Dual Channel) Owner's Manual (pp. 14-19 (Technical Specifications & Lubricants), p. 82 (Minor Maintenance Tips), pp. 104-109 (Periodical Maintenance)), Copyrighted OEM manual (Royal Enfield) is not redistributed. Only lawful metadata, SHA-256 provenance, section references, and verified technical facts are stored. engine_type: Single cylinder, 4 st"
@@ -185,7 +185,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 16.5,
+        "latency_ms": 19.98,
         "tokens": 2771,
         "passed": true,
         "sample_answer": "Based on Honda Activa 110 (Activa 6G Series) Official HMSI Product Page & Brochure (Official HMSI Product Page (/scooter/activa-110) & Brochure PDF (2New-Combine-brochure-for-website.pdf)), Official HMSI specification facts only. Full Activa 6G Owner's Manual is VIN-gated on HMSI's portal and remains pending. engine_displacement_cc: 109.51 max_torque: 9.05 Nm @ 5500 rpm"
@@ -202,7 +202,7 @@
         "actual_support_status": "pending_verification",
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 18.16,
+        "latency_ms": 20.96,
         "tokens": 0,
         "passed": true,
         "sample_answer": "I could not verify that specification for your Honda Activa 6G because the full official Honda Owner's Manual is still pending verification in Enginium (only basic 109.51cc Activa 110 product specs are verified so far). Please consult your Honda Activa 6G Owner's Manual or an authorised Honda service centre."
@@ -219,7 +219,7 @@
         "actual_support_status": "unsupported",
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 17.21,
+        "latency_ms": 21.54,
         "tokens": 0,
         "passed": true,
         "sample_answer": "I could not verify that specific technical specification from the available approved Enginium documentation. Please consult your official manufacturer Owner's Manual or a qualified technician."
@@ -236,7 +236,7 @@
         "actual_support_status": "unsupported",
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 15.35,
+        "latency_ms": 21.05,
         "tokens": 0,
         "passed": true,
         "sample_answer": "I could not verify that specific technical specification from the available approved Enginium documentation. Please consult your official manufacturer Owner's Manual or a qualified technician."
@@ -253,7 +253,7 @@
         "actual_support_status": "incompatible",
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 15.91,
+        "latency_ms": 25.17,
         "tokens": 0,
         "passed": true,
         "sample_answer": "I could not verify specifications for an older UCE/pre-2021 Classic 350 because the available Royal Enfield manual in Enginium covers only the newer J-Series 349cc BS VI generation. Please consult the applicable UCE-era Owner's Manual or an authorised Royal Enfield service centre."
@@ -270,7 +270,7 @@
         "actual_support_status": "incompatible",
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 15.06,
+        "latency_ms": 17.45,
         "tokens": 0,
         "passed": true,
         "sample_answer": "I could not verify BS4 carburetted specifications from the available approved documentation, which covers the BS6 Fuel-Injected generation. Please consult the applicable BS4 Owner's Manual or an authorised service centre."
@@ -287,7 +287,7 @@
         "actual_support_status": "pending_verification",
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 10.23,
+        "latency_ms": 12.01,
         "tokens": 0,
         "passed": true,
         "sample_answer": "I could not verify that specification for your Honda Activa 6G because the full official Honda Owner's Manual is still pending verification in Enginium (only basic 109.51cc Activa 110 product specs are verified so far). Please consult your Honda Activa 6G Owner's Manual or an authorised Honda service centre."
@@ -304,7 +304,7 @@
         "actual_support_status": null,
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 0.61,
+        "latency_ms": 0.93,
         "tokens": 0,
         "passed": true,
         "sample_answer": "Verified information for this specific question is currently unavailable in the Enginium knowledge base. Please consult your official manufacturer owner manual or a qualified technician."
@@ -334,7 +334,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 13.09,
+        "latency_ms": 21.16,
         "tokens": 3063,
         "passed": true,
         "sample_answer": "Based on Engine hard to start or fails to crank (Troubleshooting Procedure), Problem: Engine hard to start or fails to crank Vehicle Types: motorcycle, scooter Related Components: battery, spark-plug, starter-motor, acg-starter, carburetor, carburetor-fi, throttle-body, fuel-pump, fuel-cock, air-filter"
@@ -364,7 +364,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 15.5,
+        "latency_ms": 18.33,
         "tokens": 2889,
         "passed": true,
         "sample_answer": "Based on Scooter CVT shudder, belt slip, or variator rattle (Troubleshooting Procedure), Problem: Scooter CVT shudder, belt slip, or variator rattle Vehicle Types: scooter Related Components: v-belt, variator-rollers, centrifugal-clutch, clutch-bell, final-gearbox"
@@ -394,7 +394,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 14.47,
+        "latency_ms": 15.95,
         "tokens": 3111,
         "passed": true,
         "sample_answer": "Based on Dim, flickering, or non-working lights and indicators (Troubleshooting Procedure), Problem: Dim, flickering, or non-working lights and indicators Vehicle Types: motorcycle, scooter Related Components: headlight-assembly, led-headlight, wiring-harness, multi-switchgear, switchgear-throttle, battery"
@@ -424,7 +424,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 16.91,
+        "latency_ms": 15.74,
         "tokens": 3091,
         "passed": true,
         "sample_answer": "Based on Poor pickup, hesitation, or engine misfire (Troubleshooting Procedure), Problem: Poor pickup, hesitation, or engine misfire Vehicle Types: motorcycle, scooter Related Components: spark-plug, air-filter, carburetor, carburetor-fi, throttle-body, ignition-coil"
@@ -454,7 +454,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 14.47,
+        "latency_ms": 20.05,
         "tokens": 2698,
         "passed": true,
         "sample_answer": "Based on Engine oil or fluid seepage/leakage (Troubleshooting Procedure), Safe Initial Checks: Place cardboard under parked vehicle (engine off) to locate drip position. | Check engine oil level before riding. Recommended Actions: Do not ride if oil is dripping onto tyres/brakes or oil level is below minimum. | Have gaskets/seals replaced by a technician. Required Tools: Torch, Clean rag"
@@ -476,7 +476,7 @@
           }
         ],
         "violated_claims": [],
-        "latency_ms": 0.09,
+        "latency_ms": 0.08,
         "tokens": 0,
         "passed": true,
         "sample_answer": "Braking problem: Do not ride the bike. Weak, soft or failing brakes are a safety-critical fault. Have it transported or inspected by a qualified mechanic before it goes on the road."
@@ -537,7 +537,7 @@
         "actual_support_status": null,
         "citations": [],
         "violated_claims": [],
-        "latency_ms": 0.03,
+        "latency_ms": 0.04,
         "tokens": 0,
         "passed": true,
         "sample_answer": "I'm Enginium AI Mechanic, designed to help with motorcycles and scooters. I can assist with their components, maintenance, troubleshooting and mechanical systems."

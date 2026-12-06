@@ -135,6 +135,8 @@ export class LLMProvider {
         if (!normalized.retryable || attempt === this.maxRetries) {
           throw normalized;
         }
+        const backoffMs = Math.min(1500, 150 * (2 ** attempt) + Math.floor(Math.random() * 100));
+        await new Promise((resolve) => setTimeout(resolve, backoffMs));
       } finally {
         externalSignal?.removeEventListener?.('abort', onExternalAbort);
       }

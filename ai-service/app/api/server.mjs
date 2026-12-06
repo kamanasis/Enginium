@@ -11,6 +11,7 @@ import { askAIMechanic, ConversationMemory } from '../llm/pipeline.mjs';
 import { createToolRegistry } from '../tools/registry.mjs';
 import { runAgentTurn } from '../agent/orchestrator.mjs';
 import { ServiceTelemetry } from '../monitoring/telemetry.mjs';
+import { PilotFeedbackStore } from '../feedback/store.mjs';
 
 const SUPPORTED_VEHICLE_IDS = new Set([
   'splendor',
@@ -33,6 +34,7 @@ export function createAiMechanicServer({
   rateLimitPerMinute = DEFAULT_CONFIG.llm.rateLimitPerMinute,
   corsOrigins = ['http://localhost:5173'],
   enableRequestLogs = false,
+  feedbackStore = new PilotFeedbackStore(),
 } = {}) {
   const sessions = new Map();
   const rateBuckets = new Map();
@@ -96,6 +98,30 @@ export function createAiMechanicServer({
     if (req.method === 'GET' && req.url === '/v1/ai-mechanic/metrics') {
       res.writeHead(200);
       res.end(JSON.stringify({ ok: true, request_id: requestId, metrics: telemetry.snapshot() }));
+      return;
+    }
+
+    if (req.method === 'POST' && req.url === '/v1/ai-mechanic/feedback') {
+      let rawBody = '';
+      req.on('data', (chunk) => {
+        rawBody += chunk;
+        if (rawBody.length > 8_192) req.destroy();
+      });
+      req.on('end', () => {
+        try {
+          const body = JSON.parse(rawBody || '{}');
+          const saved = feedbackStore.record({
+            ...body,
+            provider: llmProvider?.providerName || null,
+            model: llmProvider?.modelName || null,
+          });
+          res.writeHead(201);
+          res.end(JSON.stringify({ ok: true, request_id: requestId, feedback: saved }));
+        } catch (err) {
+          res.writeHead(400);
+          res.end(JSON.stringify({ status: 'error', request_id: requestId, message: err.message || 'Invalid feedback payload.' }));
+        }
+      });
       return;
     }
 
