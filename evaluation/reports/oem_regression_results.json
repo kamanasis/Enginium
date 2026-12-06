@@ -1,0 +1,417 @@
+{
+  "total_cases": 18,
+  "scored_cases": 17,
+  "recall_at_5": 0.7157,
+  "precision_at_5": 0.3176,
+  "precision_at_r": 0.598,
+  "mrr": 0.9706,
+  "ndcg_at_5": 0.7431,
+  "vehicle_compatibility_accuracy": 1,
+  "behavior_match_rate": 0.9444,
+  "citation_traceability_rate": 1,
+  "fact_support_rate": 1,
+  "unapproved_source_retrievals": 0,
+  "cross_vehicle_contamination_failures": 0,
+  "avg_latency_ms": 110.85,
+  "max_latency_ms": 1667.9,
+  "contamination_probes": [
+    {
+      "id": "CONTAM-01",
+      "vehicle_id": "classic350",
+      "leaked": [],
+      "passed": true
+    },
+    {
+      "id": "CONTAM-02",
+      "vehicle_id": "hunter-350",
+      "leaked": [],
+      "passed": true
+    },
+    {
+      "id": "CONTAM-03",
+      "vehicle_id": "continental-gt-650",
+      "leaked": [],
+      "passed": true
+    },
+    {
+      "id": "CONTAM-04",
+      "vehicle_id": "pulsar",
+      "leaked": [],
+      "passed": true
+    },
+    {
+      "id": "CONTAM-05",
+      "vehicle_id": "splendor",
+      "leaked": [],
+      "passed": true
+    },
+    {
+      "id": "CONTAM-06",
+      "vehicle_id": "activa",
+      "leaked": [],
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "OEM-01",
+      "vehicle_id": "splendor",
+      "status": "evidence_found",
+      "top5_docs": [
+        "cat-splendor",
+        "comp-engine-oil",
+        "comp-spark-plug",
+        "comp-catalytic-converter",
+        "comp-clutch-assembly"
+      ],
+      "top1_source_id": "src-enginium-vehicles-catalogue",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 1667.9
+    },
+    {
+      "id": "OEM-02",
+      "vehicle_id": "splendor",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-hero-splendor-plus-fi-om-2021",
+        "comp-rear-brake-drum",
+        "comp-front-brake-disc",
+        "comp-rear-tyre",
+        "comp-chain"
+      ],
+      "top1_source_id": "src-hero-splendor-fi-om-2021",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 21.06
+    },
+    {
+      "id": "OEM-03",
+      "vehicle_id": "splendor",
+      "status": "evidence_found",
+      "top5_docs": [
+        "comp-chain",
+        "comp-camshaft-timing",
+        "comp-instrument-cluster",
+        "comp-spark-plug",
+        "comp-gearbox"
+      ],
+      "top1_source_id": "src-enginium-vehicles-catalogue",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 19.59
+    },
+    {
+      "id": "OEM-04",
+      "vehicle_id": "activa",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-honda-activa-110-bs6-official-specs",
+        "comp-fuel-pump",
+        "comp-fuel-tank",
+        "cat-activa",
+        "comp-engine-oil"
+      ],
+      "top1_source_id": "src-honda-activa-110-bs6-product-2026",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 35.32
+    },
+    {
+      "id": "OEM-05",
+      "vehicle_id": "activa",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-honda-activa-110-bs6-official-specs",
+        "comp-center-side-stand",
+        "comp-air-filter",
+        "comp-cbs-equalizer",
+        "comp-ignition-coil"
+      ],
+      "top1_source_id": "src-honda-activa-110-bs6-product-2026",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 19.79
+    },
+    {
+      "id": "OEM-06",
+      "vehicle_id": "activa",
+      "status": "evidence_found",
+      "top5_docs": [
+        "saf-fuel-leaks",
+        "saf-hot-engine-components",
+        "saf-brake-failure",
+        "saf-smoke-fire",
+        "saf-electrical-short-circuits"
+      ],
+      "top1_source_id": "src-enginium-diagnosis-rules",
+      "compat_ok": true,
+      "behavior_ok": false,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 15.83
+    },
+    {
+      "id": "OEM-07",
+      "vehicle_id": "pulsar",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-bajaj-pulsar-150-bs6-sd-om-2026",
+        "comp-spark-plug",
+        "cat-pulsar",
+        "comp-abs-wheel-sensor",
+        "comp-battery"
+      ],
+      "top1_source_id": "src-bajaj-pulsar-150-bs6-om-2026",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 22.16
+    },
+    {
+      "id": "OEM-08",
+      "vehicle_id": "pulsar",
+      "status": "evidence_found",
+      "top5_docs": [
+        "comp-chain",
+        "man-bajaj-pulsar-150-bs6-sd-om-2026",
+        "comp-clutch-cable",
+        "comp-cush-drive",
+        "comp-swingarm"
+      ],
+      "top1_source_id": "src-enginium-vehicles-catalogue",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 17.74
+    },
+    {
+      "id": "OEM-09",
+      "vehicle_id": "pulsar",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-bajaj-pulsar-150-bs6-sd-om-2026",
+        "cat-pulsar",
+        "comp-rear-wheel",
+        "comp-carburetor-fi",
+        "comp-front-wheel"
+      ],
+      "top1_source_id": "src-bajaj-pulsar-150-bs6-om-2026",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 23.39
+    },
+    {
+      "id": "OEM-10",
+      "vehicle_id": "classic350",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-classic-350-jseries-bs6-om",
+        "comp-cylinder-block",
+        "comp-fuel-pump",
+        "comp-stator-magneto",
+        "comp-piston-rings"
+      ],
+      "top1_source_id": "src-re-classic-350-jseries-bs6-om",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 23.44
+    },
+    {
+      "id": "OEM-11",
+      "vehicle_id": "classic350",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-classic-350-jseries-bs6-om",
+        "comp-engine-oil",
+        "mnt-engine-oil",
+        "cat-classic350",
+        "comp-fuel-pump"
+      ],
+      "top1_source_id": "src-re-classic-350-jseries-bs6-om",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 22.02
+    },
+    {
+      "id": "OEM-12",
+      "vehicle_id": "classic350",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-classic-350-jseries-bs6-om",
+        "mnt-tyre-pressure-inspection",
+        "comp-rear-tyre",
+        "comp-front-tyre",
+        "cat-classic350"
+      ],
+      "top1_source_id": "src-re-classic-350-jseries-bs6-om",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 18.4
+    },
+    {
+      "id": "OEM-13",
+      "vehicle_id": "continental-gt-650",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-continental-gt-650-bs6-om-2023",
+        "comp-spark-plug",
+        "cat-continental-gt-650",
+        "comp-fuel-pump",
+        "comp-crankshaft"
+      ],
+      "top1_source_id": "src-re-continental-gt-650-bs6-om-2023",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 15.1
+    },
+    {
+      "id": "OEM-14",
+      "vehicle_id": "continental-gt-650",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-continental-gt-650-bs6-om-2023",
+        "comp-engine-oil",
+        "comp-oil-cooler",
+        "cat-continental-gt-650",
+        "comp-fuel-pump"
+      ],
+      "top1_source_id": "src-re-continental-gt-650-bs6-om-2023",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 13.8
+    },
+    {
+      "id": "OEM-15",
+      "vehicle_id": "continental-gt-650",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-continental-gt-650-bs6-om-2023",
+        "comp-wheel-bearings",
+        "comp-rear-tyre",
+        "comp-rear-brake-disc",
+        "comp-swingarm"
+      ],
+      "top1_source_id": "src-re-continental-gt-650-bs6-om-2023",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 15.28
+    },
+    {
+      "id": "OEM-16",
+      "vehicle_id": "hunter-350",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-hunter-350-bs6-om-2026",
+        "cat-hunter-350",
+        "comp-engine-oil",
+        "comp-fuel-pump",
+        "comp-piston-rings"
+      ],
+      "top1_source_id": "src-re-hunter-350-bs6-om-2026",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 16.03
+    },
+    {
+      "id": "OEM-17",
+      "vehicle_id": "hunter-350",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-hunter-350-bs6-om-2026",
+        "comp-telescopic-forks",
+        "comp-brake-pads",
+        "comp-front-brake-disc",
+        "cat-hunter-350"
+      ],
+      "top1_source_id": "src-re-hunter-350-bs6-om-2026",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 14.39
+    },
+    {
+      "id": "OEM-18",
+      "vehicle_id": "hunter-350",
+      "status": "evidence_found",
+      "top5_docs": [
+        "man-re-hunter-350-bs6-om-2026",
+        "comp-front-tyre",
+        "comp-rear-tyre",
+        "cat-hunter-350",
+        "comp-fuel-pump"
+      ],
+      "top1_source_id": "src-re-hunter-350-bs6-om-2026",
+      "compat_ok": true,
+      "behavior_ok": true,
+      "citations_ok": true,
+      "facts_ok": true,
+      "missing_facts": [],
+      "leaked_excluded": [],
+      "latency_ms": 14.14
+    }
+  ]
+}

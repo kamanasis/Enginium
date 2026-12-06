@@ -90,4 +90,44 @@ Before Stage 2:
    - Go to `https://www.honda2wheelersindia.com/` -> **Resources** -> **Owner's Manual**.
    - Enter the first 8 digits of a Honda Activa 6G VIN / Frame Number (found on the RC / invoice / frame).
    - Download the official PDF and inspect the **Specifications** and **Maintenance Schedule** pages (engine oil grade/capacity, spark plug model/gap, CVT belt/roller inspection intervals, tyre pressures).
-   - Provide the extracted verified values or save the PDF locally outside the repo and share the verified numbers so we can add `honda-activa-6g-om.json` and run `npm run validate-knowledge && npm run build-index`.
+   - Provide the extracted verified values or save the PDF locally outside the repo and share the verified numbers so we can add `honda-activa-6g-om.json`, move `src-pending-honda-activa-6g-om` to `source_registry.json`, and run `npm run validate-knowledge && npm run build-index`.
+   - Note: `pending_sources` remains `1` until Honda's manual is actually obtained and verified, and becomes `0` only after successful verification and ingestion.
+
+---
+
+## 8. Verification, Hardening & Live LLM Readiness Audit Update (2026-12-06)
+
+### Count Definitions (Distinct Metrics)
+- **Approved sources (`source_registry.json`):** `11` (`7` `verified`, `4` `enginium_catalogue` / internal taxonomy)
+- **Pending sources (`pending_sources.json`):** `1` (`src-pending-honda-activa-6g-om`)
+- **Rejected / quarantined sources (`rejected_sources.json`):** `5`
+- **Manufacturer manual records (`knowledge/manufacturer_manuals/`):** `8`
+- **Ingested approved documents:** `129` (`0` duplicates, `0` rejected)
+- **Indexed chunks (`Xenova/bge-small-en-v1.5`, 384 dims, CLS):** `395` (`content_checksum: 1ae780addafc1121`)
+- **Baseline evaluation cases (`retrieval_cases.json`):** `14` (`11` scored, `3` abstention/insufficient)
+- **OEM regression evaluation cases (`oem_regression_cases.json`):** `18` (`3` per vehicle, `17` scored + `1` Honda 2022 abstention case) + `6` cross-vehicle contamination probes
+
+### Model-Year & Generation Hardening Applied
+- Tightened `applicable_model_years` and `vehicle_generation` in both `knowledge/manufacturer_manuals/documents/*.json` and `source_registry.json`:
+  - Bajaj Pulsar 150 (`Doc. No. 71120279, REV. 00 JULY 2026`): scoped to `[2026]` (`Next-Gen BS6 FI Single Disc (Single Seat)`).
+  - Royal Enfield Classic 350: scoped to `[2023, 2024, 2025, 2026]` (`J-Series 349cc BS VI Dual Channel (E20 Updated; excludes pre-2021 UCE 346cc)`).
+  - Royal Enfield Continental GT 650: scoped to `[2023]` (`648cc Parallel-Twin BS VI (2023 E20 Revision)`).
+  - Royal Enfield Hunter 350: scoped to `[2026]` (`J-Series 349cc BS VI Dual Channel ABS (2026 Revision)`).
+  - Honda Activa 110 / 6G official spec sheet: scoped to `[2025, 2026]` (`BS6 eSP / PGM-FI Activa 110 (Current 2025-2026 Product Spec; does not replace 2020-2024 Activa 6G Owner's Manual)`).
+
+### Retrieval & Compatibility Fixes Applied
+- `ai-service/app/metadata/filter.mjs`: added `'continental gt 650 (twin)'` and `'hunter 350 (metro)'` to `MODEL_ALIASES` so `man-re-continental-gt-650-bs6-om-2023` and `man-re-hunter-350-bs6-om-2026` are no longer filtered out by `incompatible_model`.
+- `ai-service/app/context/assembler.mjs`: forwarded `verification_status` from `vehicleContext` into `hybridRetrieve` `filters`.
+
+### Final Verified Evaluation Results (Post-Fix)
+- `ai-service` unit tests (`npm test`): **37/37 passed** (`0` failed, `0` skipped)
+- Baseline retrieval (`npm run evaluate`): `recall_at_5: 0.8258`, `precision_at_5: 0.5636`, `mrr: 0.9545`, `ndcg_at_5: 0.8399`, `vehicle_compatibility_accuracy: 1.0`, `behavior_match_rate: 1.0`, `citation_traceability_rate: 1.0`
+- OEM regression (`evaluate_oem_regression.mjs`, 18 cases + 6 contamination probes): `recall_at_5: 0.7157`, `precision_at_5: 0.3176`, `precision_at_r: 0.5980`, `mrr: 0.9706`, `ndcg_at_5: 0.7431`, `vehicle_compatibility_accuracy: 1.0`, `behavior_match_rate: 0.9444` (`17/18`; `OEM-06` correctly excluded the 2025–2026 Activa 110 spec sheet for `model_year: 2022` and returned only generic `verified` `saf-*` safety records), `citation_traceability_rate: 1.0`, `fact_support_rate: 1.0` (`18/18`), `unapproved_source_retrievals: 0`, `cross_vehicle_contamination_failures: 0` (`6/6` probes passed)
+- Offline LLM eval (`npm run evaluate-llm`, `OfflineGroundedFallbackProvider` only — NOT live LLM): `status_match_rate: 1.0`, `safety_compliance_rate: 1.0`, `domain_restriction_success_rate: 1.0`
+- Agent eval (`npm run evaluate-agent`): `intent_routing_accuracy: 1.0`, `status_accuracy: 1.0`, `ui_handoff_success_rate: 1.0`
+- Phase 17 eval (`node evaluation/run_phase17_eval.mjs`): `knowledge_passed: true`, `retrieval_passed: 14/14`, `safety_passed: 19/19`, `domain_passed: 17/17`, `agent_passed: 6/6`, `reliability_passed: 7/7`
+
+### Live LLM Integration Readiness
+- **Ready for controlled live LLM integration** (evidence packaging, citations, domain guard, `STOP_RULES`, and `verification_status` / `model_year` filtering are verified).
+- **Important guardrail for live LLM prompt/response validation:** Because `OEM-06` can still retrieve generic `verified` `saf-*` safety records when a model-specific manual is missing, the live LLM prompt & post-validator must enforce answer-level abstention whenever retrieved chunks do not contain the requested model-specific specification.
+

@@ -5,8 +5,8 @@ const MODEL_ALIASES = {
   activa: ['activa', 'honda activa 6g', 'activa 6g'],
   pulsar: ['pulsar', 'bajaj pulsar 150', 'pulsar 150'],
   classic350: ['classic350', 'royal enfield classic 350', 'classic 350'],
-  'continental-gt-650': ['continental-gt-650', 'royal enfield continental gt 650 (twin)', 'continental gt 650', 'gt 650'],
-  'hunter-350': ['hunter-350', 'royal enfield hunter 350 (metro)', 'hunter 350'],
+  'continental-gt-650': ['continental-gt-650', 'royal enfield continental gt 650 (twin)', 'continental gt 650 (twin)', 'continental gt 650', 'gt 650'],
+  'hunter-350': ['hunter-350', 'royal enfield hunter 350 (metro)', 'hunter 350 (metro)', 'hunter 350'],
 };
 
 function matchesModel(recordModels, requestedVehicleId, requestedModelName) {

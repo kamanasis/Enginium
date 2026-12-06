@@ -68,6 +68,7 @@ export async function retrieveEvidencePackage({
     vehicle_generation: vehicleContext.vehicle_generation || null,
     model_year: vehicleContext.model_year || null,
     component: vehicleContext.component || null,
+    verification_status: vehicleContext.verification_status || null,
   };
 
   const expansion = expandTechnicalQuery(query);

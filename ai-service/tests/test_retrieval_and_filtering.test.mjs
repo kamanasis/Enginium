@@ -9,6 +9,7 @@ import { hybridRetrieve } from '../app/retrieval/hybrid.mjs';
 import { evaluateRecordCompatibility } from '../app/metadata/filter.mjs';
 import { expandTechnicalQuery } from '../app/retrieval/query_expansion.mjs';
 import { rerankWithOptionalCrossEncoder } from '../app/ranking/reranker.mjs';
+import { retrieveEvidencePackage } from '../app/context/assembler.mjs';
 
 const embedder = createEmbeddingProvider(process.env);
 const store = new PersistentIndexStore(STORAGE_ROOT);
@@ -99,4 +100,32 @@ test('15. Reranker supports hybrid_rrf mode and preserves per-document diversity
   const docIds = reranked.map((r) => r.record.metadata.document_id);
   assert.equal(new Set(docIds).size, docIds.length);
   assert.ok(reranked[0].rerank_score > 0);
+});
+
+test('16. OEM model alias matching and model_year/verification_status filtering work accurately', async () => {
+  const gtMatch = evaluateRecordCompatibility(
+    { verification_status: 'verified', vehicle_types: ['motorcycle'], vehicle_models: ['Continental GT 650 (Twin)'] },
+    { vehicle_id: 'continental-gt-650', vehicle_type: 'motorcycle' },
+  );
+  assert.equal(gtMatch.allowed, true);
+  assert.equal(gtMatch.compatibility, 'exact_model');
+
+  const hunterMatch = evaluateRecordCompatibility(
+    { verification_status: 'verified', vehicle_types: ['motorcycle'], vehicle_models: ['Hunter 350 (Metro)'] },
+    { vehicle_id: 'hunter-350', vehicle_type: 'motorcycle' },
+  );
+  assert.equal(hunterMatch.allowed, true);
+  assert.equal(hunterMatch.compatibility, 'exact_model');
+
+  // 2022 Activa 6G with verification_status='verified' must NOT retrieve the 2025-2026 Activa 110 spec sheet
+  const pkg = await retrieveEvidencePackage({
+    query: 'Activa 6G valve clearance and CVT roller replacement interval',
+    vehicleContext: { vehicle_id: 'activa', vehicle_type: 'scooter', model_year: 2022, verification_status: 'verified' },
+    embedder,
+    indexData,
+    config: DEFAULT_CONFIG.retrieval,
+  });
+  const docIds = pkg.evidence.map((e) => e.document_id);
+  assert.equal(docIds.includes('man-honda-activa-110-bs6-official-specs'), false);
+  assert.equal(pkg.evidence.every((e) => e.citation?.verification_status === 'verified'), true);
 });
