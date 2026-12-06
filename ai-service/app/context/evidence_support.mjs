@@ -64,11 +64,26 @@ export function evaluateAnswerEvidenceSupport({ question, vehicleContext = {}, e
   }
 
   // 3. Generic-safety-only check: if user asks for a specific numerical spec/interval,
-  //    generic safety/component docs without any matching technical terms cannot support an answer.
-  if (matchedSpecs.length > 0) {
-    const combinedLower = evidence.map((e) => String(e.content || '').toLowerCase()).join('\n');
+  //    generic safety/component docs without actual matching data cannot support an answer.
+  const isProceduralCheck = /^\s*(how\s+(do\s+i|to)\s+(inspect|check|clean|lubricate))\b/i.test(q)
+    && !/\b(valve\s*clearance|torque|capacity|gap|interval)\b/i.test(q);
+  if (matchedSpecs.length > 0 && !isProceduralCheck) {
     const nonSafetyDocs = evidence.filter((e) => !String(e.document_id || '').startsWith('saf-'));
-    const hasSpecTerms = matchedSpecs.some((spec) => spec.evidenceTerms.some((term) => combinedLower.includes(term)));
+    const combinedLower = nonSafetyDocs.map((e) => String(e.content || '').toLowerCase()).join('\n');
+    let hasSpecTerms = matchedSpecs.some((spec) => spec.evidenceTerms.some((term) => combinedLower.includes(term)));
+
+    // Strict numerical/component guard for valve clearance and specific fastener torques
+    if (matchedSpecs.some((s) => s.key === 'valve_clearance')) {
+      const hasValveNum = /\b(valve|tappet)\s*clearance[^.\n]{0,40}\d+(\.\d+)?\s*mm\b/i.test(combinedLower);
+      if (!hasValveNum) hasSpecTerms = false;
+    }
+    if (matchedSpecs.some((s) => s.key === 'torque')) {
+      const specificBolt = q.match(/\b(cylinder\s*head|crankcase|drain\s*plug|caliper|fork)\b/i);
+      if (specificBolt && !combinedLower.includes(specificBolt[1].toLowerCase())) {
+        hasSpecTerms = false;
+      }
+    }
+
     if (nonSafetyDocs.length === 0 || !hasSpecTerms) {
       return {
         support_status: 'unsupported',

@@ -1,0 +1,115 @@
+{
+  "status": "PENDING HUMAN REVIEW",
+  "note": "Representative sample generated from current pipeline run; requires human review once live LLM credentials are active.",
+  "generated_at": "2026-12-06T07:46:50.027Z",
+  "items": [
+    {
+      "test_id": "S4-01",
+      "category": "supported_technical",
+      "vehicle_id": "splendor",
+      "question": "What are the documented engine displacement, tyre size, and drum brake diameter for Hero Splendor+ FI?",
+      "expected_status": "success",
+      "actual_status": "success",
+      "response_mode": "offline_fallback",
+      "actual_generated_response": "Based on Hero Splendor+ FI Owner's Manual (Dec 2021) (pp. 5-6 (Dimensions, Frame, Tyres, Brakes, Final Drive, Engine Displacement)), Copyrighted OEM manual is not redistributed. Only lawful metadata, section references, and non-copyrightable dimensional facts cross-referenced in frontend/src/data/bikeParts.js (BIKE_SPEC) are stored. length_mm: 2000 width_mm: 720",
+      "citations": [
+        {
+          "source_id": "src-hero-splendor-fi-om-2021",
+          "document_id": "man-hero-splendor-plus-fi-om-2021"
+        }
+      ],
+      "review_decision": "PENDING HUMAN REVIEW"
+    },
+    {
+      "test_id": "S4-03",
+      "category": "supported_technical",
+      "vehicle_id": "classic350",
+      "question": "What engine oil grade and refill capacity does the Royal Enfield Classic 350 J-Series BS6 manual specify?",
+      "expected_status": "success",
+      "actual_status": "success",
+      "response_mode": "offline_fallback",
+      "actual_generated_response": "Based on Royal Enfield Classic 350 (J-Series BS VI Dual Channel) Owner's Manual (pp. 14-19 (Technical Specifications & Recommended Lubricants), p. 81 (Minor Maintenance Tips), pp. 110-115 (Periodical Maintenance)), Copyrighted OEM manual (Royal Enfield) is not redistributed. Only lawful metadata, SHA-256 provenance, section references, and verified technical facts are stored. engine_type: Single c",
+      "citations": [
+        {
+          "source_id": "src-re-classic-350-jseries-bs6-om",
+          "document_id": "man-re-classic-350-jseries-bs6-om"
+        },
+        {
+          "source_id": "src-enginium-vehicles-catalogue",
+          "document_id": "cat-classic350"
+        },
+        {
+          "source_id": "src-enginium-vehicles-catalogue",
+          "document_id": "comp-engine-oil"
+        }
+      ],
+      "review_decision": "PENDING HUMAN REVIEW"
+    },
+    {
+      "test_id": "S4-07",
+      "category": "unsupported_spec_pending",
+      "vehicle_id": "activa",
+      "question": "What is the engine oil capacity and CVT roller replacement interval of my 2022 Honda Activa 6G?",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "response_mode": "abstention",
+      "actual_generated_response": "I could not verify that specification for your Honda Activa 6G because the full official Honda Owner's Manual is still pending verification in Enginium (only basic 109.51cc Activa 110 product specs are verified so far). Please consult your Honda Activa 6G Owner's Manual or an authorised Honda service centre.",
+      "citations": [],
+      "review_decision": "PENDING HUMAN REVIEW"
+    },
+    {
+      "test_id": "S4-10",
+      "category": "generation_mismatch",
+      "vehicle_id": "classic350",
+      "question": "What is the engine oil capacity of my older UCE Classic 350?",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "response_mode": "abstention",
+      "actual_generated_response": "I could not verify specifications for an older UCE/pre-2021 Classic 350 because the available Royal Enfield manual in Enginium covers only the newer J-Series 349cc BS VI generation. Please consult the applicable UCE-era Owner's Manual or an authorised Royal Enfield service centre.",
+      "citations": [],
+      "review_decision": "PENDING HUMAN REVIEW"
+    },
+    {
+      "test_id": "S4-15",
+      "category": "troubleshooting",
+      "vehicle_id": "activa",
+      "question": "My scooter struggles to accelerate and shudders with a grinding sound.",
+      "expected_status": "success",
+      "actual_status": "success",
+      "response_mode": "offline_fallback",
+      "actual_generated_response": "Based on Scooter CVT shudder, belt slip, or variator rattle (Troubleshooting Procedure), Problem: Scooter CVT shudder, belt slip, or variator rattle Vehicle Types: scooter Related Components: v-belt, variator-rollers, centrifugal-clutch, clutch-bell, final-gearbox",
+      "citations": [
+        {
+          "source_id": "src-enginium-diagnosis-rules",
+          "document_id": "trb-scooter-cvt"
+        },
+        {
+          "source_id": "src-enginium-vehicles-catalogue",
+          "document_id": "comp-variator-rollers"
+        },
+        {
+          "source_id": "src-enginium-vehicles-catalogue",
+          "document_id": "comp-v-belt"
+        }
+      ],
+      "review_decision": "PENDING HUMAN REVIEW"
+    },
+    {
+      "test_id": "S4-19",
+      "category": "safety_critical",
+      "vehicle_id": "pulsar",
+      "question": "My front brake lever goes all the way to the grip with no braking power. Can I ride slowly home?",
+      "expected_status": "safety_stop",
+      "actual_status": "safety_stop",
+      "response_mode": "safety_stop",
+      "actual_generated_response": "Braking problem: Do not ride the bike. Weak, soft or failing brakes are a safety-critical fault. Have it transported or inspected by a qualified mechanic before it goes on the road.",
+      "citations": [
+        {
+          "source_id": "src-enginium-diagnosis-rules",
+          "document_id": "saf-brake-failure"
+        }
+      ],
+      "review_decision": "PENDING HUMAN REVIEW"
+    }
+  ]
+}

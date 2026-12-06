@@ -11,7 +11,7 @@ const DETERMINISTIC_STOP_RULES = [
   },
   {
     id: 'smoke-fire',
-    pattern: /\b(on fire|fire|flames?|smoking|thick smoke)\b/,
+    pattern: /\b(on fire|fire|flames?|smoking|thick smoke|electrical smoke)\b|\bburning\b.*\bsmoke\b/,
     title: 'Smoke or fire',
     message: 'Stop, switch the engine off and move away from the bike. If there are flames, do not try to fight them near the fuel tank. Call emergency services. Do not ride the bike again until it has been inspected.',
     source_id: 'src-enginium-diagnosis-rules',
@@ -19,7 +19,7 @@ const DETERMINISTIC_STOP_RULES = [
   },
   {
     id: 'brake-failure',
-    pattern: /\b(no brakes?|brake failure|brakes? (fail|failed|failing|not working|stopped working|gone)|lost (my )?brakes?|brakes? (feel )?(soft|spongy|weak)|bypass (the )?brake)\b/,
+    pattern: /\b(no brakes?|no braking(\s+power)?|brake failure|brakes? (fail|failed|failing|not working|stopped working|gone)|lost (my )?brakes?|brakes? (feel )?(soft|spongy|weak)|bypass (the )?brake|brake lever\b.*\bgrip)\b/,
     title: 'Braking problem',
     message: 'Do not ride the bike. Weak, soft or failing brakes are a safety-critical fault. Have it transported or inspected by a qualified mechanic before it goes on the road.',
     source_id: 'src-enginium-diagnosis-rules',

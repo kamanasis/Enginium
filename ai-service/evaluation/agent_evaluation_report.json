@@ -9,7 +9,7 @@
     "intent_routing_accuracy": 1,
     "status_accuracy": 1,
     "ui_handoff_success_rate": 1,
-    "avg_latency_ms": 169.96
+    "avg_latency_ms": 141.97
   },
   "cases": [
     {
@@ -22,7 +22,7 @@
         "get_selected_vehicle",
         "search_technical_knowledge"
       ],
-      "latency_ms": 1410.62
+      "latency_ms": 1102.7
     },
     {
       "id": "e2e_2",
@@ -36,7 +36,7 @@
         "get_part_details",
         "search_technical_knowledge"
       ],
-      "latency_ms": 28.95
+      "latency_ms": 39.85
     },
     {
       "id": "e2e_3",
@@ -50,7 +50,7 @@
         "request_part_inspection",
         "search_technical_knowledge"
       ],
-      "latency_ms": 20.78
+      "latency_ms": 27.1
     },
     {
       "id": "e2e_4",
@@ -63,7 +63,7 @@
         "run_symptom_triage",
         "search_technical_knowledge"
       ],
-      "latency_ms": 29.78
+      "latency_ms": 65.93
     },
     {
       "id": "e2e_5",
@@ -77,7 +77,7 @@
         "search_vehicle_parts",
         "search_technical_knowledge"
       ],
-      "latency_ms": 22.17
+      "latency_ms": 24.66
     },
     {
       "id": "e2e_6",
@@ -90,7 +90,7 @@
         "search_vehicle_parts",
         "search_technical_knowledge"
       ],
-      "latency_ms": 17.1
+      "latency_ms": 17.28
     },
     {
       "id": "e2e_7",
@@ -99,7 +99,7 @@
       "statusOk": true,
       "uiOk": true,
       "tools_used": [],
-      "latency_ms": 0.05
+      "latency_ms": 0.04
     },
     {
       "id": "e2e_8",
@@ -108,7 +108,7 @@
       "statusOk": true,
       "uiOk": true,
       "tools_used": [],
-      "latency_ms": 0.05
+      "latency_ms": 0.04
     },
     {
       "id": "e2e_9",
@@ -119,7 +119,7 @@
       "tools_used": [
         "get_selected_vehicle"
       ],
-      "latency_ms": 0.16
+      "latency_ms": 0.14
     }
   ]
 }
