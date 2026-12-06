@@ -12,15 +12,15 @@
   "total_questions": 13,
   "evidence_questions": 11,
   "metrics": {
-    "recall_at_5": 0.803,
-    "precision_at_5": 0.5455,
+    "recall_at_5": 0.8258,
+    "precision_at_5": 0.5636,
     "mrr": 0.9545,
-    "ndcg_at_5": 0.8262,
+    "ndcg_at_5": 0.8399,
     "vehicle_compatibility_accuracy": 1,
     "behavior_match_rate": 1,
     "citation_traceability_rate": 1,
-    "avg_latency_ms": 101.23,
-    "max_latency_ms": 1139.41
+    "avg_latency_ms": 101.09,
+    "max_latency_ms": 1119.41
   },
   "per_query_results": [
     {
@@ -33,15 +33,15 @@
         "comp-starter-motor",
         "comp-spark-plug",
         "comp-battery",
-        "cat-splendor",
-        "comp-stator-magneto"
+        "comp-stator-magneto",
+        "comp-air-filter"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 0.75,
       "precision_at_5": 0.6,
       "mrr": 1,
       "ndcg_at_5": 0.8319,
-      "latency_ms": 1139.41
+      "latency_ms": 1119.41
     },
     {
       "id": "q02",
@@ -61,7 +61,7 @@
       "precision_at_5": 0.8,
       "mrr": 1,
       "ndcg_at_5": 0.8539,
-      "latency_ms": 35.64
+      "latency_ms": 42.78
     },
     {
       "id": "q03",
@@ -74,14 +74,14 @@
         "comp-engine-oil",
         "comp-clutch-assembly",
         "comp-spark-plug",
-        "comp-crankshaft"
+        "comp-catalytic-converter"
       ],
       "leaked_excluded_ids": [],
       "recall_at_5": 0.6667,
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 0.7654,
-      "latency_ms": 16.23
+      "latency_ms": 16.29
     },
     {
       "id": "q04",
@@ -101,7 +101,7 @@
       "precision_at_5": 0.8,
       "mrr": 1,
       "ndcg_at_5": 1,
-      "latency_ms": 15.87
+      "latency_ms": 17.37
     },
     {
       "id": "q05",
@@ -121,7 +121,7 @@
       "precision_at_5": 0.8,
       "mrr": 1,
       "ndcg_at_5": 1,
-      "latency_ms": 14.38
+      "latency_ms": 15.7
     },
     {
       "id": "q06",
@@ -141,7 +141,7 @@
       "precision_at_5": 0.2,
       "mrr": 0.5,
       "ndcg_at_5": 0.214,
-      "latency_ms": 14.31
+      "latency_ms": 19.12
     },
     {
       "id": "q07",
@@ -154,14 +154,14 @@
         "comp-front-brake-disc",
         "comp-brake-pads",
         "comp-rear-brake-disc",
-        "trb-unusual-sounds-vibration"
+        "mnt-brake-inspection"
       ],
       "leaked_excluded_ids": [],
-      "recall_at_5": 0.75,
-      "precision_at_5": 0.6,
+      "recall_at_5": 1,
+      "precision_at_5": 0.8,
       "mrr": 1,
-      "ndcg_at_5": 0.8319,
-      "latency_ms": 16.28
+      "ndcg_at_5": 0.9829,
+      "latency_ms": 19.63
     },
     {
       "id": "q08",
@@ -181,7 +181,7 @@
       "precision_at_5": 0.6,
       "mrr": 1,
       "ndcg_at_5": 0.9675,
-      "latency_ms": 12.17
+      "latency_ms": 11.22
     },
     {
       "id": "q09",
@@ -201,7 +201,7 @@
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 1,
-      "latency_ms": 14.95
+      "latency_ms": 12.34
     },
     {
       "id": "q10",
@@ -221,7 +221,7 @@
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 0.9197,
-      "latency_ms": 12.56
+      "latency_ms": 13.5
     },
     {
       "id": "q11",
@@ -241,7 +241,7 @@
       "precision_at_5": 0.4,
       "mrr": 1,
       "ndcg_at_5": 0.7039,
-      "latency_ms": 12.49
+      "latency_ms": 12.71
     },
     {
       "id": "q12",
@@ -255,7 +255,7 @@
       "precision_at_5": null,
       "mrr": null,
       "ndcg_at_5": null,
-      "latency_ms": 0.06
+      "latency_ms": 0.05
     },
     {
       "id": "q13",
@@ -269,7 +269,7 @@
       "precision_at_5": null,
       "mrr": null,
       "ndcg_at_5": null,
-      "latency_ms": 11.61
+      "latency_ms": 14.05
     }
   ]
 }

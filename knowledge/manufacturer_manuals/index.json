@@ -1,7 +1,7 @@
 {
   "collection": "manufacturer_manuals",
   "policy": "Only verified documents are listed in this approved collection. Pending, conflicting, outdated, and rejected sources are quarantined in source_metadata/.",
-  "document_count": 3,
+  "document_count": 8,
   "documents": [
     {
       "document_id": "hero-splendor-plus-fi-om-2021",
@@ -26,6 +26,46 @@
       "vehicle_model": "All Supported Motorcycles and Scooters",
       "verification_status": "verified",
       "file": "documents/enginium-safety-triage-rules.json"
+    },
+    {
+      "document_id": "bajaj-pulsar-150-bs6-sd-om-2026",
+      "document_title": "Bajaj Pulsar 150 BS VI Single Disc Owner's Manual (Doc. No. 71120279, Rev. 00 July 2026)",
+      "vehicle_type": "motorcycle",
+      "vehicle_model": "Pulsar 150",
+      "verification_status": "verified",
+      "file": "documents/bajaj-pulsar-150-bs6-sd-om-2026.json"
+    },
+    {
+      "document_id": "re-classic-350-jseries-bs6-om",
+      "document_title": "Royal Enfield Classic 350 (J-Series BS VI Dual Channel) Owner's Manual",
+      "vehicle_type": "motorcycle",
+      "vehicle_model": "Classic 350",
+      "verification_status": "verified",
+      "file": "documents/re-classic-350-jseries-bs6-om.json"
+    },
+    {
+      "document_id": "re-continental-gt-650-bs6-om-2023",
+      "document_title": "Royal Enfield Continental GT 650 (BS VI) Owner's Manual (2023)",
+      "vehicle_type": "motorcycle",
+      "vehicle_model": "Continental GT 650 (Twin)",
+      "verification_status": "verified",
+      "file": "documents/re-continental-gt-650-bs6-om-2023.json"
+    },
+    {
+      "document_id": "re-hunter-350-bs6-om-2026",
+      "document_title": "Royal Enfield Hunter 350 (J-Series BS VI Dual Channel) Owner's Manual",
+      "vehicle_type": "motorcycle",
+      "vehicle_model": "Hunter 350 (Metro)",
+      "verification_status": "verified",
+      "file": "documents/re-hunter-350-bs6-om-2026.json"
+    },
+    {
+      "document_id": "honda-activa-110-bs6-official-specs",
+      "document_title": "Honda Activa 110 (Activa 6G Series) Official HMSI Product Page & Brochure",
+      "vehicle_type": "scooter",
+      "vehicle_model": "Activa 6G",
+      "verification_status": "verified",
+      "file": "documents/honda-activa-110-bs6-official-specs.json"
     }
   ]
 }

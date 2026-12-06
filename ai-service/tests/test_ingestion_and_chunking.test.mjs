@@ -10,7 +10,7 @@ import { KNOWLEDGE_ROOT } from '../app/config/settings.mjs';
 
 test('1. Ingestion of valid Phase 13 documents succeeds with zero duplicates', () => {
   const res = ingestKnowledgeBase(KNOWLEDGE_ROOT);
-  assert.equal(res.documents.length, 124);
+  assert.equal(res.documents.length, 129);
   assert.equal(res.duplicateIds.length, 0);
   assert.equal(res.rejectedRecords.length, 0);
 });

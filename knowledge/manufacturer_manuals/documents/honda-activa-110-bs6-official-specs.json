@@ -1,0 +1,35 @@
+{
+  "document_id": "honda-activa-110-bs6-official-specs",
+  "document_title": "Honda Activa 110 (Activa 6G Series) Official HMSI Product Page & Brochure",
+  "publisher": "Honda Motorcycle & Scooter India Pvt. Ltd.",
+  "source_type": "manufacturer_spec_sheet",
+  "vehicle_type": "scooter",
+  "vehicle_model": "Activa 6G",
+  "vehicle_generation": "BS6 eSP / PGM-FI (109.51cc)",
+  "applicable_model_years": [2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "manufacturer": "Honda",
+  "language": "en",
+  "publication_date": "2026-01-01",
+  "revision_date": "2026-12-06",
+  "source_reference": "src-honda-activa-110-bs6-product-2026",
+  "access_date": "2026-12-06",
+  "verification_status": "verified",
+  "safety_classification": "beginner",
+  "document_format": "metadata_and_section_reference",
+  "page_or_section": "Official HMSI Product Page (/scooter/activa-110) & Brochure PDF (2New-Combine-brochure-for-website.pdf)",
+  "document_hash": "4E3627EA5BCB419C1819B5FAB42A748C94CB30A1CC09314DA69E9441559EBA87",
+  "verified_facts_summary": {
+    "engine_displacement_cc": 109.51,
+    "max_torque": "9.05 Nm @ 5500 rpm",
+    "fuel_system": "PGM-FI (Programmed Fuel Injection)",
+    "fuel_tank_capacity_l": 5.3,
+    "front_suspension": "Telescopic Front Suspension",
+    "tyres": "Fuel-Efficient Tubeless Tyres",
+    "safety_features": "Side Stand Engine Cut Off"
+  },
+  "safety_and_discrepancy_notes": [
+    "Limitation: Full Owner's Manual (maintenance intervals, engine oil grade/capacity, spark plug gap, CVT belt/roller inspection) on honda2wheelersindia.com requires an 8-digit customer VIN/Frame Number and remains pending_verification in pending_sources.json.",
+    "Do not infer missing torque specs or valve clearances from other scooter models."
+  ],
+  "notes": "Official HMSI specification facts only. Full Activa 6G Owner's Manual is VIN-gated on HMSI's portal and remains pending."
+}

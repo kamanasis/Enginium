@@ -1,7 +1,7 @@
 {
   "index_version": "1.0.0",
   "knowledge_snapshot": "phase-13-v1",
-  "content_checksum": "9a790a7a81ef2a69",
+  "content_checksum": "1ae780addafc1121",
   "embedding": {
     "provider": "neural",
     "model": "Xenova/bge-small-en-v1.5",
@@ -16,8 +16,8 @@
     "minChunkChars": 120,
     "overlapChars": 120
   },
-  "document_count": 124,
-  "chunk_count": 390,
-  "created_at": "2026-12-06T05:19:24.978Z",
+  "document_count": 129,
+  "chunk_count": 395,
+  "created_at": "2026-12-06T05:54:11.339Z",
   "validation_status": "valid"
 }
