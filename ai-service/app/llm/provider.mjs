@@ -8,6 +8,13 @@ export class ProviderError extends Error {
   }
 }
 
+export function redactSecrets(text) {
+  return String(text || '')
+    .replace(/sk-[a-zA-Z0-9_-]{8,}/g, '[REDACTED_KEY]')
+    .replace(/Bearer\s+[a-zA-Z0-9._-]{8,}/gi, 'Bearer [REDACTED]')
+    .replace(/(api_key|apikey|token|secret)=[^\s&"']+/gi, '$1=[REDACTED]');
+}
+
 export function normalizeProviderError(err) {
   if (err instanceof ProviderError) return err;
   if (err?.name === 'AbortError') {
@@ -17,7 +24,7 @@ export function normalizeProviderError(err) {
       retryable: true,
     });
   }
-  const msg = String(err?.message || 'LLM provider unavailable');
+  const msg = redactSecrets(err?.message || 'LLM provider unavailable');
   if (/429|rate limit/i.test(msg)) {
     return new ProviderError('Rate limit reached. Please retry shortly.', {
       code: 'RATE_LIMITED',
@@ -143,10 +150,12 @@ export class OpenAICompatibleProvider extends LLMProvider {
     timeoutMs = 15000,
     maxRetries = 1,
     maxOutputTokens = 700,
+    temperature = 0.2,
   } = {}) {
     super({ providerName, modelName, timeoutMs, maxRetries, maxOutputTokens });
     this.baseUrl = baseUrl.replace(/\/+$/, '');
     this.apiKey = apiKey;
+    this.temperature = Math.min(0.4, Math.max(0, Number(temperature) || 0.2));
   }
 
   async _callProvider({ messages, jsonMode, signal, maxOutputTokens }) {
@@ -168,7 +177,7 @@ export class OpenAICompatibleProvider extends LLMProvider {
       body: JSON.stringify({
         model: this.modelName,
         messages,
-        temperature: 0.2,
+        temperature: this.temperature,
         max_tokens: maxOutputTokens,
         ...(jsonMode ? { response_format: { type: 'json_object' } } : {}),
       }),
@@ -268,4 +277,24 @@ export class OfflineGroundedFallbackProvider extends LLMProvider {
       },
     };
   }
+}
+
+export function createLLMProvider(env = process.env) {
+  const enabled = String(env.ENGINIUM_LLM_ENABLED ?? 'true').toLowerCase() !== 'false';
+  const mode = (env.ENGINIUM_LLM_PROVIDER || 'offline-grounded-test-provider').toLowerCase();
+  if (!enabled || mode === 'offline-grounded-test-provider' || mode === 'offline') {
+    return new OfflineGroundedFallbackProvider();
+  }
+  if (mode === 'openai-compatible') {
+    return new OpenAICompatibleProvider({
+      modelName: env.ENGINIUM_LLM_MODEL || 'gpt-4o-mini',
+      baseUrl: env.ENGINIUM_LLM_BASE_URL || 'https://api.openai.com/v1',
+      apiKey: env.ENGINIUM_LLM_API_KEY || env.OPENAI_API_KEY || '',
+      timeoutMs: Number(env.ENGINIUM_LLM_TIMEOUT_MS || 15000),
+      maxRetries: Number(env.ENGINIUM_LLM_MAX_RETRIES ?? 1),
+      maxOutputTokens: Number(env.ENGINIUM_LLM_MAX_OUTPUT_TOKENS || 700),
+      temperature: Number(env.ENGINIUM_LLM_TEMPERATURE ?? 0.2),
+    });
+  }
+  throw new Error(`Unsupported ENGINIUM_LLM_PROVIDER: "${mode}". Expected "offline-grounded-test-provider" or "openai-compatible".`);
 }

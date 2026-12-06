@@ -2,6 +2,7 @@ import { DEFAULT_CONFIG } from '../config/settings.mjs';
 import { checkDomainAndInjection } from '../domain_guard/guard.mjs';
 import { runPreSafetyCheck, runPostSafetyCheck } from '../safety/validator.mjs';
 import { retrieveEvidencePackage } from '../context/assembler.mjs';
+import { evaluateAnswerEvidenceSupport } from '../context/evidence_support.mjs';
 import { buildPromptMessages } from '../prompts/builder.mjs';
 import { validateStructuredResponse } from '../schemas/response.mjs';
 import { normalizeProviderError } from '../llm/provider.mjs';
@@ -155,7 +156,39 @@ export async function askAIMechanic({
     };
   }
 
-  // 5. Prompt Construction (with token budget & data delimiters)
+  // 5. Answer-Level Evidence Support & Abstention Gate
+  const supportGate = evaluateAnswerEvidenceSupport({
+    question,
+    vehicleContext,
+    evidencePackage,
+  });
+  if (!supportGate.allowGeneration) {
+    return {
+      status: 'insufficient_evidence',
+      answer_type: 'insufficient_evidence',
+      direct_answer: supportGate.abstentionMessage,
+      summary: `Abstained (${supportGate.support_status}): ${supportGate.reason}`,
+      possible_causes: [],
+      follow_up_questions: ['Can you confirm your exact motorcycle/scooter model, generation, and model year?'],
+      safe_checks: [],
+      recommended_actions: ['Consult the applicable official manufacturer Owner\'s Manual or an authorised service centre.'],
+      safety_warnings: [],
+      professional_help_required: false,
+      sources: [],
+      uncertainty: {
+        is_insufficient_evidence: true,
+        explanation: supportGate.reason,
+      },
+      metadata: {
+        retrieval_status: evidencePackage.retrieval_status,
+        evidence_support_status: supportGate.support_status,
+        latency_ms: Number((performance.now() - startMs).toFixed(2)),
+        usage: { prompt_tokens: 0, completion_tokens: 0, total_tokens: 0 },
+      },
+    };
+  }
+
+  // 6. Prompt Construction (with token budget & data delimiters)
   const history = memory ? memory.getHistoryForVehicle(vehicleContext?.vehicle_id) : [];
   const { promptVersion, messages } = buildPromptMessages({
     question,
@@ -163,6 +196,7 @@ export async function askAIMechanic({
     evidencePackage,
     conversationHistory: history,
     safetyPreCheck,
+    supportGate,
   });
 
   // 6. Pretrained LLM Call + Structured Output Parsing + Schema Validation
@@ -234,6 +268,7 @@ export async function askAIMechanic({
       prompt_version: promptVersion,
       model: llmResult.model,
       retrieval_status: evidencePackage.retrieval_status,
+      evidence_support_status: supportGate.support_status,
       evidence_count: evidencePackage.evidence.length,
       latency_ms: Number((performance.now() - startMs).toFixed(2)),
       usage: llmResult.usage,

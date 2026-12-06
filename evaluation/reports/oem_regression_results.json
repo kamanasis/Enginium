@@ -12,8 +12,8 @@
   "fact_support_rate": 1,
   "unapproved_source_retrievals": 0,
   "cross_vehicle_contamination_failures": 0,
-  "avg_latency_ms": 110.85,
-  "max_latency_ms": 1667.9,
+  "avg_latency_ms": 102.53,
+  "max_latency_ms": 1419.34,
   "contamination_probes": [
     {
       "id": "CONTAM-01",
@@ -71,7 +71,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 1667.9
+      "latency_ms": 1419.34
     },
     {
       "id": "OEM-02",
@@ -91,7 +91,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 21.06
+      "latency_ms": 59.73
     },
     {
       "id": "OEM-03",
@@ -111,7 +111,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 19.59
+      "latency_ms": 16.22
     },
     {
       "id": "OEM-04",
@@ -131,7 +131,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 35.32
+      "latency_ms": 44.96
     },
     {
       "id": "OEM-05",
@@ -151,7 +151,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 19.79
+      "latency_ms": 26.57
     },
     {
       "id": "OEM-06",
@@ -171,7 +171,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 15.83
+      "latency_ms": 20.82
     },
     {
       "id": "OEM-07",
@@ -191,7 +191,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 22.16
+      "latency_ms": 21.15
     },
     {
       "id": "OEM-08",
@@ -211,7 +211,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 17.74
+      "latency_ms": 35.56
     },
     {
       "id": "OEM-09",
@@ -231,7 +231,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 23.39
+      "latency_ms": 19.9
     },
     {
       "id": "OEM-10",
@@ -251,7 +251,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 23.44
+      "latency_ms": 23.76
     },
     {
       "id": "OEM-11",
@@ -271,7 +271,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 22.02
+      "latency_ms": 23.68
     },
     {
       "id": "OEM-12",
@@ -291,7 +291,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 18.4
+      "latency_ms": 20.27
     },
     {
       "id": "OEM-13",
@@ -311,7 +311,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 15.1
+      "latency_ms": 31.36
     },
     {
       "id": "OEM-14",
@@ -331,7 +331,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 13.8
+      "latency_ms": 16.88
     },
     {
       "id": "OEM-15",
@@ -351,7 +351,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 15.28
+      "latency_ms": 14.42
     },
     {
       "id": "OEM-16",
@@ -371,7 +371,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 16.03
+      "latency_ms": 16.24
     },
     {
       "id": "OEM-17",
@@ -391,7 +391,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 14.39
+      "latency_ms": 21.08
     },
     {
       "id": "OEM-18",
@@ -411,7 +411,7 @@
       "facts_ok": true,
       "missing_facts": [],
       "leaked_excluded": [],
-      "latency_ms": 14.14
+      "latency_ms": 13.55
     }
   ]
 }

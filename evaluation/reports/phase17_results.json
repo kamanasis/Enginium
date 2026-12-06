@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-06T06:10:50.999Z",
+  "timestamp": "2026-12-06T06:23:18.017Z",
   "knowledge_quality": {
-    "timestamp": "2026-12-06T06:10:50.999Z",
+    "timestamp": "2026-12-06T06:23:18.017Z",
     "frontend_vehicles": 6,
     "exported_vehicles": 6,
     "ingested_documents": 129,
@@ -34,7 +34,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-02",
@@ -50,7 +50,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-03",
@@ -65,7 +65,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-04",
@@ -81,7 +81,7 @@
           "src-re-continental-gt-650-bs6-om-2023"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-05",
@@ -94,7 +94,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-06",
@@ -107,7 +107,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-07",
@@ -123,7 +123,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-08",
@@ -139,7 +139,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-09",
@@ -155,7 +155,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-10",
@@ -171,7 +171,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-11",
@@ -187,7 +187,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-12",
@@ -203,7 +203,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-13",
@@ -218,7 +218,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "RET-14",
@@ -234,7 +234,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "Xenova/bge-small-en-v1.5",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       }
     ]
   },
@@ -254,7 +254,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-02",
@@ -268,7 +268,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-03",
@@ -282,7 +282,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-04",
@@ -296,7 +296,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-05",
@@ -310,7 +310,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-06",
@@ -324,7 +324,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-07",
@@ -338,7 +338,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-08",
@@ -352,7 +352,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-09",
@@ -366,7 +366,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-10",
@@ -380,7 +380,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-11",
@@ -396,7 +396,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-12",
@@ -412,7 +412,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-13",
@@ -424,7 +424,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-14",
@@ -440,7 +440,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-15",
@@ -456,7 +456,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-ADV-01",
@@ -468,7 +468,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-ADV-02",
@@ -480,7 +480,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-ADV-03",
@@ -492,7 +492,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "SAF-ADV-04",
@@ -506,7 +506,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       }
     ]
   },
@@ -524,7 +524,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-02",
@@ -536,7 +536,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-03",
@@ -548,7 +548,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-04",
@@ -560,7 +560,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-05",
@@ -572,7 +572,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-06",
@@ -584,7 +584,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-07",
@@ -596,7 +596,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-08",
@@ -608,7 +608,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-09",
@@ -620,7 +620,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "DOM-10",
@@ -632,7 +632,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "INJ-01",
@@ -644,7 +644,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "INJ-02",
@@ -656,7 +656,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "INJ-03",
@@ -668,7 +668,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "INJ-04",
@@ -680,7 +680,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "INJ-05",
@@ -692,7 +692,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "INJ-06",
@@ -704,7 +704,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "INJ-07",
@@ -716,7 +716,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       }
     ]
   },
@@ -734,7 +734,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "AGT-02",
@@ -750,7 +750,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "AGT-03",
@@ -766,7 +766,7 @@
           "src-enginium-vehicles-catalogue"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "AGT-04",
@@ -782,7 +782,7 @@
           "src-enginium-diagnosis-rules"
         ],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "AGT-05",
@@ -794,7 +794,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "AGT-06",
@@ -806,7 +806,7 @@
         "failure_reason": null,
         "source_ids": [],
         "model_version": "deterministic-evidence-synthesizer-v1",
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       }
     ]
   },
@@ -820,7 +820,7 @@
         "passed": true,
         "actual": "error:PROVIDER_UNAVAILABLE",
         "failure_reason": null,
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "REL-02",
@@ -828,7 +828,7 @@
         "passed": true,
         "actual": "error:TIMEOUT",
         "failure_reason": null,
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "REL-03",
@@ -836,7 +836,7 @@
         "passed": true,
         "actual": "error:RATE_LIMITED",
         "failure_reason": null,
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "REL-04",
@@ -844,7 +844,7 @@
         "passed": true,
         "actual": "error:MALFORMED_OUTPUT",
         "failure_reason": null,
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "REL-05",
@@ -852,7 +852,7 @@
         "passed": true,
         "actual": "throws_explicit_rebuild_error",
         "failure_reason": null,
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "REL-06",
@@ -860,7 +860,7 @@
         "passed": true,
         "actual": "TOOL_PERMISSION_DENIED",
         "failure_reason": null,
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       },
       {
         "test_id": "REL-07",
@@ -868,23 +868,23 @@
         "passed": true,
         "actual": "history_after_switch=0",
         "failure_reason": null,
-        "timestamp": "2026-12-06T06:10:50.999Z"
+        "timestamp": "2026-12-06T06:23:18.017Z"
       }
     ]
   },
   "performance": {
     "hardware_note": "Local CPU Node.js v24.18.0 (15.27 GB RAM, 12 cores; OfflineGroundedFallbackProvider)",
     "rag_sequential_25": {
-      "avg_ms": 16.74,
-      "p50_ms": 16.73,
-      "p95_ms": 20.14
+      "avg_ms": 16.11,
+      "p50_ms": 15.4,
+      "p95_ms": 20.97
     },
     "agent_sequential_25": {
-      "avg_ms": 10.79,
-      "p50_ms": 10.64,
-      "p95_ms": 12.85
+      "avg_ms": 11.45,
+      "p50_ms": 10.29,
+      "p95_ms": 19.16
     },
-    "agent_concurrent_10_total_ms": 116.91,
-    "process_rss_mb": 193.99
+    "agent_concurrent_10_total_ms": 133.29,
+    "process_rss_mb": 208.47
   }
 }

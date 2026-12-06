@@ -23,6 +23,7 @@ export function buildPromptMessages({
   evidencePackage,
   conversationHistory = [],
   safetyPreCheck = null,
+  supportGate = null,
 }) {
   const { version, text: systemPrompt } = loadSystemPrompt();
 
@@ -54,6 +55,9 @@ export function buildPromptMessages({
     '</vehicle_context>',
     safetyPreCheck?.highRisk
       ? `<mandatory_safety_directive>${JSON.stringify(safetyPreCheck)}</mandatory_safety_directive>`
+      : '',
+    supportGate?.directive
+      ? `<support_directive>${supportGate.directive}</support_directive>`
       : '',
     '<evidence_context>',
     JSON.stringify(evidenceItems),

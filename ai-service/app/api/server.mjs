@@ -6,23 +6,23 @@ import { DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../config/settings
 import { validateRuntimeConfig } from '../config/validateEnv.mjs';
 import { createEmbeddingProvider } from '../embeddings/provider.mjs';
 import { PersistentIndexStore } from '../indexing/store.mjs';
-import { OpenAICompatibleProvider, OfflineGroundedFallbackProvider } from '../llm/provider.mjs';
+import { createLLMProvider } from '../llm/provider.mjs';
 import { askAIMechanic, ConversationMemory } from '../llm/pipeline.mjs';
 import { createToolRegistry } from '../tools/registry.mjs';
 import { runAgentTurn } from '../agent/orchestrator.mjs';
 import { ServiceTelemetry } from '../monitoring/telemetry.mjs';
 
-export function createConfiguredLLMProvider() {
-  const mode = process.env.ENGINIUM_LLM_PROVIDER || DEFAULT_CONFIG.llm.provider;
-  if (mode === 'openai-compatible') {
-    return new OpenAICompatibleProvider({
-      modelName: DEFAULT_CONFIG.llm.model,
-      timeoutMs: DEFAULT_CONFIG.llm.timeoutMs,
-      maxRetries: DEFAULT_CONFIG.llm.maxRetries,
-      maxOutputTokens: DEFAULT_CONFIG.llm.maxOutputTokens,
-    });
-  }
-  return new OfflineGroundedFallbackProvider();
+const SUPPORTED_VEHICLE_IDS = new Set([
+  'splendor',
+  'activa',
+  'pulsar',
+  'classic350',
+  'continental-gt-650',
+  'hunter-350',
+]);
+
+export function createConfiguredLLMProvider(env = process.env) {
+  return createLLMProvider(env);
 }
 
 export function createAiMechanicServer({
@@ -135,6 +135,11 @@ export function createAiMechanicServer({
           if (body.vehicleContext !== undefined && (typeof body.vehicleContext !== 'object' || body.vehicleContext === null || Array.isArray(body.vehicleContext))) {
             res.writeHead(400);
             res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Invalid vehicleContext object.' }));
+            return;
+          }
+          if (body.vehicleContext?.vehicle_id && !SUPPORTED_VEHICLE_IDS.has(String(body.vehicleContext.vehicle_id))) {
+            res.writeHead(400);
+            res.end(JSON.stringify({ status: 'error', request_id: requestId, message: 'Unsupported vehicle_id. Enginium supports the six registered motorcycle and scooter models only.' }));
             return;
           }
 
