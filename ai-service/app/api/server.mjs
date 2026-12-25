@@ -2,6 +2,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 import { DEFAULT_CONFIG, KNOWLEDGE_ROOT, STORAGE_ROOT } from '../config/settings.mjs';
 import { validateRuntimeConfig } from '../config/validateEnv.mjs';
 import { createEmbeddingProvider } from '../embeddings/provider.mjs';
@@ -217,7 +218,7 @@ export function createAiMechanicServer({
   });
 }
 
-if (import.meta.url === `file://${process.argv[1]?.replace(/\\/g, '/')}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const envCheck = validateRuntimeConfig(process.env);
   if (!envCheck.valid) {
     console.error('Startup configuration validation failed:', envCheck.errors);
